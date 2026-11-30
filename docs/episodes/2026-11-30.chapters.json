@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — November 30, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 43,
+      "title": "Intro"
+    },
+    {
+      "startTime": 43,
+      "endTime": 151,
+      "title": "Expert cryptography panel prepares..."
+    },
+    {
+      "startTime": 151,
+      "endTime": 237,
+      "title": "Jensen Huang scheduled to testify before..."
+    },
+    {
+      "startTime": 237,
+      "endTime": 340,
+      "title": "Independent study finds no evidence..."
+    },
+    {
+      "startTime": 340,
+      "endTime": 415,
+      "title": "Stratechery argues agentic commerce's..."
+    },
+    {
+      "startTime": 415,
+      "endTime": 476,
+      "title": "Startups bring AI-enabled electronics..."
+    },
+    {
+      "startTime": 476,
+      "endTime": 534,
+      "title": "Indian AI coding startup Rocket shuts..."
+    },
+    {
+      "startTime": 534,
+      "endTime": 565,
+      "title": "Outro"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-01",
+  "title": "AI Briefing — December 1, 2026",
+  "description": "<p>Top 6 AI stories for December 1, 2026.</p>\n<p>1. Research Breakthrough: Claude finds flaw in post-quantum lattice encryption, panel clarifies scope</p>\n<p>Why it matters: Claude identified a theoretical weakness in ML-KEM, Falcon, and ML-DSA — the NIST-standardized post-quantum algorithms most infrastructure is migrating to — forcing a public expert panel response and raising questions about AI-assisted cryptanalysis at scale.</p>\n<p>Caveat: MIT Tech Review characterizes the finding as 'kind of fine, actually' — the attack is not yet practical and requires quantum computers, so immediate infrastructure risk appears low.</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world\">The Verge AI</a> · <a href=\"https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/\">MIT Tech Review AI</a> · <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">MIT Tech Review AI</a> · <a href=\"https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/\">The Decoder</a> · <a href=\"https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/\">The Decoder</a></p>\n<p>2. Policy &amp; Regulation Watch: Anthropic delays next model six weeks, shifts 100 staff, Amodei proposes AI speed limits</p>\n<p>Why it matters: A top frontier lab voluntarily pausing pretraining and reassigning over 100 employees to safety — while its CEO simultaneously lobbies for binding legislation with mandatory 60–90 day waiting periods — is the most concrete industry self-regulation action to date.</p>\n<p>Caveat: Critics note Anthropic's leaked draft bill and continued lobbying suggest the proposal could entrench incumbents; the six-week delay may be strategically timed rather than purely safety-driven.</p>\n<p><a href=\"https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/\">Ars Technica AI</a> · <a href=\"https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/\">The Decoder</a> · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown\">The Verge AI</a> · <a href=\"https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/\">The Decoder</a></p>\n<p>3. Product &amp; Tool Watch: SpaceXSI absorbs Cursor into Grok Build, retiring $60 billion acquisition brand</p>\n<p>Why it matters: The consolidation of Cursor — the dominant AI coding IDE — into Grok Build under SpaceXSI creates a vertically integrated AI coding platform backed by 10 GW of planned compute, directly threatening standalone developer tooling vendors.</p>\n<p>Caveat: No independent user or productivity benchmarks for the new Grok Build have been published, and the brand retirement may alienate Cursor's existing developer community.</p>\n<p><a href=\"https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/\">The Decoder</a></p>\n<p>4. Product &amp; Tool Watch: Amazon launches AI-native Quick Docs, Sheets, and Slides to challenge Microsoft and Google</p>\n<p>Why it matters: AWS entering the productivity suite market with agent-first architecture — where AI agents can actively edit, comment, and act on documents — represents a direct challenge to Microsoft 365 Copilot and Google Workspace's AI integrations, with potential to reshape enterprise software procurement.</p>\n<p>Caveat: Amazon has attempted productivity software before and failed; no enterprise adoption figures or independent capability benchmarks have been published yet.</p>\n<p><a href=\"https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides\">The Verge AI</a> · <a href=\"https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/\">Ars Technica AI</a> · <a href=\"https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/\">The Decoder</a> · <a href=\"https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/\">The Decoder</a></p>\n<p>5. Policy &amp; Regulation Watch: Nvidia creates Chief Compliance Officer and chip-tracking roles after export control pressure</p>\n<p>Why it matters: Nvidia formalizing three new C-suite compliance roles — including a VP of Global Intelligence/National Security — signals the company is treating export control enforcement as a permanent operational reality, not a temporary political storm.</p>\n<p>Caveat: The structural changes are announced but not yet implemented, and Gigabyte's claim that servers found in China were originally shipped to Malaysia remains unresolved.</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance\">The Verge AI</a> · <a href=\"https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/\">TechCrunch AI</a> · <a href=\"https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\">TechCrunch AI</a></p>\n<p>6. AI Business Watch: OpenAI countersues Apple over trade secrets and anti-competitive hardware tactics</p>\n<p>Why it matters: The mutual trade-secrets litigation between OpenAI and Apple — two companies converging on AI hardware — will shape how talent and IP flow between the biggest players building consumer AI devices.</p>\n<p>Caveat: Both suits are early-stage filings with no rulings; the countersuit's anti-competitive claims are broad and may not survive initial motions.</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit\">The Verge AI</a> · <a href=\"https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/\">Ars Technica AI</a></p>\n<p>Chapters</p>\n<p>00:00:00 Intro</p>\n<p>00:00:27 Claude finds flaw in post-quantum lattice...</p>\n<p>00:02:50 Anthropic delays next model six weeks,...</p>\n<p>00:04:44 SpaceXSI absorbs Cursor into Grok Build,...</p>\n<p>00:06:17 Amazon launches AI-native Quick Docs,...</p>\n<p>00:08:12 Nvidia creates Chief Compliance Officer...</p>\n<p>00:09:47 OpenAI countersues Apple over trade...</p>\n<p>00:11:35 Outro</p>",
+  "durationSeconds": 726,
+  "byteLength": 17430757,
+  "pubDate": "2026-12-01T11:37:51.158Z",
+  "season": 2026,
+  "episodeNumber": 335,
+  "chaptersFilename": "2026-12-01.chapters.json",
+  "transcriptFilename": "2026-12-01.transcript.txt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 27,
+      "title": "Intro"
+    },
+    {
+      "startTime": 27,
+      "endTime": 170,
+      "title": "Claude finds flaw in post-quantum lattice..."
+    },
+    {
+      "startTime": 170,
+      "endTime": 284,
+      "title": "Anthropic delays next model six weeks,..."
+    },
+    {
+      "startTime": 284,
+      "endTime": 377,
+      "title": "SpaceXSI absorbs Cursor into Grok Build,..."
+    },
+    {
+      "startTime": 377,
+      "endTime": 492,
+      "title": "Amazon launches AI-native Quick Docs,..."
+    },
+    {
+      "startTime": 492,
+      "endTime": 587,
+      "title": "Nvidia creates Chief Compliance Officer..."
+    },
+    {
+      "startTime": 587,
+      "endTime": 695,
+      "title": "OpenAI countersues Apple over trade..."
+    },
+    {
+      "startTime": 695,
+      "endTime": 726,
+      "title": "Outro"
+    }
+  ],
+  "soundbites": [
+    {
+      "startTime": 27,
+      "duration": 120,
+      "title": "Claude finds flaw in post-quantum lattice..."
+    },
+    {
+      "startTime": 170,
+      "duration": 113,
+      "title": "Anthropic delays next model six weeks,..."
+    },
+    {
+      "startTime": 284,
+      "duration": 91,
+      "title": "SpaceXSI absorbs Cursor into Grok Build,..."
+    },
+    {
+      "startTime": 377,
+      "duration": 113,
+      "title": "Amazon launches AI-native Quick Docs,..."
+    },
+    {
+      "startTime": 492,
+      "duration": 94,
+      "title": "Nvidia creates Chief Compliance Officer..."
+    },
+    {
+      "startTime": 587,
+      "duration": 106,
+      "title": "OpenAI countersues Apple over trade..."
+    }
+  ],
+  "curation": [
+    {
+      "canonicalKey": "anthropic-cryptography-lattice-breakthrough",
+      "headline": "Anthropic's Claude finds flaw in post-quantum lattice encryption, panel clarifies scope",
+      "whyItMatters": "Claude identified a theoretical weakness in ML-KEM, Falcon, and ML-DSA — the NIST-standardized post-quantum algorithms most infrastructure is migrating to — forcing a public expert panel response and raising questions about AI-assisted cryptanalysis at scale.",
+      "caveat": "MIT Tech Review characterizes the finding as 'kind of fine, actually' — the attack is not yet practical and requires quantum computers, so immediate infrastructure risk appears low.",
+      "importance": 88,
+      "category": "research",
+      "stance": "The finding is real but not yet actionable; post-quantum migrations should continue without panic, but AI-assisted cryptanalysis is now a threat category that deserves its own monitoring.",
+      "specifics": [
+        "Affected algorithms: ML-KEM, Falcon, and ML-DSA — all NIST post-quantum standards",
+        "Chen warned internally that a breakthrough could 'melt the internet,' per The Decoder",
+        "Cryptography Incident Review Group formed by researchers from Stanford, MIT, and IBM Research",
+        "MIT Tech Review: flaw 'only concerns quantum computers for now,' not classical systems"
+      ]
+    },
+    {
+      "canonicalKey": "anthropic-model-delay-safety-legislation",
+      "headline": "Anthropic delays next model six weeks, shifts 100 staff, Amodei proposes AI speed limits",
+      "whyItMatters": "A top frontier lab voluntarily pausing pretraining and reassigning over 100 employees to safety — while its CEO simultaneously lobbies for binding legislation with mandatory 60–90 day waiting periods — is the most concrete industry self-regulation action to date.",
+      "caveat": "Critics note Anthropic's leaked draft bill and continued lobbying suggest the proposal could entrench incumbents; the six-week delay may be strategically timed rather than purely safety-driven.",
+      "importance": 85,
+      "category": "policy-regulation",
+      "stance": "Anthropic's delay and staffing move is the most credible industry self-regulation action to date, but the simultaneous lobbying push makes the safety framing and the competitive strategy nearly impossible to separate.",
+      "specifics": [
+        "Anthropic delayed pretraining of its next model by at least six weeks",
+        "More than 100 employees reassigned to safety teams, per The Decoder",
+        "Amodei proposes mandatory 60–90 day government waiting period before frontier model releases",
+        "Proposed law would give government power to block model releases outright",
+        "OpenAI's Altman and Brockman echoed pacing calls but offered no enforcement mechanism, per TechCrunch"
+      ]
+    },
+    {
+      "canonicalKey": "spacexsi-cursor-grok-build-merger",
+      "headline": "SpaceXSI absorbs Cursor into Grok Build, retiring $60 billion acquisition brand",
+      "whyItMatters": "The consolidation of Cursor — the dominant AI coding IDE — into Grok Build under SpaceXSI creates a vertically integrated AI coding platform backed by 10 GW of planned compute, directly threatening standalone developer tooling vendors.",
+      "caveat": "No independent user or productivity benchmarks for the new Grok Build have been published, and the brand retirement may alienate Cursor's existing developer community.",
+      "importance": 80,
+      "category": "product-tools",
+      "stance": "Retiring the Cursor brand four months after a sixty-billion-dollar acquisition is a high-risk move; developer loyalty to tooling is sticky, and SpaceXSI has published nothing to prove Grok Build is a lateral move, let alone an upgrade.",
+      "specifics": [
+        "SpaceXSI acquired Cursor for $60 billion in August 2026",
+        "New Grok Build desktop app features rewritten Agents Window, multiplayer projects, and computer use",
+        "SpaceXSI plans to expand computing capacity to more than 10 GW",
+        "First Starmind satellite launch planned for 2027",
+        "Cursor brand retired entirely under the Grok Build consolidation"
+      ]
+    },
+    {
+      "canonicalKey": "amazon-quick-workspace-ai-office-suite",
+      "headline": "Amazon launches AI-native Quick Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "whyItMatters": "AWS entering the productivity suite market with agent-first architecture — where AI agents can actively edit, comment, and act on documents — represents a direct challenge to Microsoft 365 Copilot and Google Workspace's AI integrations, with potential to reshape enterprise software procurement.",
+      "caveat": "Amazon has attempted productivity software before and failed; no enterprise adoption figures or independent capability benchmarks have been published yet.",
+      "importance": 74,
+      "category": "product-tools",
+      "stance": "The agent-first architecture is a real structural bet, but Amazon has no track record in productivity software and no published benchmarks; I'd wait for the first independent evaluation before reading this as a genuine Microsoft threat.",
+      "specifics": [
+        "Tools named Quick Docs, Quick Sheets, and Quick Slides, launching in December 2026",
+        "Built into AWS Quick, Amazon's AI-native workspace platform",
+        "Agents can make edits and leave comments autonomously within documents and spreadsheets",
+        "Amazon describes Microsoft Word and PowerPoint as offering 'bolted-on experiences'"
+      ]
+    },
+    {
+      "canonicalKey": "nvidia-compliance-overhaul-export-controls",
+      "headline": "Nvidia creates Chief Compliance Officer and chip-tracking roles after export control pressure",
+      "whyItMatters": "Nvidia formalizing three new C-suite compliance roles — including a VP of Global Intelligence/National Security — signals the company is treating export control enforcement as a permanent operational reality, not a temporary political storm.",
+      "caveat": "The structural changes are announced but not yet implemented, and Gigabyte's claim that servers found in China were originally shipped to Malaysia remains unresolved.",
+      "importance": 72,
+      "category": "policy-regulation",
+      "stance": "Nvidia's compliance hires signal export control enforcement is now a permanent operational reality for the company, not a temporary political storm to outlast.",
+      "specifics": [
+        "Three new roles created: Chief Compliance Officer, Chief Security Officer, VP of Global Intelligence/National Security",
+        "Chief Compliance Officer reports to both CEO and board of directors",
+        "Gigabyte says Nvidia servers reportedly found in China were originally shipped to a Malaysian customer",
+        "Jensen Huang: 'We look forward to working with Congress and the Administration to combat smuggling'",
+        "Jensen Huang scheduled to testify before Congress on chip ties, per prior coverage"
+      ]
+    },
+    {
+      "canonicalKey": "openai-apple-trade-secrets-countersuit",
+      "headline": "OpenAI countersues Apple over trade secrets and anti-competitive hardware tactics",
+      "whyItMatters": "The mutual trade-secrets litigation between OpenAI and Apple — two companies converging on AI hardware — will shape how talent and IP flow between the biggest players building consumer AI devices.",
+      "caveat": "Both suits are early-stage filings with no rulings; the countersuit's anti-competitive claims are broad and may not survive initial motions.",
+      "importance": 68,
+      "category": "business",
+      "stance": "The staffing restriction allegation is the most consequential thread in this suit; if it survives initial motions, it could meaningfully change how frontier labs recruit from consumer hardware companies.",
+      "specifics": [
+        "OpenAI filed countersuit in California on Friday November 29, 2026",
+        "OpenAI accuses Apple of 'threats and coercion' to undermine supplier relationships",
+        "OpenAI alleges Apple used unfair staffing policies to prevent employees from joining OpenAI"
+      ]
+    }
+  ],
+  "curationReport": {
+    "threshold": 45,
+    "maxStories": 6,
+    "total": 8,
+    "selectedCount": 6,
+    "droppedCount": 2,
+    "clusters": [
+      {
+        "canonicalKey": "anthropic-cryptography-lattice-breakthrough",
+        "category": "research",
+        "headline": "Anthropic's Claude finds flaw in post-quantum lattice encryption, panel clarifies scope",
+        "importance": 88,
+        "selected": true
+      },
+      {
+        "canonicalKey": "anthropic-model-delay-safety-legislation",
+        "category": "policy-regulation",
+        "headline": "Anthropic delays next model six weeks, shifts 100 staff, Amodei proposes AI speed limits",
+        "importance": 85,
+        "selected": true
+      },
+      {
+        "canonicalKey": "spacexsi-cursor-grok-build-merger",
+        "category": "product-tools",
+        "headline": "SpaceXSI absorbs Cursor into Grok Build, retiring $60 billion acquisition brand",
+        "importance": 80,
+        "selected": true
+      },
+      {
+        "canonicalKey": "amazon-quick-workspace-ai-office-suite",
+        "category": "product-tools",
+        "headline": "Amazon launches AI-native Quick Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "importance": 74,
+        "selected": true
+      },
+      {
+        "canonicalKey": "nvidia-compliance-overhaul-export-controls",
+        "category": "policy-regulation",
+        "headline": "Nvidia creates Chief Compliance Officer and chip-tracking roles after export control pressure",
+        "importance": 72,
+        "selected": true
+      },
+      {
+        "canonicalKey": "openai-apple-trade-secrets-countersuit",
+        "category": "business",
+        "headline": "OpenAI countersues Apple over trade secrets and anti-competitive hardware tactics",
+        "importance": 68,
+        "selected": true
+      },
+      {
+        "canonicalKey": "google-ai-chemistry-discovery-alien-science",
+        "category": "research",
+        "headline": "Google and Molecule.one use AI to discover novel commercially relevant chemical reaction",
+        "importance": 65,
+        "selected": false,
+        "dropReason": "over_cap"
+      },
+      {
+        "canonicalKey": "valve-steam-next-fest-canceled-ai-slop",
+        "category": "culture",
+        "headline": "Valve cancels February Steam Next Fest as AI-generated game demos overwhelm review pipeline",
+        "importance": 62,
+        "selected": false,
+        "dropReason": "over_cap"
+      }
+    ]
+  }
+}

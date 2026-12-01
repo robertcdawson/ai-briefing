@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 1, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 27,
+      "title": "Intro"
+    },
+    {
+      "startTime": 27,
+      "endTime": 170,
+      "title": "Claude finds flaw in post-quantum lattice..."
+    },
+    {
+      "startTime": 170,
+      "endTime": 284,
+      "title": "Anthropic delays next model six weeks,..."
+    },
+    {
+      "startTime": 284,
+      "endTime": 377,
+      "title": "SpaceXSI absorbs Cursor into Grok Build,..."
+    },
+    {
+      "startTime": 377,
+      "endTime": 492,
+      "title": "Amazon launches AI-native Quick Docs,..."
+    },
+    {
+      "startTime": 492,
+      "endTime": 587,
+      "title": "Nvidia creates Chief Compliance Officer..."
+    },
+    {
+      "startTime": 587,
+      "endTime": 695,
+      "title": "OpenAI countersues Apple over trade..."
+    },
+    {
+      "startTime": 695,
+      "endTime": 726,
+      "title": "Outro"
+    }
+  ]
+}

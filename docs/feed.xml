@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Mon, 30 Nov 2026 11:29:44 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 11:37:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 1, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-01.mp3</link>
+            <guid>ai-briefing-2026-12-01</guid>
+            <pubDate>Tue, 01 Dec 2026 11:37:51 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 1, 2026.</p>
+<p>1. Research Breakthrough: Claude finds flaw in post-quantum lattice encryption, panel clarifies scope</p>
+<p>Why it matters: Claude identified a theoretical weakness in ML-KEM, Falcon, and ML-DSA — the NIST-standardized post-quantum algorithms most infrastructure is migrating to — forcing a public expert panel response and raising questions about AI-assisted cryptanalysis at scale.</p>
+<p>Caveat: MIT Tech Review characterizes the finding as 'kind of fine, actually' — the attack is not yet practical and requires quantum computers, so immediate infrastructure risk appears low.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world">The Verge AI</a> · <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">MIT Tech Review AI</a> · <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">MIT Tech Review AI</a> · <a href="https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/">The Decoder</a> · <a href="https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/">The Decoder</a></p>
+<p>2. Policy &amp; Regulation Watch: Anthropic delays next model six weeks, shifts 100 staff, Amodei proposes AI speed limits</p>
+<p>Why it matters: A top frontier lab voluntarily pausing pretraining and reassigning over 100 employees to safety — while its CEO simultaneously lobbies for binding legislation with mandatory 60–90 day waiting periods — is the most concrete industry self-regulation action to date.</p>
+<p>Caveat: Critics note Anthropic's leaked draft bill and continued lobbying suggest the proposal could entrench incumbents; the six-week delay may be strategically timed rather than purely safety-driven.</p>
+<p><a href="https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch AI</a> · <a href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/">The Decoder</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown">The Verge AI</a> · <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch AI</a> · <a href="https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/">The Decoder</a></p>
+<p>3. Product &amp; Tool Watch: SpaceXSI absorbs Cursor into Grok Build, retiring $60 billion acquisition brand</p>
+<p>Why it matters: The consolidation of Cursor — the dominant AI coding IDE — into Grok Build under SpaceXSI creates a vertically integrated AI coding platform backed by 10 GW of planned compute, directly threatening standalone developer tooling vendors.</p>
+<p>Caveat: No independent user or productivity benchmarks for the new Grok Build have been published, and the brand retirement may alienate Cursor's existing developer community.</p>
+<p><a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/">The Decoder</a></p>
+<p>4. Product &amp; Tool Watch: Amazon launches AI-native Quick Docs, Sheets, and Slides to challenge Microsoft and Google</p>
+<p>Why it matters: AWS entering the productivity suite market with agent-first architecture — where AI agents can actively edit, comment, and act on documents — represents a direct challenge to Microsoft 365 Copilot and Google Workspace's AI integrations, with potential to reshape enterprise software procurement.</p>
+<p>Caveat: Amazon has attempted productivity software before and failed; no enterprise adoption figures or independent capability benchmarks have been published yet.</p>
+<p><a href="https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides">The Verge AI</a> · <a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/">TechCrunch AI</a> · <a href="https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/">The Decoder</a> · <a href="https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/">The Decoder</a></p>
+<p>5. Policy &amp; Regulation Watch: Nvidia creates Chief Compliance Officer and chip-tracking roles after export control pressure</p>
+<p>Why it matters: Nvidia formalizing three new C-suite compliance roles — including a VP of Global Intelligence/National Security — signals the company is treating export control enforcement as a permanent operational reality, not a temporary political storm.</p>
+<p>Caveat: The structural changes are announced but not yet implemented, and Gigabyte's claim that servers found in China were originally shipped to Malaysia remains unresolved.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance">The Verge AI</a> · <a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/">TechCrunch AI</a></p>
+<p>6. AI Business Watch: OpenAI countersues Apple over trade secrets and anti-competitive hardware tactics</p>
+<p>Why it matters: The mutual trade-secrets litigation between OpenAI and Apple — two companies converging on AI hardware — will shape how talent and IP flow between the biggest players building consumer AI devices.</p>
+<p>Caveat: Both suits are early-stage filings with no rulings; the countersuit's anti-competitive claims are broad and may not survive initial motions.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit">The Verge AI</a> · <a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/">Ars Technica AI</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:27 Claude finds flaw in post-quantum lattice...</p>
+<p>00:02:50 Anthropic delays next model six weeks,...</p>
+<p>00:04:44 SpaceXSI absorbs Cursor into Grok Build,...</p>
+<p>00:06:17 Amazon launches AI-native Quick Docs,...</p>
+<p>00:08:12 Nvidia creates Chief Compliance Officer...</p>
+<p>00:09:47 OpenAI countersues Apple over trade...</p>
+<p>00:11:35 Outro</p>]]></description>
+            <enclosure length="17430757" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-01.mp3"/>
+                    <itunes:duration>726</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>335</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-01.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-01.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="27" duration="120">Claude finds flaw in post-quantum lattice...</podcast:soundbite>
+            <podcast:soundbite startTime="170" duration="113">Anthropic delays next model six weeks,...</podcast:soundbite>
+            <podcast:soundbite startTime="284" duration="91">SpaceXSI absorbs Cursor into Grok Build,...</podcast:soundbite>
+            <podcast:soundbite startTime="377" duration="113">Amazon launches AI-native Quick Docs,...</podcast:soundbite>
+            <podcast:soundbite startTime="492" duration="94">Nvidia creates Chief Compliance Officer...</podcast:soundbite>
+            <podcast:soundbite startTime="587" duration="106">OpenAI countersues Apple over trade...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — November 30, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-11-30.mp3</link>
@@ -562,48 +616,6 @@
             <podcast:soundbite startTime="218" duration="54">Alibaba&apos;s Qwen4-Max offers frontier-tier...</podcast:soundbite>
             <podcast:soundbite startTime="274" duration="54">OpenAI embeds Apollo Research evaluators...</podcast:soundbite>
             <podcast:soundbite startTime="329" duration="44">Google catches first fully automated...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — November 16, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-11-16.mp3</link>
-            <guid>ai-briefing-2026-11-16</guid>
-            <pubDate>Mon, 16 Nov 2026 11:34:26 GMT</pubDate>
-            <description><![CDATA[<p>Top 4 AI stories for November 16, 2026.</p>
-<p>1. Top Story: Congress pushes chip export tightening as Huang eyes Nvidia return</p>
-<p>Why it matters: New legislative momentum on AI chip export controls could reshape the supply chain and competitive landscape for every lab and hardware buyer; Huang's potential return adds governance uncertainty to an already destabilized Nvidia.</p>
-<p>Caveat: Huang's return is still rumor-level, and congressional bills on chip exports have stalled before without reaching a vote.</p>
-<p><a href="https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed">The Verge AI</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china">The Verge AI</a> · <a href="https://www.theverge.com/column/1033943/jensen-huang-nvidia-china-spying-scandal-resignation">The Verge AI</a> · <a href="https://the-decoder.com/firm-linked-to-jensen-huangs-ex-lover-reportedly-brokered-nearly-12-billion-in-nvidia-chip-orders-for-china/">The Decoder</a> · <a href="https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/">TechCrunch AI</a> · <a href="https://stratechery.com/2026/obituaries/">Stratechery</a></p>
-<p>2. Research Breakthrough: GPT-6 Astra co-authors lattice definition of the Standard Model</p>
-<p>Why it matters: If verified, this represents AI contributing to a foundational open problem in theoretical physics — a nonperturbative lattice definition of the Standard Model — which would mark a qualitative shift in AI's role in hard science.</p>
-<p>Caveat: The result comes from OpenAI's own blog with no peer-reviewed publication or independent verification cited, and the extent of GPT-6 Astra's contribution versus human researchers is unclear.</p>
-<p><a href="https://openai.com/index/step-toward-defining-the-standard-model">OpenAI Blog</a> · <a href="https://openai.com/index/our-new-blog-for-science">OpenAI Blog</a></p>
-<p>3. Product &amp; Tool Watch: Claude Fable 5.2 generates images via 700,000 simulated brushstrokes</p>
-<p>Why it matters: Fable 5.2's code-based painting approach — writing Python to place brushstrokes rather than computing pixels — is a novel architectural choice that could influence how developers think about multimodal output pipelines.</p>
-<p>Caveat: The brushstroke method's practical speed, cost, and quality versus diffusion-based generation have not been independently benchmarked.</p>
-<p><a href="https://the-decoder.com/anthropics-claude-fable-5-2-doesnt-generate-images-it-paints-them/">The Decoder</a></p>
-<p>4. Product &amp; Tool Watch: Apple launches iOS study measuring real-world AI health tool effectiveness</p>
-<p>Why it matters: Apple's collaboration with OpenEvidence to measure accuracy and relevance of AI health responses in real clinical use is a rare attempt to generate empirical data on consumer AI health tools, which could inform both product design and regulation.</p>
-<p>Caveat: The study is observational and self-reported by participants; it may not produce peer-reviewed findings or be representative of broader populations.</p>
-<p><a href="https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools">The Verge AI</a> · <a href="https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/">TechCrunch AI</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:26 Congress pushes chip export tightening as...</p>
-<p>00:01:42 GPT-6 Astra co-authors lattice definition...</p>
-<p>00:02:44 Claude Fable 5.2 generates images via...</p>
-<p>00:03:47 Apple launches iOS study measuring...</p>
-<p>00:04:38 Outro</p>]]></description>
-            <enclosure length="7158776" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-16.mp3"/>
-                    <itunes:duration>298</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>320</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-16.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-16.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="26" duration="75">Congress pushes chip export tightening as...</podcast:soundbite>
-            <podcast:soundbite startTime="102" duration="60">GPT-6 Astra co-authors lattice definition...</podcast:soundbite>
-            <podcast:soundbite startTime="164" duration="62">Claude Fable 5.2 generates images via...</podcast:soundbite>
-            <podcast:soundbite startTime="227" duration="49">Apple launches iOS study measuring...</podcast:soundbite>
         </item>
     </channel>
 </rss>

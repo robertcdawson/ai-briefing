@@ -1,0 +1,130 @@
+AI Briefing — December 2, 2026
+Date: 2026-12-02
+
+Intro
+
+Amazon just shipped its first internally developed open-weight model, and they named it Ergo — and the explicit pitch from the stage at AWS re:Invent was that it's a US-origin answer to China's Kimi K3.1 Pro.
+
+That framing tells you a lot about where the open-weights competition has landed by December 2nd.
+
+We've also got Jensen Huang under oath on Capitol Hill, a leaked Google roadmap that would remake how the web works, and OpenAI burning through money at a rate that's hard to fully picture — so let's get into it.
+
+Open Source Watch: Amazon launches Ergo open-weight model at AWS re:Invent to rival China
+
+Amazon's Ergo is a real entrant in the open-weights race, and the fact that they're framing it as a US answer to Kimi K3.1 Pro is the most honest thing they could have said about why it exists.
+
+Open-weight models — models where the trained weights are released publicly so anyone can run or fine-tune them — have been dominated by Meta's Llama family on the Western side and increasingly by Chinese labs on the other. Amazon has been conspicuously absent from that list until now.
+
+Ergo changes that, at least on paper. It comes with a commercial license, which means enterprises can deploy it without building from scratch, and it's explicitly positioned as a supply-chain alternative for companies that don't want their AI stack dependent on Chinese-origin models.
+
+The benchmark numbers Amazon is citing come from Amazon's own testing. That's not disqualifying, but it's not independent either, and you should treat those figures accordingly until external evaluations land.
+
+There's also a licensing wrinkle. The commercial license restricts resellers above twenty million dollars in revenue. That's not what most people mean when they say 'open source,' and it matters if you're building a product on top of Ergo and planning to scale it.
+
+Stratechery called the broader agentic computing announcements at re:Invent 'strikingly coherent,' which is a meaningful compliment given how scattered cloud AI announcements usually are. And separately, OpenAI and AWS announced an expanded enterprise cybersecurity partnership at the same event, which suggests the two companies are finding ways to work together even as they compete on models.
+
+The honest read on Ergo is that it's a meaningful new option for enterprise teams who want a US-origin open-weight model with commercial terms — just go in knowing the benchmarks are self-reported and the license has teeth above a certain revenue threshold.
+
+Speaking of people testifying about things they'd rather not — Jensen Huang spent part of this week in front of Congress.
+Source: https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+Source: https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/
+Source: https://openai.com/index/openai-aws-reinvent-2026
+Source: https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/
+
+Policy & Regulation Watch: Jensen Huang testifies before Congress, denies spy ties and export violations
+
+Here's what doesn't quite resolve: Jensen Huang said he 'did not believe' Alice Huang was a spy during their interactions. Not that she wasn't. Not that he has no reason to think she was. He did not believe it.
+
+That's a careful construction, and it landed that way in the room.
+
+We flagged Sunday that Huang was scheduled to testify, and I said the hearing would likely accelerate export control scrutiny. What actually happened is more ambiguous. The testimony happened, Huang defended his company's China chip strategy, denied any export control violations — but no congressional findings have been announced, no legislative action has been signaled publicly, and the hearing produced no public resolution on the underlying allegations.
+
+TechCrunch published a full updated timeline of the scandal, from the initial reporting through Huang's resignation and reinstatement, and it's useful context if you want the sequence of events in one place.
+
+What we do have is a first: a sitting AI chip CEO, under oath, publicly addressing espionage allegations in front of Congress. That's a precedent regardless of what comes next, and other executives are watching how it played out.
+
+My prior read — that this testimony would accelerate export controls — may still hold, but nothing in today's reporting confirms it moved the needle legislatively. It's still open.
+
+Google's roadmap for what comes after search is a different kind of high-stakes story — and someone leaked it.
+Source: https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress
+Source: https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/
+Source: https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+
+Product & Tool Watch: Google's internal roadmap reveals plan to transform Search into personal AI agent
+
+I can already hear the pushback: Google has been announcing AI-powered search upgrades for years, and most of them have landed as incremental tweaks wrapped in big language. So why should this roadmap be different?
+
+Because what Business Insider reportedly obtained isn't a product announcement — it's an internal document describing a structural reorganization of how Google's core products relate to each other. The roadmap targets 2027 and beyond, and it describes combining Search, Gemini, Chrome, and Workspace into a single system that doesn't just answer questions but takes actions: sending emails, making calls to businesses, completing purchases on your behalf.
+
+That's a fundamentally different thing from an AI summary at the top of a search results page. An action-taking agent sitting between users and the web changes the economics for every publisher, every advertiser, and every developer who currently depends on Google sending people somewhere.
+
+Google has separately been rolling out tools to show website owners how much traffic AI-powered search actually sends them — which suggests the company is aware that the transition is already compressing referral traffic and is trying to get ahead of the publisher backlash.
+
+Google has not confirmed this roadmap. It's a leaked internal document, and internal documents describe intentions, not commitments. Timelines slip, priorities shift, and 2027 is still a year away.
+
+But if the document is accurate, the web's dominant discovery layer is being redesigned from the inside, and the people most affected — publishers, ad-dependent businesses, third-party developers — are finding out from a leak.
+
+From a company with a very different kind of cash problem, here's what's happening at OpenAI.
+Source: https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report
+Source: https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/
+Source: https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/
+Source: https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/
+Source: https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
+
+AI Business Watch: OpenAI struggles to close $20B funding round as valuation drops to $1.25T
+
+OpenAI raised at a two-trillion-dollar valuation not long ago. Then came the IPO. Then came the post-IPO reality check. Now the company is reportedly trying to close a twenty-billion-dollar funding round and investors are balking — and the valuation has reportedly dropped to one-point-two-five trillion.
+
+The number that explains the investor hesitation is thirteen-point-five billion dollars per quarter in spending. That's what one report puts OpenAI's burn rate at. For comparison, Anthropic — which is not a small company — reportedly burns at roughly one twenty-fourth of that pace.
+
+To put it plainly: OpenAI is spending at a scale that requires either a near-term path to proportional revenue or a continuous willingness from investors to fund the gap. The round being unclosed suggests that willingness is softening.
+
+Everything here comes from a single report that OpenAI has not confirmed. Burn rate figures for private companies are notoriously hard to verify, and post-IPO investor sentiment can swing fast in either direction. Treat the specific numbers as directionally informative, not settled fact.
+
+What is clear is that the gap between OpenAI's valuation and its financials is now a public conversation, not just a private one — and that changes how the next round gets negotiated.
+
+From a company that wants to put compute in orbit, the Starmind story just got a hardware spec.
+Source: https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/
+
+Policy & Regulation Watch: 42 state AGs move to block Character.AI's $10M anonymous user data sale
+
+Start with who's collecting the money: Character.AI, in bankruptcy, is planning to sell user data for ten million dollars to a buyer whose identity has not been disclosed. Start with who pays: twenty-one million users whose private conversations are now an asset on a balance sheet.
+
+We covered the state AG challenge to Character.AI's bankruptcy auction last week. Since then, it's escalated. Forty-two attorneys general are now moving to block the sale, and their specific argument is that the anonymous buyer would not be bound by Character.AI's original privacy policy. Whoever buys this data could, in principle, use it however their own terms allow.
+
+That's the legal crux, and it's a significant one. When a company goes bankrupt, its assets get sold — but user data is a different category of asset than servers or software licenses, because the people whose data it is didn't consent to a transfer to an unknown third party with different rules.
+
+No court has ruled yet. The buyer's identity is still unknown. This is a newly filed legal challenge, not a resolution.
+
+Forty-two states coordinating on a single AI privacy enforcement action is the largest multi-state response to an AI data issue I'm aware of, and the outcome here will set terms for how bankrupt AI companies can monetize what their users told them in confidence.
+
+From legal challenges on the ground to engineering challenges in orbit — SpaceX and Nvidia just put a hardware spec on Starmind.
+Source: https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+
+Product & Tool Watch: Nvidia and SpaceX reveal Kyber Galaxy orbital AI server launching next year
+
+For anyone building infrastructure today, the honest answer is: nothing changes Monday morning. Kyber Galaxy is a hardware specification, not a service you can provision.
+
+But here's why it matters that the spec exists: when we covered the FCC's authorization of up to one million Starmind satellites last week, I said the authorization was a real milestone but that timelines and above-market costs meant the practical impact was years out. Kyber Galaxy is the first concrete engineering answer to the 'but what exactly are you launching' question.
+
+The spec is seventy-two Rubin GPUs — Nvidia's next-generation data center chips — packaged in a radiation-tolerant, cableless design meant to survive in orbit. SpaceX is planning to launch nineteen billion dollars worth of chips into space annually for the Starmind constellation. Annually.
+
+The ground infrastructure side is also taking shape: SpaceX reportedly plans to buy more than thirteen thousand Bloom fuel cells to power Starmind's terrestrial components, and separately wants to power part of that infrastructure by routing around major air pollution regulations — which is its own regulatory fight in the making.
+
+The financial friction is real. Lenders are reportedly resisting using chips that have been launched into orbit as loan collateral, which makes sense if you think about it — repossessing a satellite is not a standard collections process.
+
+My read from last week held in one direction: the FCC authorization was a real milestone. But the timeline I flagged as uncertain just got a little shorter — 'launching next year' is a more specific commitment than anything Starmind had previously put on record.
+
+The engineering is real. The regulatory and financing complications are also real. Whether those two things resolve in the same direction is the open question.
+Source: https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space
+Source: https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/
+Source: https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/
+Source: https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/
+
+Outro
+
+The question nobody in today's stories has actually answered is the one sitting under the Character.AI sale: who is the anonymous buyer, and what do they plan to do with twenty-one million users' private conversations? Forty-two state AGs are trying to stop the sale, but nobody has explained who's on the other side of that transaction or why they want it badly enough to stay anonymous.
+
+That's a factual gap at the center of the most significant multi-state AI privacy action we've seen, and the answer to it will matter more than the legal outcome.
+
+Y'all find out who's buying before the gavel drops.

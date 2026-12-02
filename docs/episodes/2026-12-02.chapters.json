@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 2, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 40,
+      "title": "Intro"
+    },
+    {
+      "startTime": 40,
+      "endTime": 170,
+      "title": "Amazon launches Ergo open-weight model at..."
+    },
+    {
+      "startTime": 170,
+      "endTime": 265,
+      "title": "Jensen Huang testifies before Congress,..."
+    },
+    {
+      "startTime": 265,
+      "endTime": 380,
+      "title": "Google's internal roadmap reveals plan to..."
+    },
+    {
+      "startTime": 380,
+      "endTime": 471,
+      "title": "OpenAI struggles to close $20B funding..."
+    },
+    {
+      "startTime": 471,
+      "endTime": 567,
+      "title": "42 state AGs move to block Character.AI's..."
+    },
+    {
+      "startTime": 567,
+      "endTime": 682,
+      "title": "Nvidia and SpaceX reveal Kyber Galaxy..."
+    },
+    {
+      "startTime": 682,
+      "endTime": 724,
+      "title": "Outro"
+    }
+  ]
+}

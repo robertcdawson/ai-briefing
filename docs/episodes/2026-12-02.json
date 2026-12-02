@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-02",
+  "title": "AI Briefing — December 2, 2026",
+  "description": "<p>Top 6 AI stories for December 2, 2026.</p>\n<p>1. Open Source Watch: Amazon launches Ergo open-weight model at AWS re:Invent to rival China</p>\n<p>Why it matters: Amazon's first internally developed open-weight model gives enterprises a US-origin alternative to Chinese open models like Kimi K3.1 Pro, with a commercial license structure that restricts large resellers — a meaningful new entrant in the open-weights competitive landscape.</p>\n<p>Caveat: Benchmark figures come from Amazon's own testing, and the $20M revenue reseller restriction means it isn't fully open in the spirit of the open-source community.</p>\n<p><a href=\"https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/\">The Decoder</a> · <a href=\"https://openai.com/index/openai-aws-reinvent-2026\">OpenAI Blog</a> · <a href=\"https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/\">Stratechery</a></p>\n<p>2. Policy &amp; Regulation Watch: Jensen Huang testifies before Congress, denies spy ties and export violations</p>\n<p>Why it matters: Huang's completed testimony is the first time a sitting AI chip CEO has publicly addressed espionage allegations under congressional questioning, setting a precedent for how the industry will be scrutinized on national security grounds.</p>\n<p>Caveat: Huang's opening remarks are self-serving and unverified; no congressional findings or legislative outcomes have been announced yet.</p>\n<p><a href=\"https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress\">The Verge AI</a> · <a href=\"https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/\">TechCrunch AI</a> · <a href=\"https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/\">TechCrunch AI</a></p>\n<p>3. Product &amp; Tool Watch: Google's internal roadmap reveals plan to transform Search into personal AI agent</p>\n<p>Why it matters: Google's 2027 roadmap to make Search a proactive agent that emails, shops, and calls businesses on users' behalf represents the most consequential potential restructuring of the web's dominant discovery layer, with major implications for publishers, advertisers, and developers.</p>\n<p>Caveat: This is based on a leaked internal document reported by Business Insider; Google has not officially confirmed the roadmap or its timeline.</p>\n<p><a href=\"https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report\">The Verge AI</a> · <a href=\"https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/\">The Decoder</a> · <a href=\"https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/\">The Decoder</a> · <a href=\"https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history\">The Verge AI</a></p>\n<p>4. AI Business Watch: OpenAI struggles to close $20B funding round as valuation drops to $1.25T</p>\n<p>Why it matters: OpenAI burning $13.5 billion per quarter — nearly 24 times Anthropic's rate — while failing to close a down-round signals that even the dominant AI lab faces a credibility gap between its valuation and its financials.</p>\n<p>Caveat: The figures come from a single report and have not been confirmed by OpenAI; post-IPO investor sentiment is volatile and may not reflect long-term fundamentals.</p>\n<p><a href=\"https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/\">The Decoder</a></p>\n<p>5. Policy &amp; Regulation Watch: 42 state AGs move to block Character.AI's $10M anonymous user data sale</p>\n<p>Why it matters: The escalation from 42 state AGs to a coordinated legal challenge against an anonymous buyer not bound by the original privacy policy is the most significant multi-state AI privacy enforcement action to date, with implications for how bankrupt AI companies can monetize user data.</p>\n<p>Caveat: No court ruling has been issued; the legal challenge is newly filed and the anonymous buyer's identity and intentions remain unknown.</p>\n<p><a href=\"https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/\">TechCrunch AI</a></p>\n<p>6. Product &amp; Tool Watch: Nvidia and SpaceX reveal Kyber Galaxy orbital AI server launching next year</p>\n<p>Why it matters: The Kyber Galaxy system — 72 Rubin GPUs in a radiation-tolerant, cableless space package — is the first concrete hardware specification for the Starmind constellation, moving orbital AI compute from concept to engineering reality.</p>\n<p>Caveat: Lenders are reportedly resisting using orbital chips as loan collateral, and SpaceX's plan to power Starmind by skirting air pollution regulations faces regulatory uncertainty.</p>\n<p><a href=\"https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space\">The Verge AI</a> · <a href=\"https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/\">The Decoder</a> · <a href=\"https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/\">TechCrunch AI</a></p>\n<p>Chapters</p>\n<p>00:00:00 Intro</p>\n<p>00:00:40 Amazon launches Ergo open-weight model at...</p>\n<p>00:02:50 Jensen Huang testifies before Congress,...</p>\n<p>00:04:25 Google's internal roadmap reveals plan to...</p>\n<p>00:06:20 OpenAI struggles to close $20B funding...</p>\n<p>00:07:51 42 state AGs move to block Character.AI's...</p>\n<p>00:09:27 Nvidia and SpaceX reveal Kyber Galaxy...</p>\n<p>00:11:22 Outro</p>",
+  "durationSeconds": 724,
+  "byteLength": 17367404,
+  "pubDate": "2026-12-02T11:36:20.124Z",
+  "season": 2026,
+  "episodeNumber": 336,
+  "chaptersFilename": "2026-12-02.chapters.json",
+  "transcriptFilename": "2026-12-02.transcript.txt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 40,
+      "title": "Intro"
+    },
+    {
+      "startTime": 40,
+      "endTime": 170,
+      "title": "Amazon launches Ergo open-weight model at..."
+    },
+    {
+      "startTime": 170,
+      "endTime": 265,
+      "title": "Jensen Huang testifies before Congress,..."
+    },
+    {
+      "startTime": 265,
+      "endTime": 380,
+      "title": "Google's internal roadmap reveals plan to..."
+    },
+    {
+      "startTime": 380,
+      "endTime": 471,
+      "title": "OpenAI struggles to close $20B funding..."
+    },
+    {
+      "startTime": 471,
+      "endTime": 567,
+      "title": "42 state AGs move to block Character.AI's..."
+    },
+    {
+      "startTime": 567,
+      "endTime": 682,
+      "title": "Nvidia and SpaceX reveal Kyber Galaxy..."
+    },
+    {
+      "startTime": 682,
+      "endTime": 724,
+      "title": "Outro"
+    }
+  ],
+  "soundbites": [
+    {
+      "startTime": 40,
+      "duration": 120,
+      "title": "Amazon launches Ergo open-weight model at..."
+    },
+    {
+      "startTime": 170,
+      "duration": 93,
+      "title": "Jensen Huang testifies before Congress,..."
+    },
+    {
+      "startTime": 265,
+      "duration": 113,
+      "title": "Google's internal roadmap reveals plan to..."
+    },
+    {
+      "startTime": 380,
+      "duration": 90,
+      "title": "OpenAI struggles to close $20B funding..."
+    },
+    {
+      "startTime": 471,
+      "duration": 94,
+      "title": "42 state AGs move to block Character.AI's..."
+    },
+    {
+      "startTime": 567,
+      "duration": 114,
+      "title": "Nvidia and SpaceX reveal Kyber Galaxy..."
+    }
+  ],
+  "curation": [
+    {
+      "canonicalKey": "amazon-ergo-open-weight-model-aws-reinvent",
+      "headline": "Amazon launches Ergo open-weight model at AWS re:Invent to rival China",
+      "whyItMatters": "Amazon's first internally developed open-weight model gives enterprises a US-origin alternative to Chinese open models like Kimi K3.1 Pro, with a commercial license structure that restricts large resellers — a meaningful new entrant in the open-weights competitive landscape.",
+      "caveat": "Benchmark figures come from Amazon's own testing, and the $20M revenue reseller restriction means it isn't fully open in the spirit of the open-source community.",
+      "importance": 82,
+      "category": "open-source",
+      "stance": "Ergo is a credible new entrant for enterprise open-weight use, but the self-reported benchmarks and revenue-capped license limit how 'open' it actually is.",
+      "specifics": [
+        "Ergo is explicitly pitched as a US answer to China's Kimi K3.1 Pro by Amazon.",
+        "OpenAI and AWS also announced an expanded enterprise cybersecurity partnership at re:Invent.",
+        "Stratechery called AWS re:Invent's agentic computing announcements 'strikingly coherent.'"
+      ]
+    },
+    {
+      "canonicalKey": "jensen-huang-congress-testimony-completed",
+      "headline": "Jensen Huang testifies before Congress, denies spy ties and export violations",
+      "whyItMatters": "Huang's completed testimony is the first time a sitting AI chip CEO has publicly addressed espionage allegations under congressional questioning, setting a precedent for how the industry will be scrutinized on national security grounds.",
+      "caveat": "Huang's opening remarks are self-serving and unverified; no congressional findings or legislative outcomes have been announced yet.",
+      "importance": 80,
+      "category": "policy-regulation",
+      "stance": "The testimony set a real precedent for congressional AI scrutiny, but no legislative acceleration is confirmed yet — that call remains open.",
+      "specifics": [
+        "Huang stated he 'did not believe' Alice Huang was a spy during their interactions.",
+        "Huang defended selling AI chips to China, denying export control violations in testimony.",
+        "TechCrunch published a full updated timeline of the scandal from resignation through reinstatement.",
+        "Huang's opening remarks were shared publicly ahead of the Capitol Hill hearing."
+      ]
+    },
+    {
+      "canonicalKey": "google-search-personal-ai-agent-roadmap",
+      "headline": "Google's internal roadmap reveals plan to transform Search into personal AI agent",
+      "whyItMatters": "Google's 2027 roadmap to make Search a proactive agent that emails, shops, and calls businesses on users' behalf represents the most consequential potential restructuring of the web's dominant discovery layer, with major implications for publishers, advertisers, and developers.",
+      "caveat": "This is based on a leaked internal document reported by Business Insider; Google has not officially confirmed the roadmap or its timeline.",
+      "importance": 78,
+      "category": "product-tools",
+      "stance": "If the leaked roadmap reflects real plans, Google is restructuring Search into an action layer that will materially harm publishers and third-party developers long before 2027.",
+      "specifics": [
+        "The agent would combine Search, Gemini, Chrome, and Workspace into a unified action-taking system.",
+        "The roadmap targets 2027 and beyond for 'learning, advice, and action' capabilities."
+      ]
+    },
+    {
+      "canonicalKey": "openai-funding-round-struggles-valuation-cut",
+      "headline": "OpenAI struggles to close $20B funding round as valuation drops to $1.25T",
+      "whyItMatters": "OpenAI burning $13.5 billion per quarter — nearly 24 times Anthropic's rate — while failing to close a down-round signals that even the dominant AI lab faces a credibility gap between its valuation and its financials.",
+      "caveat": "The figures come from a single report and have not been confirmed by OpenAI; post-IPO investor sentiment is volatile and may not reflect long-term fundamentals.",
+      "importance": 75,
+      "category": "business",
+      "stance": "A thirteen-point-five billion quarterly burn rate that can't close a twenty-billion-dollar round is a credibility problem, even accounting for unconfirmed figures.",
+      "specifics": [
+        "OpenAI reportedly spends $13.5 billion per quarter, nearly 24 times Anthropic's quarterly burn rate.",
+        "The $20 billion round remains unclosed as of this report."
+      ]
+    },
+    {
+      "canonicalKey": "character-ai-data-auction-42-state-ags",
+      "headline": "42 state AGs move to block Character.AI's $10M anonymous user data sale",
+      "whyItMatters": "The escalation from 42 state AGs to a coordinated legal challenge against an anonymous buyer not bound by the original privacy policy is the most significant multi-state AI privacy enforcement action to date, with implications for how bankrupt AI companies can monetize user data.",
+      "caveat": "No court ruling has been issued; the legal challenge is newly filed and the anonymous buyer's identity and intentions remain unknown.",
+      "importance": 73,
+      "category": "policy-regulation",
+      "stance": "Forty-two AGs coordinating against an anonymous buyer not bound by the original privacy policy is a real legal test that will define how bankrupt AI companies can liquidate user data.",
+      "specifics": [
+        "42 state attorneys general are attempting to block the sale to an anonymous bidder.",
+        "The buyer would not be obligated to honor Character.AI's original privacy policy, per state AGs.",
+        "The sale would affect data from 21 million users, per prior reporting."
+      ]
+    },
+    {
+      "canonicalKey": "nvidia-spacex-kyber-galaxy-orbital-ai",
+      "headline": "Nvidia and SpaceX reveal Kyber Galaxy orbital AI server launching next year",
+      "whyItMatters": "The Kyber Galaxy system — 72 Rubin GPUs in a radiation-tolerant, cableless space package — is the first concrete hardware specification for the Starmind constellation, moving orbital AI compute from concept to engineering reality.",
+      "caveat": "Lenders are reportedly resisting using orbital chips as loan collateral, and SpaceX's plan to power Starmind by skirting air pollution regulations faces regulatory uncertainty.",
+      "importance": 72,
+      "category": "product-tools",
+      "stance": "Kyber Galaxy shortens the Starmind timeline meaningfully, but the financing and regulatory complications I flagged last week are now confirmed, not speculative.",
+      "specifics": [
+        "SpaceX plans to launch $19 billion worth of chips into space annually for Starmind.",
+        "SpaceX plans to buy more than 13,000 Bloom fuel cells to power Starmind ground infrastructure.",
+        "Lenders are pushing back against chips used as loan collateral being sent into orbit."
+      ]
+    }
+  ],
+  "curationReport": {
+    "threshold": 45,
+    "maxStories": 6,
+    "total": 8,
+    "selectedCount": 6,
+    "droppedCount": 2,
+    "clusters": [
+      {
+        "canonicalKey": "amazon-ergo-open-weight-model-aws-reinvent",
+        "category": "open-source",
+        "headline": "Amazon launches Ergo open-weight model at AWS re:Invent to rival China",
+        "importance": 82,
+        "selected": true
+      },
+      {
+        "canonicalKey": "jensen-huang-congress-testimony-completed",
+        "category": "policy-regulation",
+        "headline": "Jensen Huang testifies before Congress, denies spy ties and export violations",
+        "importance": 80,
+        "selected": true
+      },
+      {
+        "canonicalKey": "google-search-personal-ai-agent-roadmap",
+        "category": "product-tools",
+        "headline": "Google's internal roadmap reveals plan to transform Search into personal AI agent",
+        "importance": 78,
+        "selected": true
+      },
+      {
+        "canonicalKey": "openai-funding-round-struggles-valuation-cut",
+        "category": "business",
+        "headline": "OpenAI struggles to close $20B funding round as valuation drops to $1.25T",
+        "importance": 75,
+        "selected": true
+      },
+      {
+        "canonicalKey": "character-ai-data-auction-42-state-ags",
+        "category": "policy-regulation",
+        "headline": "42 state AGs move to block Character.AI's $10M anonymous user data sale",
+        "importance": 73,
+        "selected": true
+      },
+      {
+        "canonicalKey": "nvidia-spacex-kyber-galaxy-orbital-ai",
+        "category": "product-tools",
+        "headline": "Nvidia and SpaceX reveal Kyber Galaxy orbital AI server launching next year",
+        "importance": 72,
+        "selected": true
+      },
+      {
+        "canonicalKey": "openai-codex-browser-desktop-control",
+        "category": "product-tools",
+        "headline": "OpenAI's Codex agent gains browser and desktop control for autonomous web app building",
+        "importance": 71,
+        "selected": false,
+        "dropReason": "over_cap"
+      },
+      {
+        "canonicalKey": "uk-ai-security-institute-safeguards-warning",
+        "category": "policy-regulation",
+        "headline": "UK AI Security Institute warns AI-driven development is outpacing safety safeguards",
+        "importance": 70,
+        "selected": false,
+        "dropReason": "over_cap"
+      }
+    ]
+  }
+}

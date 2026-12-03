@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-03",
+  "title": "AI Briefing — December 3, 2026",
+  "description": "<p>Top 6 AI stories for December 3, 2026.</p>\n<p>1. Top Story: Jensen Huang admits chip diversion to China in 12-hour closed-door testimony</p>\n<p>Why it matters: Huang's admission of chip diversion to China during closed-door congressional testimony is a material escalation from his earlier denials, with direct implications for Nvidia's export compliance posture and future chip sales restrictions.</p>\n<p>Caveat: Details come from TechCrunch's summary of a closed-door session; no official transcript or congressional findings have been released.</p>\n<p><a href=\"https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/\">TechCrunch AI</a> · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics\">The Verge AI</a></p>\n<p>2. Policy &amp; Regulation Watch: NSA, CISA warn of AI encryption threats; major tech firms urge post-quantum migration</p>\n<p>Why it matters: A joint government warning backed by Amazon, Anthropic, Apple, Google, Microsoft, and OpenAI signals that AI-enabled cryptanalysis is now treated as an operational threat by both government and industry, accelerating the timeline for post-quantum migration.</p>\n<p>Caveat: The NSA references 'unspecified recent discoveries' without disclosing what was broken or by whom, making it impossible to independently assess the actual threat level.</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement\">The Verge AI</a> · <a href=\"https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/\">The Decoder</a> · <a href=\"https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/\">404 Media</a></p>\n<p>3. Research Breakthrough: Clay Institute unsure who gets $1M Riemann prize after Claude-assisted proof</p>\n<p>Why it matters: The Riemann hypothesis proof, with Anthropic's Claude handling execution while mathematician Levent Alpöge provided the ideas, creates a landmark precedent for how mathematical prizes and academic credit are assigned in the AI era.</p>\n<p>Caveat: The article does not detail the proof's peer-review status or whether the mathematical community has independently verified it.</p>\n<p><a href=\"https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/\">The Decoder</a></p>\n<p>4. Product &amp; Tool Watch: Google launches Gemini 4 Live with 3x speed boost and proactive video alerts</p>\n<p>Why it matters: A 0.39-second response latency and unprompted proactive video narration represent a meaningful step toward ambient AI assistants that act without being asked, directly relevant to how developers build real-time voice and vision applications.</p>\n<p>Caveat: Google's speed and benchmark claims are self-reported; Gemini 4 Live ranks fourth on the Tau-Voice 2.0 customer service benchmark, not first.</p>\n<p><a href=\"https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\">The Verge AI</a> · <a href=\"https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/\">Ars Technica AI</a> · <a href=\"https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/\">The Decoder</a></p>\n<p>5. Product &amp; Tool Watch: OpenAI drops Dots agent price by $80/month, expands to ChatGPT Plus globally</p>\n<p>Why it matters: Moving always-on AI agents from a $100/month Pro tier to the $20/month Plus tier dramatically expands the addressable user base and signals OpenAI's intent to make persistent agents a mainstream consumer feature before Meta and Anthropic reach European markets.</p>\n<p>Caveat: No independent productivity benchmarks for Dots have been published, and the European expansion excludes the ChatGPT Wallet payment feature.</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign\">The Verge AI</a> · <a href=\"https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/\">The Decoder</a></p>\n<p>6. Research Breakthrough: DeepMind releases Cellgemma open model predicting how drugs alter cell behavior</p>\n<p>Why it matters: Cellgemma enables academic labs to predict drug-cell interactions computationally without physical experiments, potentially accelerating drug discovery pipelines at a fraction of the cost of wet-lab screening.</p>\n<p>Caveat: The only published result is a single early lab test on thyroid cancer cells; no peer-reviewed validation or large-scale clinical evidence has been presented.</p>\n<p><a href=\"https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/\">The Decoder</a></p>\n<p>Chapters</p>\n<p>00:00:00 Intro</p>\n<p>00:00:25 Jensen Huang admits chip diversion to...</p>\n<p>00:02:18 NSA, CISA warn of AI encryption threats;...</p>\n<p>00:04:00 Clay Institute unsure who gets $1M...</p>\n<p>00:05:48 Google launches Gemini 4 Live with 3x...</p>\n<p>00:07:12 OpenAI drops Dots agent price by...</p>\n<p>00:08:26 DeepMind releases Cellgemma open model...</p>\n<p>00:09:41 Outro</p>",
+  "durationSeconds": 617,
+  "byteLength": 14813977,
+  "pubDate": "2026-12-03T11:34:50.747Z",
+  "season": 2026,
+  "episodeNumber": 337,
+  "chaptersFilename": "2026-12-03.chapters.json",
+  "transcriptFilename": "2026-12-03.transcript.txt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 25,
+      "title": "Intro"
+    },
+    {
+      "startTime": 25,
+      "endTime": 138,
+      "title": "Jensen Huang admits chip diversion to..."
+    },
+    {
+      "startTime": 138,
+      "endTime": 240,
+      "title": "NSA, CISA warn of AI encryption threats;..."
+    },
+    {
+      "startTime": 240,
+      "endTime": 348,
+      "title": "Clay Institute unsure who gets $1M..."
+    },
+    {
+      "startTime": 348,
+      "endTime": 432,
+      "title": "Google launches Gemini 4 Live with 3x..."
+    },
+    {
+      "startTime": 432,
+      "endTime": 506,
+      "title": "OpenAI drops Dots agent price by..."
+    },
+    {
+      "startTime": 506,
+      "endTime": 581,
+      "title": "DeepMind releases Cellgemma open model..."
+    },
+    {
+      "startTime": 581,
+      "endTime": 617,
+      "title": "Outro"
+    }
+  ],
+  "soundbites": [
+    {
+      "startTime": 25,
+      "duration": 112,
+      "title": "Jensen Huang admits chip diversion to..."
+    },
+    {
+      "startTime": 138,
+      "duration": 100,
+      "title": "NSA, CISA warn of AI encryption threats;..."
+    },
+    {
+      "startTime": 240,
+      "duration": 107,
+      "title": "Clay Institute unsure who gets $1M..."
+    },
+    {
+      "startTime": 348,
+      "duration": 82,
+      "title": "Google launches Gemini 4 Live with 3x..."
+    },
+    {
+      "startTime": 432,
+      "duration": 73,
+      "title": "OpenAI drops Dots agent price by..."
+    },
+    {
+      "startTime": 506,
+      "duration": 74,
+      "title": "DeepMind releases Cellgemma open model..."
+    }
+  ],
+  "curation": [
+    {
+      "canonicalKey": "jensen-huang-testimony-chip-diversion-admission",
+      "headline": "Jensen Huang admits chip diversion to China in 12-hour closed-door testimony",
+      "whyItMatters": "Huang's admission of chip diversion to China during closed-door congressional testimony is a material escalation from his earlier denials, with direct implications for Nvidia's export compliance posture and future chip sales restrictions.",
+      "caveat": "Details come from TechCrunch's summary of a closed-door session; no official transcript or congressional findings have been released.",
+      "importance": 88,
+      "category": "policy-regulation",
+      "stance": "Huang's admission makes tighter export controls nearly inevitable; the 'Great Man' immunity argument is functionally over.",
+      "specifics": [
+        "Huang testified for 12 hours in a closed-door session before Congress",
+        "Huang admitted chip diversion to China, contradicting prior public denials",
+        "Huang testified that JD Vance pressured Nvidia's board to reinstate him as CEO",
+        "The Verge describes the hearing outcome as strategically damaging for Silicon Valley's 'Great Man' theory",
+        "TechCrunch headline characterizes the hearing in a single word: 'Yikes'"
+      ]
+    },
+    {
+      "canonicalKey": "nsa-cisa-ai-encryption-threat-tech-coalition",
+      "headline": "NSA, CISA warn of AI encryption threats; major tech firms urge post-quantum migration",
+      "whyItMatters": "A joint government warning backed by Amazon, Anthropic, Apple, Google, Microsoft, and OpenAI signals that AI-enabled cryptanalysis is now treated as an operational threat by both government and industry, accelerating the timeline for post-quantum migration.",
+      "caveat": "The NSA references 'unspecified recent discoveries' without disclosing what was broken or by whom, making it impossible to independently assess the actual threat level.",
+      "importance": 82,
+      "category": "policy-regulation",
+      "stance": "The migration pressure is justified, but the classified 'unspecified discoveries' make the threat impossible to independently verify — organizations should move, not panic.",
+      "specifics": [
+        "NSA, CISA, and ONCD issued a joint warning about AI risks to current cryptographic systems",
+        "Coalition includes Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle",
+        "Agencies note adversaries are already harvesting encrypted data for later decryption",
+        "Statement says organizations should 'swiftly adopt advanced encryption standards across their systems'",
+        "No immediate threat declared, but agencies are pushing rapid shift to post-quantum cryptography"
+      ]
+    },
+    {
+      "canonicalKey": "clay-riemann-hypothesis-ai-prize-rules",
+      "headline": "Clay Institute unsure who gets $1M Riemann prize after Claude-assisted proof",
+      "whyItMatters": "The Riemann hypothesis proof, with Anthropic's Claude handling execution while mathematician Levent Alpöge provided the ideas, creates a landmark precedent for how mathematical prizes and academic credit are assigned in the AI era.",
+      "caveat": "The article does not detail the proof's peer-review status or whether the mathematical community has independently verified it.",
+      "importance": 80,
+      "category": "research",
+      "stance": "The prize eligibility question will set a lasting precedent; institutions without AI authorship policies are already behind.",
+      "specifics": [
+        "Clay Mathematics Institute is reviewing whether the proof qualifies for its $1 million Millennium Prize",
+        "Mathematician Levent Alpöge provided the ideas; Anthropic's Claude handled the execution",
+        "Pre-AI prize rules have no provision for human-AI collaborative proofs",
+        "The case directly follows the cryptography panel formation covered last week",
+        "Clay Institute has not yet issued a ruling on prize eligibility"
+      ]
+    },
+    {
+      "canonicalKey": "google-gemini-4-live-voice-model-launch",
+      "headline": "Google launches Gemini 4 Live with 3x speed boost and proactive video alerts",
+      "whyItMatters": "A 0.39-second response latency and unprompted proactive video narration represent a meaningful step toward ambient AI assistants that act without being asked, directly relevant to how developers build real-time voice and vision applications.",
+      "caveat": "Google's speed and benchmark claims are self-reported; Gemini 4 Live ranks fourth on the Tau-Voice 2.0 customer service benchmark, not first.",
+      "importance": 75,
+      "category": "product-tools",
+      "stance": "The proactive video alerting is architecturally meaningful; the speed benchmark lead is overstated given the fourth-place Tau-Voice ranking.",
+      "specifics": [
+        "Gemini 4 Live responds in 0.39 seconds, more than three times faster than its predecessor",
+        "Proactive video feature alerts users when something changes in a live camera feed or screen",
+        "Aira, a service for blind or low-vision users, is already testing the proactive video feature",
+        "Gemini 4 Live ranks fourth on the Tau-Voice 2.0 customer service benchmark per Artificial Analysis",
+        "Gemini 4 Live Translate also launched alongside the core voice model"
+      ]
+    },
+    {
+      "canonicalKey": "openai-dots-plus-tier-expansion",
+      "headline": "OpenAI drops Dots agent price by $80/month, expands to ChatGPT Plus globally",
+      "whyItMatters": "Moving always-on AI agents from a $100/month Pro tier to the $20/month Plus tier dramatically expands the addressable user base and signals OpenAI's intent to make persistent agents a mainstream consumer feature before Meta and Anthropic reach European markets.",
+      "caveat": "No independent productivity benchmarks for Dots have been published, and the European expansion excludes the ChatGPT Wallet payment feature.",
+      "importance": 72,
+      "category": "product-tools",
+      "stance": "The price cut is a land-grab for European market share ahead of competition, not a margin story.",
+      "specifics": [
+        "Dots now available on ChatGPT Plus at $20/month, down from $100/month Pro tier minimum",
+        "Expansion covers the European Economic Area, UK, and Switzerland",
+        "ChatGPT mobile app is receiving a redesign with a dedicated Dots tab",
+        "ChatGPT Wallet payment feature remains US-only"
+      ]
+    },
+    {
+      "canonicalKey": "google-deepmind-cellgemma-drug-cell-prediction",
+      "headline": "DeepMind releases Cellgemma open model predicting how drugs alter cell behavior",
+      "whyItMatters": "Cellgemma enables academic labs to predict drug-cell interactions computationally without physical experiments, potentially accelerating drug discovery pipelines at a fraction of the cost of wet-lab screening.",
+      "caveat": "The only published result is a single early lab test on thyroid cancer cells; no peer-reviewed validation or large-scale clinical evidence has been presented.",
+      "importance": 70,
+      "category": "research",
+      "stance": "Cellgemma's open release genuinely democratizes early drug discovery research, but clinical utility remains unproven from a single thyroid cancer test.",
+      "specifics": [
+        "Cellgemma trained on more than 564 million cell states",
+        "Built on top of Gemma 4 and released as an open model by Google DeepMind",
+        "Model predicts how human cells react to specific drugs without running physical experiments"
+      ]
+    }
+  ],
+  "curationReport": {
+    "threshold": 45,
+    "maxStories": 6,
+    "total": 8,
+    "selectedCount": 6,
+    "droppedCount": 2,
+    "clusters": [
+      {
+        "canonicalKey": "jensen-huang-testimony-chip-diversion-admission",
+        "category": "policy-regulation",
+        "headline": "Jensen Huang admits chip diversion to China in 12-hour closed-door testimony",
+        "importance": 88,
+        "selected": true
+      },
+      {
+        "canonicalKey": "nsa-cisa-ai-encryption-threat-tech-coalition",
+        "category": "policy-regulation",
+        "headline": "NSA, CISA warn of AI encryption threats; major tech firms urge post-quantum migration",
+        "importance": 82,
+        "selected": true
+      },
+      {
+        "canonicalKey": "clay-riemann-hypothesis-ai-prize-rules",
+        "category": "research",
+        "headline": "Clay Institute unsure who gets $1M Riemann prize after Claude-assisted proof",
+        "importance": 80,
+        "selected": true
+      },
+      {
+        "canonicalKey": "google-gemini-4-live-voice-model-launch",
+        "category": "product-tools",
+        "headline": "Google launches Gemini 4 Live with 3x speed boost and proactive video alerts",
+        "importance": 75,
+        "selected": true
+      },
+      {
+        "canonicalKey": "openai-dots-plus-tier-expansion",
+        "category": "product-tools",
+        "headline": "OpenAI drops Dots agent price by $80/month, expands to ChatGPT Plus globally",
+        "importance": 72,
+        "selected": true
+      },
+      {
+        "canonicalKey": "google-deepmind-cellgemma-drug-cell-prediction",
+        "category": "research",
+        "headline": "DeepMind releases Cellgemma open model predicting how drugs alter cell behavior",
+        "importance": 70,
+        "selected": true
+      },
+      {
+        "canonicalKey": "aws-claude-on-premises-ai-factories",
+        "category": "product-tools",
+        "headline": "AWS makes Anthropic Claude available on-premises for the first time via AI Factories",
+        "importance": 68,
+        "selected": false,
+        "dropReason": "over_cap"
+      },
+      {
+        "canonicalKey": "apple-watch-ambient-recording-privacy",
+        "category": "culture",
+        "headline": "Apple Watch AI features capture bystanders' conversations without their knowledge",
+        "importance": 62,
+        "selected": false,
+        "dropReason": "over_cap"
+      }
+    ]
+  }
+}

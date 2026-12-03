@@ -1,0 +1,103 @@
+AI Briefing — December 3, 2026
+Date: 2026-12-03
+
+Intro
+
+Jensen Huang sat in front of Congress for twelve hours yesterday, and when it was over, he had admitted that Nvidia chips were diverted to China — directly contradicting what he said publicly before he walked into that room.
+
+That reversal is the sharpest turn yet in a story that's been building for months, and December 3rd has a lot riding on what happens next.
+
+Top Story: Jensen Huang admits chip diversion to China in 12-hour closed-door testimony
+
+Cast your mind back to last spring, when Nvidia was insisting its export compliance was airtight and Huang was the untouchable face of American AI dominance. Then came the Southeast Asia server shutdown in November, Nvidia telling Dell and Supermicro to stop shipping to four countries. Then Huang's initial congressional appearance Tuesday, where his opening remarks denied spy ties and export violations.
+
+Yesterday closed that loop. Twelve hours behind closed doors, and Huang acknowledged chip diversion to China — the thing he'd been publicly denying. TechCrunch's summary of the session is one word: 'Yikes.' The Verge frames the outcome as strategically damaging for Silicon Valley's 'Great Man' theory, the idea that a single founder-CEO is too valuable to constrain.
+
+There's also a detail that has nothing to do with chips: Huang apparently testified that JD Vance pressured Nvidia's board to reinstate him as CEO. That's a separate thread, and it's one that could pull in a lot of directions depending on what Congress does with it.
+
+I said Tuesday that the testimony set a real precedent for congressional AI scrutiny but that no legislative acceleration was obvious yet. The admission changes that calculus. Chip diversion isn't a policy disagreement — it's a compliance failure, and it gives lawmakers a concrete hook for tighter export controls, not just hearings.
+
+One important limit here: this is a closed-door session. There's no official transcript, no congressional findings released. What we have is TechCrunch's summary of a session nobody outside that room has fully described. The shape of the admission matters, and we don't have the shape yet.
+
+That uncertainty connects directly to the next story, which is also about what governments are preparing for when they can't see the full threat.
+Source: https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/
+Source: https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics
+
+Policy & Regulation Watch: NSA, CISA warn of AI encryption threats; major tech firms urge post-quantum migration
+
+Monday I said the Claude lattice encryption finding was real but not yet actionable, and that post-quantum migrations should continue without panic. Two days later, the NSA, CISA, and the White House's Office of the National Cyber Director issued a joint warning about AI risks to current cryptographic systems — and pulled in Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle to sign on.
+
+Look at that coalition and ask who benefits from a rapid, government-endorsed migration push. Every major cloud provider on that list sells post-quantum cryptography services. That's not a reason to dismiss the warning, but it is a reason to read it carefully.
+
+The agencies say adversaries are already harvesting encrypted data now to decrypt it later — a tactic called 'harvest now, decrypt later' — banking on quantum computers or AI-assisted cryptanalysis eventually cracking today's ciphertext. The statement calls for organizations to swiftly adopt advanced encryption standards across their systems.
+
+Here's the part that stays unresolved: the NSA references 'unspecified recent discoveries' without disclosing what was broken or by whom. That's a significant gap. You can't independently assess a threat level when the threat itself is classified. The urgency is real, but the specific trigger remains opaque.
+
+The cryptography panel story and this warning are converging fast — which brings us to a question about who gets credit when AI does the hard math.
+Source: https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement
+Source: https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/
+Source: https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/
+
+Research Breakthrough: Clay Institute unsure who gets $1M Riemann prize after Claude-assisted proof
+
+If you're running a math-heavy research pipeline right now, the most operationally urgent question isn't whether the Riemann hypothesis proof is correct — it's whether your institution's authorship and IP policies have any language for AI-executed work. Most don't.
+
+Back in late November, Scott Aaronson warned that AI math proofs carry civilization-scale consequences, particularly for cryptography. My read at the time was that no lab had yet disclosed a result worth acting on. That's changed. Mathematician Levent Alpöge provided the ideas; Anthropic's Claude handled the execution. The Clay Mathematics Institute — the body that awards the one-million-dollar Millennium Prize for solving problems like the Riemann hypothesis — is now reviewing whether this proof qualifies, and their pre-AI prize rules have no provision for human-AI collaborative work.
+
+The Clay Institute hasn't ruled yet, and the mathematical community hasn't independently verified the proof either, as far as what's been published. Two open questions stacked on top of each other: is the math right, and if it is, who gets the prize?
+
+The second question is the one that will set precedent for every grant committee, journal, and tenure board downstream. Alpöge did the conceptual work; Claude did what might be called the proof engineering. That division is going to be very hard to price.
+
+From the cryptography angle, the Riemann proof matters because the distribution of prime numbers underpins RSA encryption. A verified proof doesn't break anything immediately, but it tightens the theoretical ground under systems the NSA is already warning about.
+
+Google's Gemini 4 Live launched today, and the speed numbers are worth a quick look.
+Source: https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/
+
+Product & Tool Watch: Google launches Gemini 4 Live with 3x speed boost and proactive video alerts
+
+My honest read on Gemini 4 Live: the speed number is real and the proactive video feature is genuinely new, but Google is pitching this harder than the benchmark ranking justifies.
+
+The concrete spec: 0.39-second response latency, which Google says is more than three times faster than its predecessor. For voice applications, that gap between under half a second and over a second is the difference between a conversation and a transaction. Aira, a service for blind and low-vision users, is already testing the proactive video feature — which monitors a live camera feed or screen and alerts users when something changes without being asked.
+
+That unprompted alerting is the part worth taking seriously. Most AI voice products still wait for a prompt. A model that watches a feed and speaks up on its own is a different architecture for how you'd build a real-time assistant.
+
+The caveat Google doesn't lead with: on the Tau-Voice 2.0 customer service benchmark from Artificial Analysis, Gemini 4 Live ranks fourth, not first. Google's speed claims are self-reported. Gemini 4 Live Translate also launched alongside the core model, which didn't get much airtime in the announcement.
+
+OpenAI made a pricing move today that's a little harder to explain at face value.
+Source: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+Source: https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
+Source: https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/
+
+Product & Tool Watch: OpenAI drops Dots agent price by $80/month, expands to ChatGPT Plus globally
+
+Here's the part that doesn't sit right: OpenAI just dropped the price of Dots — its always-on background agent — from a hundred dollars a month to twenty. That's an eighty-dollar cut. You don't do that because margins improved.
+
+The most likely read is competitive positioning. Dots is now available on ChatGPT Plus globally, including the European Economic Area, the UK, and Switzerland. The Decoder frames it directly: OpenAI is trying to get always-on agents in front of European consumers before Meta and Anthropic do. At twenty dollars a month, Dots reaches a vastly larger user base than it ever did at a hundred.
+
+The mobile app is getting a redesign with a dedicated Dots tab, which signals this isn't a quiet rollout — OpenAI wants it visible. ChatGPT Wallet, the payment feature, stays US-only for now, so European users get the agent but not the commerce layer.
+
+No independent productivity benchmarks for Dots have been published. You're taking OpenAI's word for what it can do until someone runs a controlled test.
+
+DeepMind put out a biology model today that deserves a few minutes even if it sounds like a press release.
+Source: https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign
+Source: https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+Source: https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/
+
+Research Breakthrough: DeepMind releases Cellgemma open model predicting how drugs alter cell behavior
+
+The reasonable pushback on Cellgemma is: we've seen computational drug discovery models before, and they rarely survive contact with a real clinical trial. Why is this one different?
+
+The honest answer is: we don't know yet. What DeepMind has released is an open model built on top of Gemma 4, trained on more than 564 million cell states, that predicts how human cells react to specific drugs without running physical experiments. The only published result is a single early lab test on thyroid cancer cells. No peer-reviewed validation, no large-scale clinical evidence.
+
+What makes it worth flagging anyway is the open release. Academic labs that can't afford wet-lab screening — the physical process of testing drug compounds on actual cells — can now run computational predictions at a fraction of the cost. That changes who gets to do early-stage drug discovery research, even if the model's accuracy ceiling is still unknown.
+
+The 564-million cell-state training set is a large foundation, but a foundation isn't a proof. Treat this as a research tool that needs external validation, not a drug discovery pipeline you'd stake a clinical program on today.
+Source: https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/
+
+Outro
+
+The Riemann proof story and the NSA encryption warning aren't just running in parallel — they're the same underlying pressure. If AI can now execute mathematical work that was previously out of reach, the cryptographic assumptions baked into most of the internet's security infrastructure are on a shorter clock than the migration timelines most organizations have budgeted for.
+
+That's the real urgency underneath both stories, and it's moving faster than the prize committees and the policy memos.
+
+Y'all update your threat models before your compliance team does it for you.

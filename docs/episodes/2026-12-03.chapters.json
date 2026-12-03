@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 3, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 25,
+      "title": "Intro"
+    },
+    {
+      "startTime": 25,
+      "endTime": 138,
+      "title": "Jensen Huang admits chip diversion to..."
+    },
+    {
+      "startTime": 138,
+      "endTime": 240,
+      "title": "NSA, CISA warn of AI encryption threats;..."
+    },
+    {
+      "startTime": 240,
+      "endTime": 348,
+      "title": "Clay Institute unsure who gets $1M..."
+    },
+    {
+      "startTime": 348,
+      "endTime": 432,
+      "title": "Google launches Gemini 4 Live with 3x..."
+    },
+    {
+      "startTime": 432,
+      "endTime": 506,
+      "title": "OpenAI drops Dots agent price by..."
+    },
+    {
+      "startTime": 506,
+      "endTime": 581,
+      "title": "DeepMind releases Cellgemma open model..."
+    },
+    {
+      "startTime": 581,
+      "endTime": 617,
+      "title": "Outro"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Wed, 02 Dec 2026 11:36:20 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 11:34:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 3, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-03.mp3</link>
+            <guid>ai-briefing-2026-12-03</guid>
+            <pubDate>Thu, 03 Dec 2026 11:34:50 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 3, 2026.</p>
+<p>1. Top Story: Jensen Huang admits chip diversion to China in 12-hour closed-door testimony</p>
+<p>Why it matters: Huang's admission of chip diversion to China during closed-door congressional testimony is a material escalation from his earlier denials, with direct implications for Nvidia's export compliance posture and future chip sales restrictions.</p>
+<p>Caveat: Details come from TechCrunch's summary of a closed-door session; no official transcript or congressional findings have been released.</p>
+<p><a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/">TechCrunch AI</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics">The Verge AI</a></p>
+<p>2. Policy &amp; Regulation Watch: NSA, CISA warn of AI encryption threats; major tech firms urge post-quantum migration</p>
+<p>Why it matters: A joint government warning backed by Amazon, Anthropic, Apple, Google, Microsoft, and OpenAI signals that AI-enabled cryptanalysis is now treated as an operational threat by both government and industry, accelerating the timeline for post-quantum migration.</p>
+<p>Caveat: The NSA references 'unspecified recent discoveries' without disclosing what was broken or by whom, making it impossible to independently assess the actual threat level.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">The Verge AI</a> · <a href="https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/">The Decoder</a> · <a href="https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/">404 Media</a></p>
+<p>3. Research Breakthrough: Clay Institute unsure who gets $1M Riemann prize after Claude-assisted proof</p>
+<p>Why it matters: The Riemann hypothesis proof, with Anthropic's Claude handling execution while mathematician Levent Alpöge provided the ideas, creates a landmark precedent for how mathematical prizes and academic credit are assigned in the AI era.</p>
+<p>Caveat: The article does not detail the proof's peer-review status or whether the mathematical community has independently verified it.</p>
+<p><a href="https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/">The Decoder</a></p>
+<p>4. Product &amp; Tool Watch: Google launches Gemini 4 Live with 3x speed boost and proactive video alerts</p>
+<p>Why it matters: A 0.39-second response latency and unprompted proactive video narration represent a meaningful step toward ambient AI assistants that act without being asked, directly relevant to how developers build real-time voice and vision applications.</p>
+<p>Caveat: Google's speed and benchmark claims are self-reported; Gemini 4 Live ranks fourth on the Tau-Voice 2.0 customer service benchmark, not first.</p>
+<p><a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch">The Verge AI</a> · <a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/">Ars Technica AI</a> · <a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/">The Decoder</a></p>
+<p>5. Product &amp; Tool Watch: OpenAI drops Dots agent price by $80/month, expands to ChatGPT Plus globally</p>
+<p>Why it matters: Moving always-on AI agents from a $100/month Pro tier to the $20/month Plus tier dramatically expands the addressable user base and signals OpenAI's intent to make persistent agents a mainstream consumer feature before Meta and Anthropic reach European markets.</p>
+<p>Caveat: No independent productivity benchmarks for Dots have been published, and the European expansion excludes the ChatGPT Wallet payment feature.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">TechCrunch AI</a> · <a href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/">The Decoder</a></p>
+<p>6. Research Breakthrough: DeepMind releases Cellgemma open model predicting how drugs alter cell behavior</p>
+<p>Why it matters: Cellgemma enables academic labs to predict drug-cell interactions computationally without physical experiments, potentially accelerating drug discovery pipelines at a fraction of the cost of wet-lab screening.</p>
+<p>Caveat: The only published result is a single early lab test on thyroid cancer cells; no peer-reviewed validation or large-scale clinical evidence has been presented.</p>
+<p><a href="https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/">The Decoder</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:25 Jensen Huang admits chip diversion to...</p>
+<p>00:02:18 NSA, CISA warn of AI encryption threats;...</p>
+<p>00:04:00 Clay Institute unsure who gets $1M...</p>
+<p>00:05:48 Google launches Gemini 4 Live with 3x...</p>
+<p>00:07:12 OpenAI drops Dots agent price by...</p>
+<p>00:08:26 DeepMind releases Cellgemma open model...</p>
+<p>00:09:41 Outro</p>]]></description>
+            <enclosure length="14813977" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-03.mp3"/>
+                    <itunes:duration>617</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>337</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-03.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-03.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="25" duration="112">Jensen Huang admits chip diversion to...</podcast:soundbite>
+            <podcast:soundbite startTime="138" duration="100">NSA, CISA warn of AI encryption threats;...</podcast:soundbite>
+            <podcast:soundbite startTime="240" duration="107">Clay Institute unsure who gets $1M...</podcast:soundbite>
+            <podcast:soundbite startTime="348" duration="82">Google launches Gemini 4 Live with 3x...</podcast:soundbite>
+            <podcast:soundbite startTime="432" duration="73">OpenAI drops Dots agent price by...</podcast:soundbite>
+            <podcast:soundbite startTime="506" duration="74">DeepMind releases Cellgemma open model...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 2, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-02.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="256" duration="64">OpenAI models deliver a year of chip...</podcast:soundbite>
             <podcast:soundbite startTime="321" duration="66">Google releases Gemini 4 Neon, its fourth...</podcast:soundbite>
             <podcast:soundbite startTime="389" duration="60">OpenAI grants four independent auditors...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — November 18, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-11-18.mp3</link>
-            <guid>ai-briefing-2026-11-18</guid>
-            <pubDate>Wed, 18 Nov 2026 11:29:51 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for November 18, 2026.</p>
-<p>1. Top Story: OpenAI releases GPT-6.2 Astra and Sol with lower API prices</p>
-<p>Why it matters: GPT-6.2 Astra is the first released model to hit OpenAI's own 'High' threshold for AI self-improvement risk, a capability milestone that changes how builders should think about model oversight; Sol offers cheaper inference for production workloads.</p>
-<p>Caveat: Benchmark gains come partly from OpenAI's own reporting, and the self-improvement threshold classification has not been independently verified.</p>
-<p><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol">OpenAI Blog</a> · <a href="https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/">The Decoder</a> · <a href="https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/">Simon Willison</a> · <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">Hacker News (AI)</a></p>
-<p>2. AI Business Watch: Nvidia posts record Q3, rejects Huang return, and exits China market</p>
-<p>Why it matters: Nvidia's board formally closing the door on Huang's return while simultaneously announcing a China exit and facing SEC and DOJ probes signals a structural strategic pivot that will reshape the AI chip supply chain for years.</p>
-<p>Caveat: The China exit's revenue impact has not been quantified by Nvidia, and the SEC and DOJ investigations are in early stages with no findings.</p>
-<p><a href="https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang">The Verge AI</a> · <a href="https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/">TechCrunch AI</a> · <a href="https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update">The Verge AI</a> · <a href="https://www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement">The Verge AI</a> · <a href="https://arstechnica.com/tech-policy/2026/11/trump-was-in-bed-with-jensen-critics-balk-at-huangs-wish-to-return-to-nvidia/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/">TechCrunch AI</a> · <a href="https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/">Stratechery</a></p>
-<p>3. Product &amp; Tool Watch: Microsoft reframes Copilot as the OS for work at Ignite, embeds Office inside it</p>
-<p>Why it matters: Inverting the relationship so that Word, Excel, and PowerPoint run inside Copilot rather than alongside it is a fundamental UX and platform architecture shift that will change how enterprise developers build and integrate productivity tooling.</p>
-<p>Caveat: No pricing changes or availability timeline for always-on agents were disclosed, and the 'new OS' framing is marketing language without a technical specification.</p>
-<p><a href="https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/">Ars Technica AI</a> · <a href="https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now">The Verge AI</a> · <a href="https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/">Stratechery</a></p>
-<p>4. Product &amp; Tool Watch: Google rebrands Spark as Gemini Tasks and makes it free for all users</p>
-<p>Why it matters: A free, always-available AI agent that can call businesses, make purchases via Google Pay, and manage calendars represents a significant escalation in the consumer agentic AI race and sets a new baseline expectation for what free AI products do.</p>
-<p>Caveat: Tasks is currently US-only for the purchasing and calling features, and no data on task success rates or failure modes has been disclosed.</p>
-<p><a href="https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free">The Verge AI</a> · <a href="https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/">TechCrunch AI</a> · <a href="https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/">TechCrunch AI</a></p>
-<p>5. AI Business Watch: Isomorphic Labs raises $5 billion to push AI drug candidates into clinical trials</p>
-<p>Why it matters: A $5 billion raise just six months after a $2.1 billion round signals that institutional capital is now betting on AI drug discovery moving from computational results to actual human trials, a transition that would validate the entire field.</p>
-<p>Caveat: Isomorphic has no approved drugs yet and has not disclosed which specific drug candidates are entering trials or on what timeline.</p>
-<p><a href="https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/">TechCrunch AI</a> · <a href="https://the-decoder.com/isomorphic-labs-raises-5-billion-in-its-second-mega-round-within-six-months/">The Decoder</a> · <a href="https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/">TechCrunch AI</a></p>
-<p>6. Research Breakthrough: Harvard study finds AI coding agents shifted the engineering bottleneck to code review</p>
-<p>Why it matters: If the bottleneck has moved from writing code to reviewing it, the productivity gains from AI coding agents are being partially offset by a new constraint that current tooling does not address, which has direct implications for how engineering teams should invest in AI.</p>
-<p>Caveat: The article is a secondary summary of the research; the original methodology, sample size, and whether results generalize beyond the study's specific organizations are not detailed.</p>
-<p><a href="https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/">Hacker News (AI)</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:29 OpenAI releases GPT-6.2 Astra and Sol...</p>
-<p>00:02:14 Nvidia posts record Q3, rejects Huang...</p>
-<p>00:04:26 Microsoft reframes Copilot as the OS for...</p>
-<p>00:05:51 Google rebrands Spark as Gemini Tasks and...</p>
-<p>00:07:26 Isomorphic Labs raises $5 billion to push...</p>
-<p>00:09:00 Harvard study finds AI coding agents...</p>
-<p>00:10:10 Outro</p>]]></description>
-            <enclosure length="15599081" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-18.mp3"/>
-                    <itunes:duration>650</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>322</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-18.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-18.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="29" duration="103">OpenAI releases GPT-6.2 Astra and Sol...</podcast:soundbite>
-            <podcast:soundbite startTime="134" duration="120">Nvidia posts record Q3, rejects Huang...</podcast:soundbite>
-            <podcast:soundbite startTime="266" duration="84">Microsoft reframes Copilot as the OS for...</podcast:soundbite>
-            <podcast:soundbite startTime="351" duration="93">Google rebrands Spark as Gemini Tasks and...</podcast:soundbite>
-            <podcast:soundbite startTime="446" duration="93">Isomorphic Labs raises $5 billion to push...</podcast:soundbite>
-            <podcast:soundbite startTime="540" duration="68">Harvard study finds AI coding agents...</podcast:soundbite>
         </item>
     </channel>
 </rss>

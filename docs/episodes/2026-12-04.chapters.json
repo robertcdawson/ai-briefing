@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 4, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 38,
+      "title": "Intro"
+    },
+    {
+      "startTime": 38,
+      "endTime": 140,
+      "title": "Senators accuse Jensen Huang of lying to..."
+    },
+    {
+      "startTime": 140,
+      "endTime": 258,
+      "title": "Bitcoin drops to two-year low as AI..."
+    },
+    {
+      "startTime": 258,
+      "endTime": 353,
+      "title": "OpenAI discloses models increasingly..."
+    },
+    {
+      "startTime": 353,
+      "endTime": 422,
+      "title": "Alibaba releases Qwen4 open model at 6x..."
+    },
+    {
+      "startTime": 422,
+      "endTime": 501,
+      "title": "Google releases MedGemma 2 open..."
+    },
+    {
+      "startTime": 501,
+      "endTime": 586,
+      "title": "AI shopping agents barely registered..."
+    },
+    {
+      "startTime": 586,
+      "endTime": 616,
+      "title": "Outro"
+    }
+  ]
+}

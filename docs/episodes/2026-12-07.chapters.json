@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 7, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 39,
+      "title": "Intro"
+    },
+    {
+      "startTime": 39,
+      "endTime": 207,
+      "title": "NSA moves to restrict AI-assisted..."
+    },
+    {
+      "startTime": 207,
+      "endTime": 344,
+      "title": "Clay Institute calls Riemann proof..."
+    },
+    {
+      "startTime": 344,
+      "endTime": 433,
+      "title": "Attorney General clears Nvidia of crimes..."
+    },
+    {
+      "startTime": 433,
+      "endTime": 532,
+      "title": "OpenAI CFO admits $3B ad revenue figure..."
+    },
+    {
+      "startTime": 532,
+      "endTime": 620,
+      "title": "Widely shared guide catalogs common LLM..."
+    },
+    {
+      "startTime": 620,
+      "endTime": 696,
+      "title": "Vibe-coding startup Anything shuts down..."
+    },
+    {
+      "startTime": 696,
+      "endTime": 729,
+      "title": "Outro"
+    }
+  ]
+}

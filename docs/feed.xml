@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Mon, 07 Dec 2026 11:31:35 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 11:29:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 8, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.mp3</link>
+            <guid>ai-briefing-2026-12-08</guid>
+            <pubDate>Tue, 08 Dec 2026 11:29:56 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 8, 2026.</p>
+<p>1. Top Story: Nvidia's secret deal with Beijing regulators helped Chinese AI labs train frontier models</p>
+<p>Why it matters: If confirmed, a secret regulatory arrangement that enabled DeepSeek and other Chinese labs to access restricted Nvidia technology would represent a major escalation of the chip export control story and directly undercut Huang's congressional testimony.</p>
+<p>Caveat: The article relies on DeepSeek's own claims about the technology it used; the terms and existence of any formal Nvidia-Beijing deal have not been independently verified.</p>
+<p><a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">TechCrunch AI</a></p>
+<p>2. Product &amp; Tool Watch: Nvidia, Microsoft, OpenAI, and Notion commit to AI agent interoperability standards</p>
+<p>Why it matters: A cross-industry commitment to shared context standards could reduce lock-in and let developers build agents that work across platforms, significantly lowering integration friction for multi-agent workflows.</p>
+<p>Caveat: The announcement is a pledge, not a shipped protocol; no timeline, governance body, or enforcement mechanism is specified.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">The Verge AI</a></p>
+<p>3. Policy &amp; Regulation Watch: State attorneys general investigate Apple Watch always-listening AI features for privacy violations</p>
+<p>Why it matters: A multi-state AG investigation into ambient AI listening on a mass-market wearable could set binding precedent for how always-on AI features must obtain consent, affecting every device maker building similar capabilities.</p>
+<p>Caveat: The investigation is at an early inquiry stage with no formal charges or subpoenas reported; outcomes and timeline are unknown.</p>
+<p><a href="https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/">404 Media</a></p>
+<p>4. AI Culture Signal: Companies increasingly blame AI for layoffs even when economics are the real driver</p>
+<p>Why it matters: If AI is being systematically overcredited for job cuts, it distorts public policy debates, inflates fear among workers, and muddies the signal researchers and policymakers use to measure AI's actual labor market impact.</p>
+<p>Caveat: The 59% HR-leader survey figure on deliberate overstatement is from a late-2025 survey whose methodology and sample size are not detailed in the article.</p>
+<p><a href="https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/">The Decoder</a></p>
+<p>5. Open Source Watch: Cohere releases Transcribe 2 open-weight model topping speech recognition benchmarks</p>
+<p>Why it matters: An open-weight ASR model that leads benchmarks and includes a dictation-optimized clean-speech mode gives developers a strong self-hostable alternative to proprietary transcription APIs.</p>
+<p>Caveat: Benchmark rankings come from Cohere's own reporting; no independent third-party evaluation has been published yet.</p>
+<p><a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">TechCrunch AI</a> · <a href="https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/">The Decoder</a> · <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">Simon Willison</a></p>
+<p>6. AI Culture Signal: Suno launches AI music label based on human creative effort, methodology undisclosed</p>
+<p>Why it matters: Suno's labeling framework could set an industry precedent for how AI-assisted creative work is disclosed, directly relevant as Tidal simultaneously purges 29 million unlabeled AI tracks.</p>
+<p>Caveat: Suno has not explained how it measures human creative contribution, making the label's credibility and consistency impossible to verify.</p>
+<p><a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">TechCrunch AI</a> · <a href="https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/">The Decoder</a> · <a href="https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/">Ars Technica AI</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:34 Nvidia's secret deal with Beijing...</p>
+<p>00:02:58 Nvidia, Microsoft, OpenAI, and Notion...</p>
+<p>00:04:57 State attorneys general investigate Apple...</p>
+<p>00:06:29 Companies increasingly blame AI for...</p>
+<p>00:07:58 Cohere releases Transcribe 2 open-weight...</p>
+<p>00:09:30 Suno launches AI music label based on...</p>
+<p>00:11:02 Outro</p>]]></description>
+            <enclosure length="17078814" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.mp3"/>
+                    <itunes:duration>712</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>342</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="34" duration="120">Nvidia&apos;s secret deal with Beijing...</podcast:soundbite>
+            <podcast:soundbite startTime="178" duration="118">Nvidia, Microsoft, OpenAI, and Notion...</podcast:soundbite>
+            <podcast:soundbite startTime="297" duration="91">State attorneys general investigate Apple...</podcast:soundbite>
+            <podcast:soundbite startTime="389" duration="87">Companies increasingly blame AI for...</podcast:soundbite>
+            <podcast:soundbite startTime="478" duration="90">Cohere releases Transcribe 2 open-weight...</podcast:soundbite>
+            <podcast:soundbite startTime="570" duration="90">Suno launches AI music label based on...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 7, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-07.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="343" duration="113">OpenAI chief scientist releases internal...</podcast:soundbite>
             <podcast:soundbite startTime="457" duration="93">Amazon acquires Decart AI optimization...</podcast:soundbite>
             <podcast:soundbite startTime="552" duration="90">GPT-6.2 Astra produces first...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — November 23, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-11-23.mp3</link>
-            <guid>ai-briefing-2026-11-23</guid>
-            <pubDate>Mon, 23 Nov 2026 11:28:43 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for November 23, 2026.</p>
-<p>1. Top Story: AI coding agents solve fewer than one in ten real workplace tasks</p>
-<p>Why it matters: The gap between isolated benchmark performance and messy real-world developer workflows is now quantified, directly challenging teams building or deploying coding agents for production use.</p>
-<p>Caveat: The simulated workplace methodology may not perfectly replicate all real developer environments, and the specific task mix could skew results.</p>
-<p><a href="https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/">The Decoder</a></p>
-<p>2. Research Breakthrough: METR warns AI capability gains are outpacing safety evaluation methods</p>
-<p>Why it matters: If safety evaluations can no longer keep pace with model improvement rates, the entire framework for responsible deployment decisions is undermined — a critical concern for builders and policymakers alike.</p>
-<p>Caveat: METR also notes current tests may overestimate real-world model capabilities, creating uncertainty in both directions.</p>
-<p><a href="https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/">The Decoder</a></p>
-<p>3. Research Breakthrough: Security researchers expose stolen keys and snooping at cheap AI inference providers</p>
-<p>Why it matters: Developers routing production workloads through third-party inference resellers face real credential theft and data exposure risks, making provider vetting a critical security practice.</p>
-<p>Caveat: The Dragos research used fake requests as bait, so the full scope of exposure for real production traffic remains unknown.</p>
-<p><a href="https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users/">The Decoder</a></p>
-<p>4. Product &amp; Tool Watch: Perplexity launches Monitor API for continuous scheduled web search with webhooks</p>
-<p>Why it matters: Persistent, event-driven web monitoring as a developer primitive enables a new class of agents that react to world changes rather than waiting for user queries — a meaningful shift in agentic architecture.</p>
-<p>Caveat: No pricing details or rate limits were disclosed, and Perplexity's decision model filtering quality is unverified by independent testing.</p>
-<p><a href="https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/">The Decoder</a></p>
-<p>5. Product &amp; Tool Watch: Meta Muse agent now shops Walmart on your behalf for Black Friday deals</p>
-<p>Why it matters: This is one of the first live deployments of a major AI agent completing real retail purchases at scale, with Walmart's Agent Gateway providing a model for how retailers can safely expose commerce APIs to agents.</p>
-<p>Caveat: The data-mixing privacy concern flagged in prior coverage of Muse has not been publicly resolved, raising questions about safety of agent-managed purchases.</p>
-<p><a href="https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday">The Verge AI</a></p>
-<p>6. Policy &amp; Regulation Watch: OpenAI chief scientist proposes framework for measuring and limiting AI development speed</p>
-<p>Why it matters: A credible internal proposal for AI development speed limits from a frontier lab's chief scientist signals the governance conversation is moving from abstract principles to operational metrics.</p>
-<p>Caveat: The article is a brief excerpt with no details on the specific metrics proposed or whether OpenAI leadership endorses the framework.</p>
-<p><a href="https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/">TechCrunch AI</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:33 AI coding agents solve fewer than one in...</p>
-<p>00:02:25 METR warns AI capability gains are...</p>
-<p>00:04:08 Security researchers expose stolen keys...</p>
-<p>00:05:47 Perplexity launches Monitor API for...</p>
-<p>00:07:16 Meta Muse agent now shops Walmart on your...</p>
-<p>00:08:51 OpenAI chief scientist proposes framework...</p>
-<p>00:10:09 Outro</p>]]></description>
-            <enclosure length="15453351" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-23.mp3"/>
-                    <itunes:duration>644</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>327</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-23.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-23.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="33" duration="111">AI coding agents solve fewer than one in...</podcast:soundbite>
-            <podcast:soundbite startTime="145" duration="101">METR warns AI capability gains are...</podcast:soundbite>
-            <podcast:soundbite startTime="248" duration="97">Security researchers expose stolen keys...</podcast:soundbite>
-            <podcast:soundbite startTime="347" duration="87">Perplexity launches Monitor API for...</podcast:soundbite>
-            <podcast:soundbite startTime="436" duration="94">Meta Muse agent now shops Walmart on your...</podcast:soundbite>
-            <podcast:soundbite startTime="531" duration="77">OpenAI chief scientist proposes framework...</podcast:soundbite>
         </item>
     </channel>
 </rss>

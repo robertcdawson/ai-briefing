@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 8, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 34,
+      "title": "Intro"
+    },
+    {
+      "startTime": 34,
+      "endTime": 178,
+      "title": "Nvidia's secret deal with Beijing..."
+    },
+    {
+      "startTime": 178,
+      "endTime": 297,
+      "title": "Nvidia, Microsoft, OpenAI, and Notion..."
+    },
+    {
+      "startTime": 297,
+      "endTime": 389,
+      "title": "State attorneys general investigate Apple..."
+    },
+    {
+      "startTime": 389,
+      "endTime": 478,
+      "title": "Companies increasingly blame AI for..."
+    },
+    {
+      "startTime": 478,
+      "endTime": 570,
+      "title": "Cohere releases Transcribe 2 open-weight..."
+    },
+    {
+      "startTime": 570,
+      "endTime": 662,
+      "title": "Suno launches AI music label based on..."
+    },
+    {
+      "startTime": 662,
+      "endTime": 712,
+      "title": "Outro"
+    }
+  ]
+}

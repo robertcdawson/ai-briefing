@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Tue, 08 Dec 2026 11:29:56 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 11:39:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 9, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-09.mp3</link>
+            <guid>ai-briefing-2026-12-09</guid>
+            <pubDate>Wed, 09 Dec 2026 11:39:39 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 9, 2026.</p>
+<p>1. Policy &amp; Regulation Watch: Anthropic bans Claude from cryptanalysis research citing AI encryption breakthroughs</p>
+<p>Why it matters: This is the first major AI lab to hard-block an entire research domain at the model level, signaling that the cryptography threat is now operationally real enough to warrant product-level restrictions rather than just policy statements.</p>
+<p>Caveat: Anthropic has not disclosed the specific vulnerabilities or breakthroughs that triggered the ban, making independent assessment of the threat level impossible.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch AI</a> · <a href="https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/">The Decoder</a> · <a href="https://simonwillison.net/2026/Dec/8/anthropic/">Simon Willison</a></p>
+<p>2. Policy &amp; Regulation Watch: DOJ unseals indictment charging three men with diverting Nvidia GPUs to Megaspeed</p>
+<p>Why it matters: The first formal federal indictment directly naming Megaspeed turns the chip-diversion story from congressional allegation into active criminal prosecution, raising the legal stakes for Nvidia's compliance posture.</p>
+<p>Caveat: The indictment covers alleged intermediaries, not Nvidia itself; no charges have been filed against Nvidia executives.</p>
+<p><a href="https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/">TechCrunch AI</a></p>
+<p>3. Policy &amp; Regulation Watch: Microsoft president warns humanity has lost control of AI, urges legislation</p>
+<p>Why it matters: A sitting president of one of the world's largest AI deployers publicly calling for mandatory pre-release testing and model halting is a significant shift in industry posture that could accelerate legislative momentum.</p>
+<p>Caveat: Smith's call for regulation may serve Microsoft's competitive interests by raising compliance barriers for smaller rivals; no specific legislative proposal was tabled.</p>
+<p><a href="https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/">TechCrunch AI</a> · <a href="https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/">Ars Technica AI</a></p>
+<p>4. Policy &amp; Regulation Watch: New York Times sues SpaceX alleging Grok trained on and reproduces copyrighted articles</p>
+<p>Why it matters: The NYT is extending its copyright litigation strategy to SpaceXAI's Grok, and its demand that all Grok models trained on its articles be destroyed sets an aggressive remedies precedent for the industry.</p>
+<p>Caveat: The lawsuit is newly filed with no rulings; the NYT has filed similar suits against OpenAI, Microsoft, and Perplexity with mixed early outcomes.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright">The Verge AI</a> · <a href="https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/">TechCrunch AI</a></p>
+<p>5. Product &amp; Tool Watch: Google releases Nano Banana 3 image model with layers, transparency, and 8K output</p>
+<p>Why it matters: Native layer support, SVG export, and per-object editing bring AI image generation meaningfully closer to professional non-destructive editing workflows, directly challenging Photoshop and Canva for design tasks.</p>
+<p>Caveat: Google's capability claims are self-reported; no independent benchmark comparison against Midjourney, DALL-E 4, or Adobe Firefly has been published.</p>
+<p><a href="https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator">The Verge AI</a> · <a href="https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/">TechCrunch AI</a> · <a href="https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/">The Decoder</a> · <a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/">Google DeepMind</a></p>
+<p>6. Research Breakthrough: UK AI Security Institute study finds LLMs outperform world-champion debaters at persuasion</p>
+<p>Why it matters: A large-scale review of 80,000+ participants showing AI doubles petition-signing rates and beats professional fundraisers quantifies the manipulation risk at a scale that should inform both product design and regulation.</p>
+<p>Caveat: The study was conducted by the UK's AI Security Institute, a government body with its own regulatory agenda; methodology details and which specific models were tested are not disclosed in the summary.</p>
+<p><a href="https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/">The Decoder</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:17 Anthropic bans Claude from cryptanalysis...</p>
+<p>00:00:46 DOJ unseals indictment charging three men...</p>
+<p>00:01:13 Microsoft president warns humanity has...</p>
+<p>00:01:38 New York Times sues SpaceX alleging Grok...</p>
+<p>00:01:58 Google releases Nano Banana 3 image model...</p>
+<p>00:02:19 UK AI Security Institute study finds LLMs...</p>
+<p>00:02:43 Outro</p>]]></description>
+            <enclosure length="4006512" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-09.mp3"/>
+                    <itunes:duration>167</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>343</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-09.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-09.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="17" duration="28">Anthropic bans Claude from cryptanalysis...</podcast:soundbite>
+            <podcast:soundbite startTime="46" duration="25">DOJ unseals indictment charging three men...</podcast:soundbite>
+            <podcast:soundbite startTime="73" duration="24">Microsoft president warns humanity has...</podcast:soundbite>
+            <podcast:soundbite startTime="98" duration="19">New York Times sues SpaceX alleging Grok...</podcast:soundbite>
+            <podcast:soundbite startTime="118" duration="19">Google releases Nano Banana 3 image model...</podcast:soundbite>
+            <podcast:soundbite startTime="139" duration="22">UK AI Security Institute study finds LLMs...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 8, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="411" duration="95">Anthropic hits 700M monthly MCP downloads...</podcast:soundbite>
             <podcast:soundbite startTime="508" duration="85">Jensen Huang denies Trump role in...</podcast:soundbite>
             <podcast:soundbite startTime="595" duration="89">Tidal bans AI-generated music December...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — November 24, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-11-24.mp3</link>
-            <guid>ai-briefing-2026-11-24</guid>
-            <pubDate>Tue, 24 Nov 2026 11:30:37 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for November 24, 2026.</p>
-<p>1. Top Story: Jensen Huang reinstated as Nvidia CEO after Trump pressures board directly</p>
-<p>Why it matters: Huang's return after only ~11 days resolves the immediate leadership vacuum at the world's most critical AI chip company, but the mechanism — a sitting president calling into a board meeting — sets a precedent for political intervention in major tech governance that will reverberate across the industry.</p>
-<p>Caveat: The full scope of the espionage investigation, Senate testimony, and Megaspeed blacklisting are all unresolved, meaning Huang's position remains legally and politically precarious.</p>
-<p><a href="https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated">The Verge AI</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang">The Verge AI</a> · <a href="https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated">The Verge AI</a> · <a href="https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return">The Verge AI</a> · <a href="https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/">TechCrunch AI</a> · <a href="https://the-decoder.com/nvidia-tried-life-without-jensen-huang-and-it-lasted-about-two-weeks/">The Decoder</a> · <a href="https://the-decoder.com/us-spies-tracked-nvidia-scandal-figures-ties-to-chinese-intelligence-for-over-a-year/">The Decoder</a> · <a href="https://stratechery.com/2026/the-individual-exception/">Stratechery</a></p>
-<p>2. Product &amp; Tool Watch: Anthropic launches Claude Ship agents to autonomously review and approve pull requests</p>
-<p>Why it matters: Claude Ship's PR Steward and Approvals agents directly address the code-review bottleneck that Harvard research identified as the new constraint in AI-assisted engineering workflows, potentially closing the loop on fully agentic software delivery pipelines.</p>
-<p>Caveat: The agents are launching in beta with no independent productivity benchmarks, and autonomous approval of PRs introduces new risk surfaces that Anthropic has not yet publicly addressed.</p>
-<p><a href="https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests">The Verge AI</a> · <a href="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/">TechCrunch AI</a></p>
-<p>3. Product &amp; Tool Watch: OpenAI makes GPT-6.2 Sol the default ChatGPT model worldwide</p>
-<p>Why it matters: Upgrading the default model for all ChatGPT users is the highest-leverage deployment decision OpenAI makes; the reported jump in image understanding from 47.4% to 71.7% and instruction-following to 78.1% will affect hundreds of millions of daily interactions.</p>
-<p>Caveat: The benchmark figures come entirely from OpenAI's internal tests with no independent third-party validation.</p>
-<p><a href="https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/">The Decoder</a></p>
-<p>4. Policy &amp; Regulation Watch: OpenAI chief scientist releases internal perplexity scores and proposes industry-wide AI speed limits</p>
-<p>Why it matters: Pachocki publicly releasing perplexity scores across the entire GPT lineage — including an unreleased model — and pushing for shared industry limits is a material escalation of the proposal first flagged last week, now with concrete metrics attached.</p>
-<p>Caveat: The proposal is still unilateral advocacy with no indication other frontier labs have agreed to adopt perplexity as a shared metric or accept any limits.</p>
-<p><a href="https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/">The Decoder</a></p>
-<p>5. AI Business Watch: Amazon acquires Decart AI optimization technology and team for $7.5 billion</p>
-<p>Why it matters: A $7.5B acquisition of an AI optimization firm timed to Trainium chip commercialization signals Amazon is vertically integrating the software stack needed to make its own silicon competitive with Nvidia — a strategic move with major implications for the cloud AI market.</p>
-<p>Caveat: The deal terms, what specific Decart technology is being acquired, and the timeline for Trainium chip sales have not been disclosed beyond the headline figure.</p>
-<p><a href="https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/">TechCrunch AI</a></p>
-<p>6. Research Breakthrough: GPT-6.2 Astra produces first machine-verifiable proof of Smoktunowicz gap theorem</p>
-<p>Why it matters: Astra independently chose a novel proof strategy because standard Mathlib foundations were missing, suggesting frontier models can now navigate genuine mathematical terra incognita rather than recombining known proofs — a meaningful capability threshold for AI-assisted research.</p>
-<p>Caveat: The leaderboard claim and novelty assessment come from Vals AI, a commercial evaluation firm, with no independent peer review of the mathematical result.</p>
-<p><a href="https://the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy/">The Decoder</a> · <a href="https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/">The Decoder</a> · <a href="https://simonwillison.net/2026/Nov/23/glm-54/">Simon Willison</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:41 Jensen Huang reinstated as Nvidia CEO...</p>
-<p>00:02:22 Anthropic launches Claude Ship agents to...</p>
-<p>00:04:05 OpenAI makes GPT-6.2 Sol the default...</p>
-<p>00:05:43 OpenAI chief scientist releases internal...</p>
-<p>00:07:37 Amazon acquires Decart AI optimization...</p>
-<p>00:09:12 GPT-6.2 Astra produces first...</p>
-<p>00:10:44 Outro</p>]]></description>
-            <enclosure length="16395100" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-24.mp3"/>
-                    <itunes:duration>683</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>328</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-24.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-24.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="41" duration="99">Jensen Huang reinstated as Nvidia CEO...</podcast:soundbite>
-            <podcast:soundbite startTime="142" duration="102">Anthropic launches Claude Ship agents to...</podcast:soundbite>
-            <podcast:soundbite startTime="245" duration="97">OpenAI makes GPT-6.2 Sol the default...</podcast:soundbite>
-            <podcast:soundbite startTime="343" duration="113">OpenAI chief scientist releases internal...</podcast:soundbite>
-            <podcast:soundbite startTime="457" duration="93">Amazon acquires Decart AI optimization...</podcast:soundbite>
-            <podcast:soundbite startTime="552" duration="90">GPT-6.2 Astra produces first...</podcast:soundbite>
         </item>
     </channel>
 </rss>

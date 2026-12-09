@@ -1,0 +1,83 @@
+AI Briefing — December 9, 2026
+Date: 2026-12-09
+
+Intro
+
+On December 9th, Anthropic banned Claude from any cryptanalysis research because of emerging threats in AI encryption.
+
+It's a shift from just warning people about cybersecurity risks to actually locking down the models.
+
+Policy & Regulation Watch: Anthropic bans Claude from cryptanalysis research citing AI encryption breakthroughs
+
+Earlier this month, the NSA started tightening restrictions around AI-assisted cryptography research.
+
+Now Anthropic has followed suit, putting a full ban on their latest Claude models for any kind of cryptanalysis.
+
+The ban covers all usage tiers, which means it might accidentally catch folks doing legitimate research in number theory.
+
+They're actively blocking models from trying to crack legacy encryption or post-quantum algorithms.
+Source: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+Source: https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+Source: https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/
+Source: https://simonwillison.net/2026/Dec/8/anthropic/
+
+Policy & Regulation Watch: DOJ unseals indictment charging three men with diverting Nvidia GPUs to Megaspeed
+
+The Department of Justice just unsealed an indictment against Shuwei 'Sam' Shao, who they say orchestrated shipping Nvidia GPUs to Megaspeed in China.
+
+The case also names Super Micro co-founder Yih-Shyan 'Wally' Liaw.
+
+The charges include violating export controls and conspiring to defraud the United States, which puts Nvidia in a tough spot legally.
+Source: https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
+Source: https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
+Source: https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/
+
+Policy & Regulation Watch: Microsoft president warns humanity has lost control of AI, urges legislation
+
+Microsoft president Brad Smith says cyberattack rates have effectively doubled in the back half of 2026.
+
+He's asking for laws that would force companies to test potentially dangerous models before they release them.
+
+Of course, heavy testing requirements would also make it a lot harder for smaller startups to compete with a giant like Microsoft.
+Source: https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
+Source: https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
+Source: https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+
+Policy & Regulation Watch: New York Times sues SpaceX alleging Grok trained on and reproduces copyrighted articles
+
+The New York Times is suing over SpaceX's Grok, and they want all models trained on their copyrighted articles destroyed.
+
+The Times has already filed similar suits against OpenAI and Microsoft.
+
+They claim Grok is diverting traffic away from their site and cutting into their subscription revenue.
+Source: https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright
+Source: https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/
+Source: https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+
+Product & Tool Watch: Google releases Nano Banana 3 image model with layers, transparency, and 8K output
+
+Google just put out its newest image model, Nano Banana 3, with support for 8K resolution and native transparency.
+
+It plugs right into Figma and Google's own services to make life easier for designers.
+
+Even with the upgrades, Google says they aren't changing the price from the last version.
+Source: https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator
+Source: https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
+Source: https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+Source: https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/
+Source: https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+
+Research Breakthrough: UK AI Security Institute study finds LLMs outperform world-champion debaters at persuasion
+
+A new study from the UK AI Security Institute says language models can now beat world-champion debaters at persuasion.
+
+They tested this on over 80,000 people and found that having a conversation with an AI doubled the rate of folks signing a petition.
+
+That kind of success rate is going to turn heads in both marketing and political campaigns.
+Source: https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/
+
+Outro
+
+That's the rundown for today.
+
+Catch y'all next time.

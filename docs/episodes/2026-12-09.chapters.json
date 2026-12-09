@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 9, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 17,
+      "title": "Intro"
+    },
+    {
+      "startTime": 17,
+      "endTime": 46,
+      "title": "Anthropic bans Claude from cryptanalysis..."
+    },
+    {
+      "startTime": 46,
+      "endTime": 73,
+      "title": "DOJ unseals indictment charging three men..."
+    },
+    {
+      "startTime": 73,
+      "endTime": 98,
+      "title": "Microsoft president warns humanity has..."
+    },
+    {
+      "startTime": 98,
+      "endTime": 118,
+      "title": "New York Times sues SpaceX alleging Grok..."
+    },
+    {
+      "startTime": 118,
+      "endTime": 139,
+      "title": "Google releases Nano Banana 3 image model..."
+    },
+    {
+      "startTime": 139,
+      "endTime": 163,
+      "title": "UK AI Security Institute study finds LLMs..."
+    },
+    {
+      "startTime": 163,
+      "endTime": 167,
+      "title": "Outro"
+    }
+  ]
+}

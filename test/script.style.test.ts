@@ -14,6 +14,7 @@ import {
 import type { ScriptResponse } from "../src/script.js";
 import type { RecentPhraseProfile, RecentStyleSnippets } from "../src/ledger.js";
 import type { StoryCluster } from "../src/types.js";
+import { withBroadcastDepth } from "./helpers/depth.js";
 
 const CLUSTERS: StoryCluster[] = [
   {
@@ -27,7 +28,7 @@ const CLUSTERS: StoryCluster[] = [
 ];
 
 function responseWithOutro(outro: string[]): ScriptResponse {
-  return {
+  return withBroadcastDepth({
     intro: ["Here is the setup.", "Here is why it matters."],
     segments: [
       {
@@ -37,7 +38,7 @@ function responseWithOutro(outro: string[]): ScriptResponse {
       },
     ],
     outro,
-  };
+  });
 }
 
 test("validateScriptResponse rejects the recurring outro molds", () => {
@@ -84,7 +85,7 @@ test("validateScriptResponse allows non-formulaic outros", () => {
 });
 
 test("segment prose may still use 'the gap between' — only the outro is scoped", () => {
-  const response: ScriptResponse = {
+  const response = withBroadcastDepth({
     intro: ["Here is the setup.", "Here is why it matters."],
     segments: [
       {
@@ -94,7 +95,7 @@ test("segment prose may still use 'the gap between' — only the outro is scoped
       },
     ],
     outro: ["A quiet day ends loudly.", "Back tomorrow."],
-  };
+  });
   validateScriptResponse(response, CLUSTERS);
 });
 

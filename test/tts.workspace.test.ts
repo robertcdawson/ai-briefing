@@ -6,6 +6,7 @@ import path from "node:path";
 import OpenAI from "openai";
 import { synthesize } from "../src/tts.js";
 import type { Episode } from "../src/types.js";
+import { withBroadcastDepth } from "./helpers/depth.js";
 
 test("synthesis owns a unique private workspace and leaves preplanted symlinks untouched", async (t) => {
   const root = await mkdtemp(path.join(tmpdir(), "tts-security-test-"));
@@ -24,9 +25,18 @@ test("synthesis owns a unique private workspace and leaves preplanted symlinks u
   const logs: string[] = [];
   t.mock.method(console, "log", (value: unknown) => { logs.push(String(value)); });
   t.mock.method(OpenAI.Audio.Speech.prototype, "create", async () => new Response("mock audio"));
+  const deep = withBroadcastDepth({
+    intro: ["Intro for the workspace ownership check."],
+    segments: [{ title: "Story", chunks: ["Story text with enough depth for the budget gate."], sourceUrls: [] }],
+    outro: ["Outro for the workspace ownership check."],
+  });
   const ep: Episode = {
-    date: "2026-09-19", title: "Test", intro: ["Intro"], outro: ["Outro"],
-    segments: [{ title: "Story", chunks: ["Story text"], sourceUrls: [] }],
+    date: "2026-09-19", title: "Test", intro: deep.intro, outro: deep.outro,
+    segments: deep.segments.map((segment) => ({
+      title: segment.title,
+      chunks: segment.chunks,
+      sourceUrls: segment.sourceUrls,
+    })),
     audioPath: "", byteLength: 0, durationSeconds: 0,
   };
   const oldDir = path.join(root, `ai-briefing-${ep.date}-${process.pid}`);

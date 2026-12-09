@@ -1,6 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { readFeedText, boundedArticles, assertNarrationBudget } from "../src/inputLimits.js";
+import {
+  readFeedText,
+  boundedArticles,
+  assertNarrationBudget,
+  minEpisodeWords,
+} from "../src/inputLimits.js";
 import { normaliseCluster, buildPriorCoverageBlock, buildUserPrompt as curatePrompt } from "../src/curate.js";
 import { buildUserPrompt as scriptPrompt } from "../src/script.js";
 import { assertSpeechBudget, synthesize } from "../src/tts.js";
@@ -8,9 +13,35 @@ import { resolveTTSProviderConfig } from "../src/ttsProvider.js";
 import { buildGeminiSpeechStyle } from "../src/geminiTts.js";
 import { buildChunkSpeechInstructions, resolveTTSDirection } from "../src/speakerProfiles.js";
 import type { Episode, StoryCluster } from "../src/types.js";
+import { withBroadcastDepth } from "./helpers/depth.js";
 
 const cluster: StoryCluster = { canonicalKey: "safe-story", category: "research", headline: "A study", whyItMatters: "Useful result", caveat: "Needs replication", sources: [{ url: "https://example.com/1", publisher: "Example" }] };
-const episode: Episode = { date: "2026-10-02", title: "Test", intro: ["Hello."], outro: ["Goodbye."], segments: [{ title: "Story", chunks: ["A reported result."], sourceUrls: [] }], audioPath: "", byteLength: 0, durationSeconds: 0 };
+const deep = withBroadcastDepth({
+  intro: ["Hello from the briefing for a normal-depth fixture."],
+  segments: [{
+    title: "Story",
+    chunks: [
+      "A reported result with enough spoken detail to clear the segment floor.",
+      "Builders should treat the finding as provisional until it is replicated.",
+    ],
+    sourceUrls: [],
+  }],
+  outro: ["That is the close for today."],
+});
+const episode: Episode = {
+  date: "2026-10-02",
+  title: "Test",
+  intro: deep.intro,
+  outro: deep.outro,
+  segments: deep.segments.map((segment) => ({
+    title: segment.title,
+    chunks: segment.chunks,
+    sourceUrls: segment.sourceUrls,
+  })),
+  audioPath: "",
+  byteLength: 0,
+  durationSeconds: 0,
+};
 
 test("RSS bytes are bounded with and without Content-Length, including multibyte text", async () => {
   assert.equal(await readFeedText(new Response("feed"), 4), "feed");
@@ -70,11 +101,40 @@ test("episode limits reject fan-out and huge output while accepting normal episo
   assert.throws(() => assertNarrationBudget({ ...episode, intro: Array(5).fill("x ".repeat(500)) }), /episode budget/);
 });
 
+test("episode limits reject skeleton scripts below the broadcast-depth floor", () => {
+  const stub: Episode = {
+    ...episode,
+    intro: ["On December 9th, a lab locked a research area."],
+    segments: [{
+      title: "Story",
+      chunks: [
+        "The ban covers every usage tier.",
+        "Independent labs cannot see the trigger.",
+        "That puts builders in a tough spot.",
+      ],
+      sourceUrls: [],
+    }],
+    outro: ["That's the rundown for today.", "Catch y'all next time."],
+  };
+  assert.throws(() => assertNarrationBudget(stub), /minimum depth/);
+  assert.ok(minEpisodeWords(6) > 700);
+  assert.ok(minEpisodeWords(1) < minEpisodeWords(6));
+});
+
 test("speech budget checks transformed fallback chunks and aggregate requests before synthesis", async () => {
   const config = resolveTTSProviderConfig({ TTS_PROVIDER: "openai" });
   assertSpeechBudget(episode, config);
   assert.throws(() => assertSpeechBudget(episode, { ...config, maxRequestChars: 5 }), /provider input budget/);
-  const many = { ...episode, intro: Array(12).fill("abc"), outro: Array(12).fill("def") };
+  // Many short chunks (each under maxRequestChars) clear per-part and episode
+  // depth floors but fan out past the aggregate request cap (MAX_TTS_REQUESTS = 24).
+  // Replace every part — a deep single-chunk segment would itself exceed maxRequestChars: 20.
+  const shortChunk = "a b c d e f g h"; // 15 chars, 8 words
+  const many = {
+    ...episode,
+    intro: Array(8).fill(shortChunk),
+    segments: [{ title: "Story", chunks: Array(12).fill(shortChunk), sourceUrls: [] }],
+    outro: Array(8).fill(shortChunk),
+  };
   assert.throws(() => assertSpeechBudget(many, { ...config, maxRequestChars: 20 }), /episode request budget/);
   // No provider key required: oversized input is rejected before credentials/network.
   const old = process.env.OPENAI_API_KEY;

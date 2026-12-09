@@ -13,6 +13,7 @@ import {
 import type { EarEditResponse } from "../src/earEdit.js";
 import type { ScriptCompletionClient, ScriptCompletionParams } from "../src/script.js";
 import type { Episode, StoryCluster } from "../src/types.js";
+import { withBroadcastDepth } from "./helpers/depth.js";
 
 const CLUSTERS: StoryCluster[] = [
   {
@@ -26,9 +27,7 @@ const CLUSTERS: StoryCluster[] = [
 ];
 
 function makeEpisode(): Episode {
-  return {
-    date: "2026-08-14",
-    title: "AI Briefing — August 14, 2026",
+  const deep = withBroadcastDepth({
     intro: ["Here is the setup.", "Here is why it matters."],
     segments: [
       {
@@ -40,6 +39,19 @@ function makeEpisode(): Episode {
       },
     ],
     outro: ["A quiet day ends loudly.", "Back tomorrow."],
+  });
+  return {
+    date: "2026-08-14",
+    title: "AI Briefing — August 14, 2026",
+    intro: deep.intro,
+    segments: deep.segments.map((segment) => ({
+      title: segment.title,
+      chunks: segment.chunks,
+      sourceUrls: segment.sourceUrls,
+      stance: segment.stance ?? undefined,
+      delivery: segment.delivery ?? undefined,
+    })),
+    outro: deep.outro,
     audioPath: "",
     byteLength: 0,
     durationSeconds: 0,
@@ -216,12 +228,14 @@ test("mergeEarEdit throws when intro or outro chunks are empty", () => {
 
 test("earEdit returns the edited episode and surfaces the edit log on success", async () => {
   const episode = makeEpisode();
-  // Trimmed by 2 of 22 total words (~9% drift) — comfortably inside the ±30%
-  // guard. The fixture episode is short, so the edit must stay close in
-  // length or it trips the same guard this suite exercises deliberately
-  // elsewhere.
+  // Small intro tweak stays inside the ±30% word-count guard and above the
+  // broadcast-depth floor that validateScriptResponse re-checks after merge.
+  const tighterIntro = [
+    "Here is the setup, tighter now.",
+    ...episode.intro.slice(1),
+  ];
   const response = editedResponseFrom(episode, {
-    intro: ["Here is the setup, tighter now."],
+    intro: tighterIntro,
     edits: [{ location: "intro", reason: "cut a warm-up sentence" }],
   });
   const client = fakeClient(() => ({ content: JSON.stringify(response) }));
@@ -230,7 +244,7 @@ test("earEdit returns the edited episode and surfaces the edit log on success", 
 
   assert.equal(result.edited, true);
   assert.deepEqual(result.edits, [{ location: "intro", reason: "cut a warm-up sentence" }]);
-  assert.deepEqual(result.episode.intro, ["Here is the setup, tighter now."]);
+  assert.deepEqual(result.episode.intro, tighterIntro);
   assert.equal(result.episode.segments[0]?.title, episode.segments[0]!.title);
   assert.equal(result.episode.segments[0]?.stance, episode.segments[0]!.stance);
 });
@@ -339,7 +353,8 @@ test("earEdit falls back to the next configured model after the first model erro
   });
 
   const episode = makeEpisode();
-  const goodResponse = editedResponseFrom(episode, { intro: ["Fallback model's tighter opening."] });
+  const fallbackIntro = ["Fallback model's tighter opening.", ...episode.intro.slice(1)];
+  const goodResponse = editedResponseFrom(episode, { intro: fallbackIntro });
   const requests: string[] = [];
   const client = fakeClient((params) => {
     requests.push(params.model);
@@ -350,7 +365,7 @@ test("earEdit falls back to the next configured model after the first model erro
   const result = await earEdit(episode, CLUSTERS, [], { completionClient: client, retryBaseMs: 0 });
 
   assert.equal(result.edited, true);
-  assert.deepEqual(result.episode.intro, ["Fallback model's tighter opening."]);
+  assert.deepEqual(result.episode.intro, fallbackIntro);
   assert.ok(requests.includes("primary/model"));
   assert.ok(requests.includes("fallback/model"));
 });

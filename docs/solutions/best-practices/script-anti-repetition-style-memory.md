@@ -74,7 +74,7 @@ The three-layer model above still holds, but two more layers now stack on top of
 | Daily moves | `INTRO_MOVES` / `OUTRO_MOVES` via salted `stableHash(date)` | Prescribe a *different structural shape* each day for the open/close; `SEGMENT_SHAPES` (salted by date + segment index) does the same job per story segment |
 | Style snippets | `loadRecentStyleSnippets(today, 8)` from `*.transcript.txt` | Feed last ~8 intro openers, outro openers, and sign-offs as **RECENTLY USED — do not reuse** |
 | Phrase tripwire | `buildRecentPhraseProfile` (`src/ledger.ts`) + `assertNoWornPhrases` (`src/script.ts`) | Count 3/4-word phrases by *episode coverage* across the last 8 transcripts; surface ≥3-episode phrases as worn-out in the prompt, hard-reject ≥4-episode phrases so the attempt re-rolls |
-| Validators | Hard-fail outro molds + soft `BANNED_SCRIPT_PHRASES` | Reject recycled constructions; 3 attempts per model so a mold hit can re-roll |
+| Validators | Hard-fail outro molds + soft `BANNED_SCRIPT_PHRASES` + broadcast-depth floor in `assertNarrationBudget` | Reject recycled constructions and skeleton scripts; 3 attempts per model so a mold/depth hit can re-roll |
 | Ear edit | `src/earEdit.ts`, a non-blocking post-script pass | Mechanically enforce the emphasis budget (cut warm-up sentences, break same-shape runs, collapse unearned triads) on a script the writer already produced |
 
 What changed:

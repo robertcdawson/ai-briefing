@@ -282,7 +282,7 @@ ${UNTRUSTED_DATA_RULE}
 Length and depth:
 - This is a solo show, not a fixed-length one. Let the news set the length: cover everything that matters, but keep the whole episode under about ten minutes (roughly 1500 spoken words total).
 - Scale depth to each story's importance score: give the lead story the most room and real explanation; treat minor items briefly. Prioritize explaining the most important item well over hitting any particular length.
-- Never pad. On a slow news day, a shorter episode with fewer, tighter segments is the right answer.
+- Never pad with filler, and never ship a stub. Each story segment must actually cover what happened, why it matters, and what's uncertain — typically at least several sentences (well over a hundred spoken words for a mid-importance item; more for the lead). A three-sentence skim is a failed segment, not a tight one. On a slow news day, fewer curated stories is the right answer, not six skeleton segments.
 
 Narration chunks:
 - Return each part as an array of short narration chunks (roughly a sentence or two each). The chunks are read back-to-back as one continuous monologue, so they must flow naturally in order.

@@ -41,7 +41,7 @@ TTS
 | RSS body | 2 MiB decoded bytes; cancel stream when exceeded (works without `Content-Length`) | `readFeedText` |
 | Per feed | 40 articles | `MAX_ARTICLES_PER_FEED` in `fetch.ts` |
 | Aggregate | 200 articles; skip title >300, source >100, URL >2048, excerpt >900 | `boundedArticles` |
-| Script shape | ≤6 stories; ≤24 chunks/part; ≤4000 chars/chunk; ≤18000 chars / 2400 words/episode | `assertNarrationBudget` |
+| Script shape | ≤6 stories; ≤24 chunks/part; ≤4000 chars/chunk; ≤18000 chars / 2400 words/episode; broadcast-depth floor (≥30 intro / ≥90 per segment / ≥12 outro words, and `70 + 120 × stories` episode-wide) | `assertNarrationBudget` |
 | TTS plan | Re-check narration budget on **transformed** speech text; ≤ provider `maxRequestChars` per request; ≤24 requests; ≤20000 chars total. Fail before the first paid call; never silently truncate | `assertSpeechBudget` |
 | Prompt encoding | `promptData` JSON-stringifies values and escapes `<>` / line/paragraph separators so untrusted text cannot open new prompt sections | `src/promptData.ts` |
 | Untrusted rule | `UNTRUSTED_DATA_RULE` is prepended in curate, script, and ear-edit prompts | same |

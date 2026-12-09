@@ -20,6 +20,7 @@ import {
 import type { ScriptCompletionClient, ScriptCompletionParams, ScriptResponse } from "../src/script.js";
 import type { StoryCluster } from "../src/types.js";
 import { HOST_IDENTITY, VOICE_EXEMPLARS } from "../src/voice.js";
+import { withBroadcastDepth } from "./helpers/depth.js";
 
 test("resolveScriptModels defaults to Sonnet for prose quality with cheaper fallbacks", () => {
   const expectedDefaults = [
@@ -216,6 +217,8 @@ test("buildSystemPrompt enforces hook, labels, concise transitions, and explaine
   assert.match(prompt, /Let the news set the length/);
   assert.match(prompt, /Scale depth to each story's importance/);
   assert.match(prompt, /under about ten minutes/);
+  assert.match(prompt, /never ship a stub/);
+  assert.match(prompt, /three-sentence skim is a failed segment/);
   assert.match(prompt, /potential impact both good and bad/);
   assert.match(prompt, /first segment title MUST begin "Top Story:/);
   assert.match(prompt, /Product & Tool Watch: \{headline\}/);
@@ -358,19 +361,14 @@ test("validateScriptResponse tolerates absent, null, or string stance but reject
       sources: [{ publisher: "Example News", url: "https://example.com/model-feature" }],
     },
   ];
-  const base = {
+  const base = withBroadcastDepth({
     intro: ["Here is the setup."],
+    segments: [{ title: "Top Story: A model ships a useful feature", chunks: ["A."], sourceUrls: ["https://example.com/model-feature"] }],
     outro: ["That is the close."],
-  };
+  });
 
   // Absent stance: fine.
-  validateScriptResponse(
-    {
-      ...base,
-      segments: [{ title: "Top Story: A model ships a useful feature", chunks: ["A."], sourceUrls: ["https://example.com/model-feature"] }],
-    },
-    clusters,
-  );
+  validateScriptResponse(base, clusters);
 
   // Explicit string stance: fine.
   validateScriptResponse(
@@ -378,9 +376,7 @@ test("validateScriptResponse tolerates absent, null, or string stance but reject
       ...base,
       segments: [
         {
-          title: "Top Story: A model ships a useful feature",
-          chunks: ["A."],
-          sourceUrls: ["https://example.com/model-feature"],
+          ...base.segments[0]!,
           stance: "This will ship on time.",
         },
       ],
@@ -420,10 +416,11 @@ test("validateScriptResponse tolerates absent, null, or string delivery but reje
       sources: [{ publisher: "Example News", url: "https://example.com/model-feature" }],
     },
   ];
-  const base = {
+  const base = withBroadcastDepth({
     intro: ["Here is the setup."],
+    segments: [{ title: "Top Story: A model ships a useful feature", chunks: ["A."], sourceUrls: ["https://example.com/model-feature"] }],
     outro: ["That is the close."],
-  };
+  });
 
   // Explicit string delivery: fine.
   validateScriptResponse(
@@ -431,9 +428,7 @@ test("validateScriptResponse tolerates absent, null, or string delivery but reje
       ...base,
       segments: [
         {
-          title: "Top Story: A model ships a useful feature",
-          chunks: ["A."],
-          sourceUrls: ["https://example.com/model-feature"],
+          ...base.segments[0]!,
           delivery: "flat — let the number speak",
         },
       ],
@@ -510,7 +505,7 @@ test("validateScriptResponse preserves segment count and source URLs", () => {
   ];
 
   validateScriptResponse(
-    {
+    withBroadcastDepth({
       intro: ["Here is the setup.", "And here is why it matters."],
       segments: [
         {
@@ -523,7 +518,7 @@ test("validateScriptResponse preserves segment count and source URLs", () => {
         },
       ],
       outro: ["That is the pattern.", "And that is the useful lens."],
-    },
+    }),
     clusters,
   );
 
@@ -559,7 +554,7 @@ test("validateScriptResponse preserves segment count and source URLs", () => {
     /sourceUrls do not match.*missing=.*model-feature.*extra=.*changed/,
   );
 
-  const omittedSourceResponse: ScriptResponse = {
+  const omittedSourceResponse = withBroadcastDepth({
     intro: ["Here is the setup.", "And here is why it matters."],
     segments: [
       {
@@ -569,7 +564,7 @@ test("validateScriptResponse preserves segment count and source URLs", () => {
       },
     ],
     outro: ["That is the pattern.", "And that is the useful lens."],
-  };
+  });
 
   assert.equal(reconcileScriptSourceUrls(omittedSourceResponse, clusters), 1);
   assert.deepEqual(omittedSourceResponse.segments[0]?.sourceUrls, [
@@ -697,7 +692,7 @@ test("validateScriptResponse allows tentative sourcing calibration", () => {
 
   for (const chunks of cases) {
     validateScriptResponse(
-      {
+      withBroadcastDepth({
         intro: ["Here is the setup.", "Here is why it matters."],
         segments: [
           {
@@ -707,7 +702,7 @@ test("validateScriptResponse allows tentative sourcing calibration", () => {
           },
         ],
         outro: ["The pattern is practical.", "Keep the signal clean."],
-      },
+      }),
       clusters,
     );
   }
@@ -865,7 +860,7 @@ test("writeScript falls back to the next configured model after empty choices", 
           {
             finish_reason: "stop",
             message: {
-              content: JSON.stringify({
+              content: JSON.stringify(withBroadcastDepth({
                 intro: ["Here is the setup.", "Here is why it matters."],
                 segments: [
                   {
@@ -875,7 +870,7 @@ test("writeScript falls back to the next configured model after empty choices", 
                   },
                 ],
                 outro: ["That is the pattern.", "That is the useful lens."],
-              }),
+              })),
             },
           },
         ],

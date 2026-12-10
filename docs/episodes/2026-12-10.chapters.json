@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 10, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 29,
+      "title": "Intro"
+    },
+    {
+      "startTime": 29,
+      "endTime": 161,
+      "title": "Anthropic study finds alignment failures..."
+    },
+    {
+      "startTime": 161,
+      "endTime": 258,
+      "title": "CIA reportedly shares top-secret China AI..."
+    },
+    {
+      "startTime": 258,
+      "endTime": 346,
+      "title": "Nvidia's 10-Q overflows with risk..."
+    },
+    {
+      "startTime": 346,
+      "endTime": 442,
+      "title": "Google globally rolls out Gemini..."
+    },
+    {
+      "startTime": 442,
+      "endTime": 532,
+      "title": "New research suggests AI's Jevons paradox..."
+    },
+    {
+      "startTime": 532,
+      "endTime": 615,
+      "title": "OpenAI and Moonshot add in-chat violence..."
+    },
+    {
+      "startTime": 615,
+      "endTime": 640,
+      "title": "Outro"
+    }
+  ]
+}

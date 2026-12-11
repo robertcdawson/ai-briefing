@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 11, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 24,
+      "title": "Intro"
+    },
+    {
+      "startTime": 24,
+      "endTime": 148,
+      "title": "Jensen Huang proposes Nvidia retain cloud..."
+    },
+    {
+      "startTime": 148,
+      "endTime": 237,
+      "title": "UK appeals court rules AI model weights..."
+    },
+    {
+      "startTime": 237,
+      "endTime": 326,
+      "title": "Google launches Gemini Transcribe 1 and..."
+    },
+    {
+      "startTime": 326,
+      "endTime": 418,
+      "title": "Anthropic officially launches Claude Duet..."
+    },
+    {
+      "startTime": 418,
+      "endTime": 514,
+      "title": "Black Forest Labs releases Flung 8B and..."
+    },
+    {
+      "startTime": 514,
+      "endTime": 609,
+      "title": "Swiss startup trains single AI model on..."
+    },
+    {
+      "startTime": 609,
+      "endTime": 657,
+      "title": "Outro"
+    }
+  ]
+}

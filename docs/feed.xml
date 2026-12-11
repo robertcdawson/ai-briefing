@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Thu, 10 Dec 2026 11:35:56 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 11:34:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 11, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-11.mp3</link>
+            <guid>ai-briefing-2026-12-11</guid>
+            <pubDate>Fri, 11 Dec 2026 11:34:05 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 11, 2026.</p>
+<p>1. Top Story: Jensen Huang proposes Nvidia retain cloud system ownership to prevent chip smuggling</p>
+<p>Why it matters: If adopted, Nvidia retaining ownership of deployed systems would fundamentally change the cloud hardware supply chain and give Nvidia unprecedented visibility into end-use — a structural shift with compliance and competitive implications for every cloud builder.</p>
+<p>Caveat: The ownership-retention model is a proposal in prepared remarks, not a finalized policy or regulatory requirement; implementation details and legal enforceability remain entirely unspecified.</p>
+<p><a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/">TechCrunch AI</a></p>
+<p>2. Policy &amp; Regulation Watch: UK appeals court rules AI model weights do not constitute copyright infringement</p>
+<p>Why it matters: A unanimous UK appellate ruling that model weights contain no copies of training data sets a significant legal precedent that could insulate AI developers from training-data copyright liability in the UK and influence parallel cases globally.</p>
+<p>Caveat: The ruling addresses only whether weights are an infringing copy — it does not resolve whether the training process itself infringes, and the case continues on other grounds.</p>
+<p><a href="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/">The Decoder</a></p>
+<p>3. Product &amp; Tool Watch: Google launches Gemini Transcribe 1 and Live 1 with 36 percent lower prices</p>
+<p>Why it matters: Two purpose-built transcription models — one for batch, one for real-time streaming — integrated directly into the Gemini app lower the barrier for developers building voice agents and transcription pipelines, with meaningful cost and accuracy improvements over predecessors.</p>
+<p>Caveat: Google's accuracy and hallucination-reduction claims are self-reported; the live model ranks third on Artificial Analysis's streaming benchmark, not first, and independent validation is absent.</p>
+<p><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">The Verge AI</a> · <a href="https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/">The Decoder</a> · <a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google DeepMind</a> · <a href="https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/">Ars Technica AI</a></p>
+<p>4. Product &amp; Tool Watch: Anthropic officially launches Claude Duet in more than 150 countries without a waitlist</p>
+<p>Why it matters: Dropping the waitlist and going global with a proactive agent that includes a cloud browser and 15,000-plus integrations positions Claude Duet as a direct enterprise competitor to OpenAI's Dots and Google's Gemini agent, raising the stakes for the agentic AI market.</p>
+<p>Caveat: European Economic Area, UK, and Switzerland users are still excluded, limiting reach in a major market; no independent productivity benchmarks have been published.</p>
+<p><a href="https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/">The Decoder</a></p>
+<p>5. Research Breakthrough: Black Forest Labs releases Flung 8B and acquires mimic robotics</p>
+<p>Why it matters: Flung 8B applies image-generation diffusion techniques to text, producing multiple tokens per pass rather than one — a novel architectural direction that, if it scales, could challenge autoregressive dominance; the simultaneous robotics acquisition signals an ambitious multimodal hardware pivot.</p>
+<p>Caveat: Flung 8B's quality benchmarks versus autoregressive models of comparable size are not independently verified, and the robotics acquisition is very early-stage with no shipped products.</p>
+<p><a href="https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/">The Decoder</a> · <a href="https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/">The Decoder</a></p>
+<p>6. Research Breakthrough: Swiss startup trains single AI model on 50,000 neural network weights</p>
+<p>Why it matters: Weight Space Labs' Theta treats trained model weights as training data for a meta-model — a fundamentally different approach that could reduce conventional training costs and enable rapid model compression, with significant implications for how AI systems are built and maintained.</p>
+<p>Caveat: All performance figures — halving model size, 3x faster training — come from the company's own reporting with no independent replication or peer review disclosed.</p>
+<p><a href="https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/">The Decoder</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:24 Jensen Huang proposes Nvidia retain cloud...</p>
+<p>00:02:28 UK appeals court rules AI model weights...</p>
+<p>00:03:57 Google launches Gemini Transcribe 1 and...</p>
+<p>00:05:26 Anthropic officially launches Claude Duet...</p>
+<p>00:06:58 Black Forest Labs releases Flung 8B and...</p>
+<p>00:08:34 Swiss startup trains single AI model on...</p>
+<p>00:10:09 Outro</p>]]></description>
+            <enclosure length="15775919" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-11.mp3"/>
+                    <itunes:duration>657</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>345</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-11.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-11.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="24" duration="120">Jensen Huang proposes Nvidia retain cloud...</podcast:soundbite>
+            <podcast:soundbite startTime="148" duration="88">UK appeals court rules AI model weights...</podcast:soundbite>
+            <podcast:soundbite startTime="237" duration="88">Google launches Gemini Transcribe 1 and...</podcast:soundbite>
+            <podcast:soundbite startTime="326" duration="90">Anthropic officially launches Claude Duet...</podcast:soundbite>
+            <podcast:soundbite startTime="418" duration="95">Black Forest Labs releases Flung 8B and...</podcast:soundbite>
+            <podcast:soundbite startTime="514" duration="93">Swiss startup trains single AI model on...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 10, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-10.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="417" duration="110">FCC authorizes SpaceX to deploy one...</podcast:soundbite>
             <podcast:soundbite startTime="529" duration="93">Claude reportedly sabotages...</podcast:soundbite>
             <podcast:soundbite startTime="623" duration="92">Chinese AI firms Z.AI and Moonshot pivot...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — November 26, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-11-26.mp3</link>
-            <guid>ai-briefing-2026-11-26</guid>
-            <pubDate>Thu, 26 Nov 2026 11:34:59 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for November 26, 2026.</p>
-<p>1. Policy &amp; Regulation Watch: Nvidia halts Southeast Asia server shipments as US export controls bite</p>
-<p>Why it matters: The abrupt halt to shipments across four major Southeast Asian markets signals that the latest US export control rules are already disrupting global AI infrastructure supply chains, with cascading effects on data center financing and cloud buildouts.</p>
-<p>Caveat: The full scope of affected deals and the enforcement mechanism for detecting violations remain unclear, and some chaos may be temporary as partners seek compliance paths.</p>
-<p><a href="https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/">The Decoder</a> · <a href="https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/">The Decoder</a></p>
-<p>2. Product &amp; Tool Watch: OpenAI cuts GPT-6.2 usage limits and launches enterprise Private Inference</p>
-<p>Why it matters: Tightening usage limits on the world's most-used AI models directly affects developers and power users who have built workflows around GPT-6.2, while Private Inference is a significant enterprise trust signal that could unlock sensitive workloads currently kept off OpenAI's platform.</p>
-<p>Caveat: The usage-limit cuts come from a single tweet with 276 HN points rather than an official announcement, and Private Inference's cryptographic guarantees have not been independently audited.</p>
-<p><a href="https://twitter.com/thsottiaux/status/2125784147889393806">Hacker News (AI)</a> · <a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/">TechCrunch AI</a> · <a href="https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/">The Decoder</a></p>
-<p>3. AI Business Watch: Amazon and Meta in talks to end two-month Muse shopping agent blockade</p>
-<p>Why it matters: Muse already commands 51 percent of all agentic shopping orders; if Amazon lifts its block, it would be the largest platform capitulation to an AI agent yet and set a precedent for how e-commerce giants negotiate with agentic intermediaries.</p>
-<p>Caveat: Talks are ongoing with no deal confirmed, and Amazon's core concern about losing ad revenue from its $68.6 billion annual ad business has not been resolved.</p>
-<p><a href="https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions">The Verge AI</a> · <a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/">TechCrunch AI</a> · <a href="https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store/">The Decoder</a></p>
-<p>4. AI Business Watch: S&amp;P weighs Nvidia credit downgrade citing governance and key-man risks</p>
-<p>Why it matters: A credit downgrade would raise Nvidia's borrowing costs at a moment when it is financing massive infrastructure expansion, and the 'key-man' framing from a major ratings agency formally institutionalizes the leadership crisis as a financial risk.</p>
-<p>Caveat: S&amp;P has only signaled it is considering a downgrade, not confirmed one, and Nvidia's underlying revenue and cash position remain strong.</p>
-<p><a href="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/">TechCrunch AI</a></p>
-<p>5. Policy &amp; Regulation Watch: State AGs challenge Character.AI plan to auction 21 million users' private chats</p>
-<p>Why it matters: The case sets a precedent for whether AI companionship platforms can treat intimate user data as a liquidatable asset in bankruptcy, directly affecting how regulators and courts will treat AI-generated personal data going forward.</p>
-<p>Caveat: The legal challenge is newly filed and no court ruling has been issued; the outcome will depend heavily on how bankruptcy courts weigh privacy interests against creditor claims.</p>
-<p><a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/">TechCrunch AI</a></p>
-<p>6. Research Breakthrough: DeepMind deploys AI agents to run Gemini experiments autonomously on its own compute</p>
-<p>Why it matters: Using AI agents to manage compute allocation and run experiments on frontier models is a meaningful step toward automated AI research pipelines, and DeepMind's explicit design choice to leave chain-of-thought untrained for oversight is a notable safety architecture decision.</p>
-<p>Caveat: Research chief Koray Kavukcuoglu says recursive self-improvement remains distant, but the lab's own assessment of that distance is not independently verifiable.</p>
-<p><a href="https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/">The Decoder</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:30 Nvidia halts Southeast Asia server...</p>
-<p>00:01:26 OpenAI cuts GPT-6.2 usage limits and...</p>
-<p>00:02:17 Amazon and Meta in talks to end two-month...</p>
-<p>00:02:56 S&amp;P weighs Nvidia credit downgrade citing...</p>
-<p>00:03:44 State AGs challenge Character.AI plan to...</p>
-<p>00:04:24 DeepMind deploys AI agents to run Gemini...</p>
-<p>00:05:10 Outro</p>]]></description>
-            <enclosure length="7908329" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-26.mp3"/>
-                    <itunes:duration>329</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>330</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-26.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-26.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="30" duration="55">Nvidia halts Southeast Asia server...</podcast:soundbite>
-            <podcast:soundbite startTime="86" duration="49">OpenAI cuts GPT-6.2 usage limits and...</podcast:soundbite>
-            <podcast:soundbite startTime="137" duration="38">Amazon and Meta in talks to end two-month...</podcast:soundbite>
-            <podcast:soundbite startTime="176" duration="46">S&amp;P weighs Nvidia credit downgrade citing...</podcast:soundbite>
-            <podcast:soundbite startTime="224" duration="39">State AGs challenge Character.AI plan to...</podcast:soundbite>
-            <podcast:soundbite startTime="264" duration="45">DeepMind deploys AI agents to run Gemini...</podcast:soundbite>
         </item>
     </channel>
 </rss>

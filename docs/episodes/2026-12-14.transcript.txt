@@ -1,0 +1,119 @@
+AI Briefing — December 14, 2026
+Date: 2026-12-14
+
+Intro
+
+For a while now, we have watched AI models get incredibly smart inside the browser window, but struggle the second they have to touch the physical world.
+
+Today is December 14th, and that boundary is starting to look awfully thin.
+
+Our lead story is about GPT-6.3 Astra figuring out how to run a robotic microfilm scanner mostly on its own, and later we will look at a live attack campaign targeting deployed AI agents.
+
+Top Story: GPT-6.3 Astra autonomously operates physical equipment and excels at 3D modeling
+
+The strangest part of the GPT-6.3 Astra reports rolling in this week is not that the model can generate a 3D asset or a video.
+
+It is that an AI system figured out how to operate a physical piece of archival hardware in twenty minutes.
+
+Historian Mark Humphries hooked Astra up to a robotic microfilm scanner using its Computer Use capabilities, and the model just taught itself the digitization workflow.
+
+Over on his blog, Simon Willison is evaluating the same system and calling it an absolute beast at creative workflows like 3D modeling.
+
+We are seeing frontier models cross the line from answering text prompts to driving physical and creative processes that usually require a trained human sitting at the desk.
+
+The catch is that these are individual anecdotes rather than rigorous benchmarks, so whether Astra can do this reliably in a messy production environment is still an open question.
+
+Speaking of messy environments, new data suggests the ceiling for autonomous work might be moving faster than we thought.
+Source: https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/
+Source: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+
+Research Breakthrough: Data shows AI task-handling horizon doubles every two to five months
+
+If you look at the current state of AI agents, your first thought is probably that they fall apart the second a task gets complicated or open-ended.
+
+You would be right today, but Benjamin Todd just published an analysis of METR data showing that the length of time an AI can autonomously handle a task is doubling every two to five months.
+
+The data covers notoriously fuzzy domains like legal analysis and philosophical reasoning, not just basic coding loops.
+
+Todd argues that AI systems could soon start improving their own learning algorithms, which would compress that timeline even further.
+
+That challenges the comfortable assumption that messy, real-world work is a permanent wall for AI — it may just be a temporary speed bump.
+
+Keep in mind that this doubling rate is an extrapolation from an analysis rather than a peer-reviewed guarantee, and projecting exponential growth into the future is always a gamble.
+
+But if agents are getting that much more capable, they are going to need better ways to write and check their own work.
+Source: https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/
+
+Research Breakthrough: Nvidia Research's Nanolize agents rebuild codebases with 45-59 percent less code
+
+For the last couple of years, we watched developers try to use single AI agents to refactor massive codebases, only to watch those agents hallucinate or write tests that simply rubber-stamped their own bad code.
+
+The obvious next step was to pit agents against each other, which brings us to Nvidia Research's new Nanolize system.
+
+Nvidia just dropped the code on GitHub for a multi-agent setup that rebuilds entire codebases from scratch, resulting in forty-five to fifty-nine percent less code.
+
+The structural trick here is a strict firewall that separates the agent writing the code from the agent designing the tests, preventing the system from gaming its own metrics.
+
+Anyone building agent pipelines can study and steal that design pattern today.
+
+The reality check is that Nvidia only reported these results on open-source projects, so we do not yet know if Nanolize will choke when it meets a twenty-year-old proprietary enterprise backend.
+
+And as these autonomous systems take on more responsibility, they are inevitably becoming targets themselves.
+Source: https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/
+
+Product & Tool Watch: Live malicious campaign AI Hulud actively targets and exploits deployed AI agents
+
+Security vendors make their money by finding threats that scare enterprise buyers into upgrading their protection, which is the exact lens you need to view the new AI Hulud campaign through.
+
+Researchers at a firm called air.security just documented this live, active malicious campaign that specifically targets deployed AI agents rather than traditional server infrastructure.
+
+This hit a nerve with practitioners immediately, racking up a hundred points and dozens of comments on Hacker News from developers realizing their autonomous pipelines are exposed.
+
+If this report holds up, it means agent hardening is an immediate operational requirement, not a theoretical exercise for next year.
+
+The source of the report is a commercial security vendor with a vested interest in publicizing agent vulnerabilities, and we have not seen independent confirmation of how far AI Hulud has actually spread.
+
+But while attackers are building new weapons, defenders are getting creative with how they waste an AI's time.
+Source: https://www.air.security/blog-posts/ai-hulud
+
+Research Breakthrough: Video game decoys delay autonomous AI hackers but stronger models bypass them
+
+If you are tasked with securing a network against automated scraping or hacking today, you might want to start looking at cognitive traps.
+
+New research covered by TechCrunch and The Decoder shows that deploying Tetris-style video game decoys can successfully hinder autonomous AI cyberattacks.
+
+The defense works by grabbing the AI agent's attention and forcing it to burn compute on completely irrelevant tasks, basically distracting the model until it times out.
+
+The problem is that the window for this specific trick is already closing, as the researchers found that newer, stronger models are already figuring out how to bypass the games.
+
+We also do not have the full methodology on which specific models fell for the traps, making it hard to know exactly how reliable this is in the wild.
+
+That tension between relying on an AI and realizing it might be outsmarting you is showing up in user surveys, too.
+Source: https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
+Source: https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/
+
+AI Culture Signal: Anthropic survey of 490,000 users finds widespread fear of losing independent thinking
+
+We finally have hard numbers on the psychological toll of outsourcing our brains to language models, and the results are fairly grim.
+
+Anthropic surveyed just over four hundred and ninety thousand users of Claude and Claude Code across a hundred and eighty countries.
+
+Roughly two hundred and fifteen thousand of those people brought up concerns about AI dependence entirely unprompted, and sixty-two percent of that group said they are already noticing their own over-reliance on the tool.
+
+According to TechCrunch, the single biggest specific worry people reported was losing the ability to think for themselves, making AI safety the top user request.
+
+This is the largest self-reported signal we have ever seen regarding how these tools are impacting human cognition in daily work.
+
+Naturally, Anthropic has a reputational incentive to highlight safety concerns, and this is a self-selected group of heavy Claude users rather than a random sample of the public.
+
+Still, it is a striking admission from the people who use these models the most.
+Source: https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+Source: https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/
+
+Outro
+
+You can draw a straight, uncomfortable line between Anthropic's users fearing they are losing their ability to think, and Benjamin Todd's data showing AI systems doubling their autonomous task length every few months.
+
+As the models get better at handling the messy, open-ended work, the human temptation to just hand over the keys is only going to get stronger.
+
+I'll talk to y'all tomorrow.

@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 14, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 31,
+      "title": "Intro"
+    },
+    {
+      "startTime": 31,
+      "endTime": 99,
+      "title": "GPT-6.3 Astra autonomously operates..."
+    },
+    {
+      "startTime": 99,
+      "endTime": 165,
+      "title": "Data shows AI task-handling horizon..."
+    },
+    {
+      "startTime": 165,
+      "endTime": 235,
+      "title": "Nvidia Research's Nanolize agents rebuild..."
+    },
+    {
+      "startTime": 235,
+      "endTime": 299,
+      "title": "Live malicious campaign AI Hulud actively..."
+    },
+    {
+      "startTime": 299,
+      "endTime": 356,
+      "title": "Video game decoys delay autonomous AI..."
+    },
+    {
+      "startTime": 356,
+      "endTime": 423,
+      "title": "Anthropic survey of 490,000 users finds..."
+    },
+    {
+      "startTime": 423,
+      "endTime": 449,
+      "title": "Outro"
+    }
+  ]
+}

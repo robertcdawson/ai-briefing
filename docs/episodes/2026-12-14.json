@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-14",
+  "title": "AI Briefing — December 14, 2026",
+  "description": "<p>Top 6 AI stories for December 14, 2026.</p>\n<p>1. Top Story: GPT-6.3 Astra autonomously operates physical equipment and excels at 3D modeling</p>\n<p>Why it matters: Demonstrations of GPT-6.3 Astra autonomously learning to run a microfilm scanner and generating video and 3D models signal that frontier agents are crossing into physical and creative workflows previously requiring specialist humans.</p>\n<p>Caveat: Both reports are anecdotal demonstrations, not controlled benchmarks, so generalization to production workflows is unconfirmed.</p>\n<p><a href=\"https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/\">The Decoder</a> · <a href=\"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\">Simon Willison</a></p>\n<p>2. Research Breakthrough: Data shows AI task-handling horizon doubles every two to five months</p>\n<p>Why it matters: METR data suggesting AI's autonomous task length doubles every two to five months implies capability scaling is continuing on open-ended work, directly challenging the assumption that messy real-world tasks are a permanent ceiling.</p>\n<p>Caveat: The doubling rate is drawn from Benjamin Todd's analysis of METR data, not a peer-reviewed study, and extrapolation to future rates is speculative.</p>\n<p><a href=\"https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/\">The Decoder</a></p>\n<p>3. Research Breakthrough: Nvidia Research's Nanolize agents rebuild codebases with 45-59 percent less code</p>\n<p>Why it matters: Nanolize's firewall architecture — separating the code-writing agent from the test-writing agent — is a concrete anti-gaming design pattern that builders can study and adapt for their own agent pipelines.</p>\n<p>Caveat: Results are reported by Nvidia Research on open-source projects only; performance on proprietary or legacy enterprise codebases is untested.</p>\n<p><a href=\"https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/\">The Decoder</a></p>\n<p>4. Product &amp; Tool Watch: Live malicious campaign AI Hulud actively targets and exploits deployed AI agents</p>\n<p>Why it matters: A documented, in-the-wild attack campaign specifically targeting AI agents raises the security bar for any team deploying autonomous agents in production, making agent hardening an immediate operational concern rather than a future one.</p>\n<p>Caveat: The report comes from air.security, a security vendor with commercial interest in publicizing agent threats; independent confirmation of campaign scope is not yet available.</p>\n<p><a href=\"https://www.air.security/blog-posts/ai-hulud\">Hacker News (AI)</a></p>\n<p>5. Research Breakthrough: Video game decoys delay autonomous AI hackers but stronger models bypass them</p>\n<p>Why it matters: The finding that game-like cognitive traps can slow AI-powered cyberattacks offers a novel defensive primitive, but the simultaneous result that newer models already circumvent some traps means the window of effectiveness is narrowing fast.</p>\n<p>Caveat: The research methodology and which specific models were tested are not detailed in available excerpts, limiting reproducibility assessment.</p>\n<p><a href=\"https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/\">The Decoder</a></p>\n<p>6. AI Culture Signal: Anthropic survey of 490,000 users finds widespread fear of losing independent thinking</p>\n<p>Why it matters: A near-half-million-user dataset showing 62 percent of those raising dependence concerns have already noticed over-reliance gives researchers and product teams the largest self-reported signal yet on AI's cognitive impact on daily work.</p>\n<p>Caveat: The survey is self-selected Claude users, not a representative population sample, and Anthropic has a reputational interest in framing the results as safety-conscious.</p>\n<p><a href=\"https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/\">The Decoder</a></p>\n<p>Chapters</p>\n<p>00:00:00 Intro</p>\n<p>00:00:31 GPT-6.3 Astra autonomously operates...</p>\n<p>00:01:39 Data shows AI task-handling horizon...</p>\n<p>00:02:45 Nvidia Research's Nanolize agents rebuild...</p>\n<p>00:03:55 Live malicious campaign AI Hulud actively...</p>\n<p>00:04:59 Video game decoys delay autonomous AI...</p>\n<p>00:05:56 Anthropic survey of 490,000 users finds...</p>\n<p>00:07:03 Outro</p>",
+  "durationSeconds": 449,
+  "byteLength": 10771045,
+  "pubDate": "2026-12-14T11:37:26.336Z",
+  "season": 2026,
+  "episodeNumber": 348,
+  "chaptersFilename": "2026-12-14.chapters.json",
+  "transcriptFilename": "2026-12-14.transcript.txt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 31,
+      "title": "Intro"
+    },
+    {
+      "startTime": 31,
+      "endTime": 99,
+      "title": "GPT-6.3 Astra autonomously operates..."
+    },
+    {
+      "startTime": 99,
+      "endTime": 165,
+      "title": "Data shows AI task-handling horizon..."
+    },
+    {
+      "startTime": 165,
+      "endTime": 235,
+      "title": "Nvidia Research's Nanolize agents rebuild..."
+    },
+    {
+      "startTime": 235,
+      "endTime": 299,
+      "title": "Live malicious campaign AI Hulud actively..."
+    },
+    {
+      "startTime": 299,
+      "endTime": 356,
+      "title": "Video game decoys delay autonomous AI..."
+    },
+    {
+      "startTime": 356,
+      "endTime": 423,
+      "title": "Anthropic survey of 490,000 users finds..."
+    },
+    {
+      "startTime": 423,
+      "endTime": 449,
+      "title": "Outro"
+    }
+  ],
+  "soundbites": [
+    {
+      "startTime": 31,
+      "duration": 66,
+      "title": "GPT-6.3 Astra autonomously operates..."
+    },
+    {
+      "startTime": 99,
+      "duration": 65,
+      "title": "Data shows AI task-handling horizon..."
+    },
+    {
+      "startTime": 165,
+      "duration": 68,
+      "title": "Nvidia Research's Nanolize agents rebuild..."
+    },
+    {
+      "startTime": 235,
+      "duration": 62,
+      "title": "Live malicious campaign AI Hulud actively..."
+    },
+    {
+      "startTime": 299,
+      "duration": 56,
+      "title": "Video game decoys delay autonomous AI..."
+    },
+    {
+      "startTime": 356,
+      "duration": 65,
+      "title": "Anthropic survey of 490,000 users finds..."
+    }
+  ],
+  "curation": [
+    {
+      "canonicalKey": "gpt-63-astra-real-world-agent-capabilities",
+      "headline": "GPT-6.3 Astra autonomously operates physical equipment and excels at 3D modeling",
+      "whyItMatters": "Demonstrations of GPT-6.3 Astra autonomously learning to run a microfilm scanner and generating video and 3D models signal that frontier agents are crossing into physical and creative workflows previously requiring specialist humans.",
+      "caveat": "Both reports are anecdotal demonstrations, not controlled benchmarks, so generalization to production workflows is unconfirmed.",
+      "importance": 78,
+      "category": "product-tools",
+      "specifics": [
+        "GPT-6.3 Astra learned microfilm scanner operation in 20 minutes via Computer Use autonomously.",
+        "Historian Mark Humphries tested the system on archival digitization work.",
+        "Astra described as 'a beast' at video creation and 3D modeling in Simon Willison's assessment."
+      ]
+    },
+    {
+      "canonicalKey": "ai-task-horizon-doubling-open-ended-progress",
+      "headline": "Data shows AI task-handling horizon doubles every two to five months",
+      "whyItMatters": "METR data suggesting AI's autonomous task length doubles every two to five months implies capability scaling is continuing on open-ended work, directly challenging the assumption that messy real-world tasks are a permanent ceiling.",
+      "caveat": "The doubling rate is drawn from Benjamin Todd's analysis of METR data, not a peer-reviewed study, and extrapolation to future rates is speculative.",
+      "importance": 74,
+      "category": "research",
+      "specifics": [
+        "METR data shows AI task-handling length doubles every two to five months currently.",
+        "Benjamin Todd argues AI could accelerate this by improving its own learning algorithms.",
+        "Analysis covers hard-to-evaluate domains including philosophical reasoning and legal analysis.",
+        "Todd frames messy open-ended tasks as a delayed, not permanent, barrier for AI systems."
+      ]
+    },
+    {
+      "canonicalKey": "nvidia-nanolize-ai-codebase-compression",
+      "headline": "Nvidia Research's Nanolize agents rebuild codebases with 45-59 percent less code",
+      "whyItMatters": "Nanolize's firewall architecture — separating the code-writing agent from the test-writing agent — is a concrete anti-gaming design pattern that builders can study and adapt for their own agent pipelines.",
+      "caveat": "Results are reported by Nvidia Research on open-source projects only; performance on proprietary or legacy enterprise codebases is untested.",
+      "importance": 72,
+      "category": "research",
+      "stance": "The firewall separating code generation from test design is the smartest architectural pattern I have seen for keeping agents honest.",
+      "specifics": [
+        "A firewall separates the code-writing agent from the test-designing agent to prevent gaming.",
+        "Nvidia Research released the code publicly on GitHub.",
+        "The system uses multiple AI agents coordinated to rebuild rather than refactor existing code."
+      ]
+    },
+    {
+      "canonicalKey": "ai-hulud-malicious-campaign-targeting-ai-agents",
+      "headline": "Live malicious campaign AI Hulud actively targets and exploits deployed AI agents",
+      "whyItMatters": "A documented, in-the-wild attack campaign specifically targeting AI agents raises the security bar for any team deploying autonomous agents in production, making agent hardening an immediate operational concern rather than a future one.",
+      "caveat": "The report comes from air.security, a security vendor with commercial interest in publicizing agent threats; independent confirmation of campaign scope is not yet available.",
+      "importance": 71,
+      "category": "product-tools",
+      "stance": "Whether this specific campaign is massive or just a vendor's marketing push, agent infrastructure is now a prime target.",
+      "specifics": [
+        "Campaign named 'AI Hulud' is described as live and actively spreading against AI agent deployments.",
+        "air.security researchers identified and documented the malicious campaign.",
+        "The campaign targets AI agents specifically, not traditional software infrastructure.",
+        "Hacker News discussion reached 100 points with 66 comments indicating practitioner concern."
+      ]
+    },
+    {
+      "canonicalKey": "video-game-traps-slow-ai-cyberattackers",
+      "headline": "Video game decoys delay autonomous AI hackers but stronger models bypass them",
+      "whyItMatters": "The finding that game-like cognitive traps can slow AI-powered cyberattacks offers a novel defensive primitive, but the simultaneous result that newer models already circumvent some traps means the window of effectiveness is narrowing fast.",
+      "caveat": "The research methodology and which specific models were tested are not detailed in available excerpts, limiting reproducibility assessment.",
+      "importance": 65,
+      "category": "research",
+      "specifics": [
+        "Tetris-style video game traps identified as a tool to hinder autonomous AI cyberattacks.",
+        "Stronger, newer AI models are already finding ways around the game-based decoys.",
+        "Research published and covered by both TechCrunch and The Decoder indicating broad interest.",
+        "Defensive technique works by consuming AI agent attention and compute on irrelevant tasks."
+      ]
+    },
+    {
+      "canonicalKey": "anthropic-survey-ai-dependence-cognitive-autonomy",
+      "headline": "Anthropic survey of 490,000 users finds widespread fear of losing independent thinking",
+      "whyItMatters": "A near-half-million-user dataset showing 62 percent of those raising dependence concerns have already noticed over-reliance gives researchers and product teams the largest self-reported signal yet on AI's cognitive impact on daily work.",
+      "caveat": "The survey is self-selected Claude users, not a representative population sample, and Anthropic has a reputational interest in framing the results as safety-conscious.",
+      "importance": 63,
+      "category": "culture",
+      "stance": "It is genuinely jarring to see the people who rely on these tools the most admitting they are afraid of losing their own cognitive edge.",
+      "specifics": [
+        "Anthropic surveyed 490,074 Claude and Claude Code users across 180 countries.",
+        "Approximately 215,000 users raised AI dependence concerns unprompted during the survey.",
+        "62 percent of those raising dependence concerns said they had already noticed over-reliance.",
+        "Users' top stated request to Anthropic was more AI safety, per TechCrunch reporting.",
+        "The biggest specific worry reported was losing the ability to think for themselves."
+      ]
+    }
+  ],
+  "curationReport": {
+    "threshold": 45,
+    "maxStories": 6,
+    "total": 8,
+    "selectedCount": 6,
+    "droppedCount": 2,
+    "clusters": [
+      {
+        "canonicalKey": "gpt-63-astra-real-world-agent-capabilities",
+        "category": "product-tools",
+        "headline": "GPT-6.3 Astra autonomously operates physical equipment and excels at 3D modeling",
+        "importance": 78,
+        "selected": true
+      },
+      {
+        "canonicalKey": "ai-task-horizon-doubling-open-ended-progress",
+        "category": "research",
+        "headline": "Data shows AI task-handling horizon doubles every two to five months",
+        "importance": 74,
+        "selected": true
+      },
+      {
+        "canonicalKey": "nvidia-nanolize-ai-codebase-compression",
+        "category": "research",
+        "headline": "Nvidia Research's Nanolize agents rebuild codebases with 45-59 percent less code",
+        "importance": 72,
+        "selected": true
+      },
+      {
+        "canonicalKey": "ai-hulud-malicious-campaign-targeting-ai-agents",
+        "category": "product-tools",
+        "headline": "Live malicious campaign AI Hulud actively targets and exploits deployed AI agents",
+        "importance": 71,
+        "selected": true
+      },
+      {
+        "canonicalKey": "video-game-traps-slow-ai-cyberattackers",
+        "category": "research",
+        "headline": "Video game decoys delay autonomous AI hackers but stronger models bypass them",
+        "importance": 65,
+        "selected": true
+      },
+      {
+        "canonicalKey": "anthropic-survey-ai-dependence-cognitive-autonomy",
+        "category": "culture",
+        "headline": "Anthropic survey of 490,000 users finds widespread fear of losing independent thinking",
+        "importance": 63,
+        "selected": true
+      },
+      {
+        "canonicalKey": "ai-doctor-clones-pharma-market-research",
+        "category": "business",
+        "headline": "Pharma companies pay doctors $500 per hour to create AI clones for market research",
+        "importance": 61,
+        "selected": false,
+        "dropReason": "over_cap"
+      },
+      {
+        "canonicalKey": "ai-content-volume-internet-scale",
+        "category": "culture",
+        "headline": "AI is generating text equivalent to the entire public internet every 15 days",
+        "importance": 58,
+        "selected": false,
+        "dropReason": "over_cap"
+      }
+    ]
+  }
+}

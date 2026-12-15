@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-15",
+  "title": "AI Briefing — December 15, 2026",
+  "description": "<p>Top 6 AI stories for December 15, 2026.</p>\n<p>1. Top Story: OpenAI launches Skydive, giving ChatGPT real-time Mac computer control</p>\n<p>Why it matters: Skydive shifts computer-use AI from screenshot-by-screenshot analysis to live video feed operation, running at 17x the speed of prior capabilities — a meaningful step toward autonomous desktop agents that could reshape how developers and knowledge workers delegate tasks.</p>\n<p>Caveat: The 17x speed claim is OpenAI's own figure with no independent benchmark; real-world reliability across diverse apps and edge cases is unverified.</p>\n<p><a href=\"https://openai.com/index/meet-skydive\">OpenAI Blog</a> · <a href=\"https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use\">The Verge AI</a> · <a href=\"https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/\">The Decoder</a> · <a href=\"https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/\">The Decoder</a></p>\n<p>2. Product &amp; Tool Watch: Google launches free Gemini Agent tab with proactive daily check-ins</p>\n<p>Why it matters: Google is making its agentic layer free and broadly available across mobile, web, macOS, and Windows in a single persistent conversation thread, directly competing with Meta's Muse and raising the floor for what users expect from a free AI assistant.</p>\n<p>Caveat: The rollout is initially limited to the US, Canada, Australia, and South Korea, and no independent productivity benchmarks have been published.</p>\n<p><a href=\"https://www.theverge.com/tech/1055733/google-gemini-ai-agent\">The Verge AI</a> · <a href=\"https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/\">Ars Technica AI</a> · <a href=\"https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/\">The Decoder</a></p>\n<p>3. Policy &amp; Regulation Watch: Internal documents reveal Meta's Project Vellum planned to scan 20 million books</p>\n<p>Why it matters: The disclosed internal strategy shows Meta explicitly weighed piracy risk against physical book destruction as a legal workaround, providing plaintiffs in ongoing copyright suits with direct evidence of deliberate data acquisition planning at massive scale.</p>\n<p>Caveat: The documents were surfaced through litigation and represent planning materials, not confirmed executed operations; the actual scale of scanning completed is not disclosed.</p>\n<p><a href=\"https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning\">The Verge AI</a> · <a href=\"https://www.404media.co/meta-project-vellum/\">404 Media</a> · <a href=\"https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/\">404 Media</a> · <a href=\"https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/\">The Decoder</a></p>\n<p>4. Product &amp; Tool Watch: Apple expands Siri in iOS 27.3 while delaying always-listening Watch features</p>\n<p>Why it matters: The simultaneous expansion and retreat illustrates the tension between AI capability rollout and privacy compliance — Apple is adding cross-app Siri actions while pulling back the features that triggered attorney general scrutiny and 404 Media reporting on bystander consent.</p>\n<p>Caveat: Apple's stated reason is refinement and customer feedback, but the timing directly follows state-level investigations and press coverage of privacy concerns.</p>\n<p><a href=\"https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability\">The Verge AI</a> · <a href=\"https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind\">The Verge AI</a> · <a href=\"https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/\">404 Media</a> · <a href=\"https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview\">The Verge AI</a></p>\n<p>5. Policy &amp; Regulation Watch: Cryptographer warns NSA-driven AI cryptography blocks harm legitimate security research</p>\n<p>Why it matters: The emerging policy of restricting AI models from cryptography tasks creates a knowledge asymmetry where government agencies retain AI-assisted capabilities that independent researchers and defenders lose, potentially weakening the broader security ecosystem.</p>\n<p>Caveat: The counterargument comes from a single named expert, Paul Grubbs; the actual scope of what OpenAI and Anthropic have blocked versus what remains accessible has not been publicly specified.</p>\n<p><a href=\"https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/\">The Decoder</a></p>\n<p>6. Research Breakthrough: OpenAI publishes policy against full recursive self-improvement in superintelligence era</p>\n<p>Why it matters: OpenAI's public commitment to keeping AI research under human direction and explicitly ruling out full recursive self-improvement is a rare concrete safety policy statement that sets a benchmark other frontier labs will be measured against.</p>\n<p>Caveat: The post is a policy statement from OpenAI itself with no external enforcement mechanism or independent verification of what internal constraints actually exist.</p>\n<p><a href=\"https://openai.com/index/preserving-human-understanding\">OpenAI Blog</a> · <a href=\"https://openai.com/index/is-insurance-the-answer\">OpenAI Blog</a></p>\n<p>Chapters</p>\n<p>00:00:00 Intro</p>\n<p>00:00:26 OpenAI launches Skydive, giving ChatGPT...</p>\n<p>00:01:37 Google launches free Gemini Agent tab...</p>\n<p>00:02:39 Internal documents reveal Meta's Project...</p>\n<p>00:03:44 Apple expands Siri in iOS 27.3 while...</p>\n<p>00:04:45 Cryptographer warns NSA-driven AI...</p>\n<p>00:05:44 OpenAI publishes policy against full...</p>\n<p>00:06:38 Outro</p>",
+  "durationSeconds": 432,
+  "byteLength": 10366686,
+  "pubDate": "2026-12-15T11:37:00.848Z",
+  "season": 2026,
+  "episodeNumber": 349,
+  "chaptersFilename": "2026-12-15.chapters.json",
+  "transcriptFilename": "2026-12-15.transcript.txt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 26,
+      "title": "Intro"
+    },
+    {
+      "startTime": 26,
+      "endTime": 97,
+      "title": "OpenAI launches Skydive, giving ChatGPT..."
+    },
+    {
+      "startTime": 97,
+      "endTime": 159,
+      "title": "Google launches free Gemini Agent tab..."
+    },
+    {
+      "startTime": 159,
+      "endTime": 224,
+      "title": "Internal documents reveal Meta's Project..."
+    },
+    {
+      "startTime": 224,
+      "endTime": 285,
+      "title": "Apple expands Siri in iOS 27.3 while..."
+    },
+    {
+      "startTime": 285,
+      "endTime": 344,
+      "title": "Cryptographer warns NSA-driven AI..."
+    },
+    {
+      "startTime": 344,
+      "endTime": 398,
+      "title": "OpenAI publishes policy against full..."
+    },
+    {
+      "startTime": 398,
+      "endTime": 432,
+      "title": "Outro"
+    }
+  ],
+  "soundbites": [
+    {
+      "startTime": 26,
+      "duration": 70,
+      "title": "OpenAI launches Skydive, giving ChatGPT..."
+    },
+    {
+      "startTime": 97,
+      "duration": 60,
+      "title": "Google launches free Gemini Agent tab..."
+    },
+    {
+      "startTime": 159,
+      "duration": 63,
+      "title": "Internal documents reveal Meta's Project..."
+    },
+    {
+      "startTime": 224,
+      "duration": 60,
+      "title": "Apple expands Siri in iOS 27.3 while..."
+    },
+    {
+      "startTime": 285,
+      "duration": 57,
+      "title": "Cryptographer warns NSA-driven AI..."
+    },
+    {
+      "startTime": 344,
+      "duration": 53,
+      "title": "OpenAI publishes policy against full..."
+    }
+  ],
+  "curation": [
+    {
+      "canonicalKey": "openai-skydive-computer-use",
+      "headline": "OpenAI launches Skydive, giving ChatGPT real-time Mac computer control",
+      "whyItMatters": "Skydive shifts computer-use AI from screenshot-by-screenshot analysis to live video feed operation, running at 17x the speed of prior capabilities — a meaningful step toward autonomous desktop agents that could reshape how developers and knowledge workers delegate tasks.",
+      "caveat": "The 17x speed claim is OpenAI's own figure with no independent benchmark; real-world reliability across diverse apps and edge cases is unverified.",
+      "importance": 82,
+      "category": "product-tools",
+      "stance": "The seventeen-times speed multiplier is OpenAI's own marketing math, and we need independent benchmarks before trusting it handles the messy reality of actual desktop apps.",
+      "specifics": [
+        "Skydive runs on GPT-6.1 Terra and operates at 17x the speed of previous computer-use capabilities.",
+        "OpenAI simultaneously folded its separate 'Work' agent mode into regular ChatGPT chat.",
+        "Anthropic, Perplexity, Google, and Microsoft all have competing computer-control features already shipping.",
+        "ChatGPT and Codex now share a token allowance; text-only 'Instant' mode chats remain unlimited."
+      ]
+    },
+    {
+      "canonicalKey": "google-gemini-agent-free-rollout",
+      "headline": "Google launches free Gemini Agent tab with proactive daily check-ins",
+      "whyItMatters": "Google is making its agentic layer free and broadly available across mobile, web, macOS, and Windows in a single persistent conversation thread, directly competing with Meta's Muse and raising the floor for what users expect from a free AI assistant.",
+      "caveat": "The rollout is initially limited to the US, Canada, Australia, and South Korea, and no independent productivity benchmarks have been published.",
+      "importance": 74,
+      "category": "product-tools",
+      "stance": "I called Google's move to accept rival models a pure platform play to own the layer where work happens, and making this agent free across all devices proves they want that real estate at any cost.",
+      "specifics": [
+        "Gemini Agent launches free in four countries: US, Canada, Australia, and South Korea.",
+        "Gemini 4 Live rolls out worldwide in more than 70 languages simultaneously.",
+        "Google rebranded its earlier Gemini Spark as 'Tasks' before this broader agent push.",
+        "The agent lives in a single continuous chat thread across mobile, web, macOS, and Windows.",
+        "Google previously gated Gemini Spark behind its AI Ultra paid plan before making it free."
+      ]
+    },
+    {
+      "canonicalKey": "meta-project-vellum-book-scanning",
+      "headline": "Internal documents reveal Meta's Project Vellum planned to scan 20 million books",
+      "whyItMatters": "The disclosed internal strategy shows Meta explicitly weighed piracy risk against physical book destruction as a legal workaround, providing plaintiffs in ongoing copyright suits with direct evidence of deliberate data acquisition planning at massive scale.",
+      "caveat": "The documents were surfaced through litigation and represent planning materials, not confirmed executed operations; the actual scale of scanning completed is not disclosed.",
+      "importance": 72,
+      "category": "policy-regulation",
+      "specifics": [
+        "Project Vellum planned to purchase and scan up to 20 million books within months.",
+        "Meta considered buying small book chains or private libraries to meet data demand.",
+        "Meta briefly cornered the global supply of industrial book scanners, per The Decoder.",
+        "Meta was particularly interested in STEM textbooks for training data."
+      ]
+    },
+    {
+      "canonicalKey": "apple-siri-ios-27-3-recap-delay",
+      "headline": "Apple expands Siri in iOS 27.3 while delaying always-listening Watch features",
+      "whyItMatters": "The simultaneous expansion and retreat illustrates the tension between AI capability rollout and privacy compliance — Apple is adding cross-app Siri actions while pulling back the features that triggered attorney general scrutiny and 404 Media reporting on bystander consent.",
+      "caveat": "Apple's stated reason is refinement and customer feedback, but the timing directly follows state-level investigations and press coverage of privacy concerns.",
+      "importance": 68,
+      "category": "product-tools",
+      "stance": "I said the bystander consent gap was real legal exposure that would force Apple's hand, and their decision to pull these features back to beta proves the liability was too high.",
+      "specifics": [
+        "Apple spokesperson Nikki Rothberg confirmed Siri Recap and Live Rewind are delayed to beta only.",
+        "404 Media reported the features captured strangers' conversations without consent before the delay.",
+        "Bloomberg reports larger multitasking-focused updates are expected for iOS 28 for the iPhone's 20th anniversary."
+      ]
+    },
+    {
+      "canonicalKey": "ai-cryptography-ban-backfire-debate",
+      "headline": "Cryptographer warns NSA-driven AI cryptography blocks harm legitimate security research",
+      "whyItMatters": "The emerging policy of restricting AI models from cryptography tasks creates a knowledge asymmetry where government agencies retain AI-assisted capabilities that independent researchers and defenders lose, potentially weakening the broader security ecosystem.",
+      "caveat": "The counterargument comes from a single named expert, Paul Grubbs; the actual scope of what OpenAI and Anthropic have blocked versus what remains accessible has not been publicly specified.",
+      "importance": 62,
+      "category": "policy-regulation",
+      "stance": "The decision by major AI labs to restrict cryptography research is creating a dangerous blind spot for the independent researchers actually trying to defend our networks.",
+      "specifics": [
+        "Cryptographer Paul Grubbs warns the filters affect legitimate research, not just attacks.",
+        "Grubbs calls this the start of a new 'crypto war' between government and open research.",
+        "OpenAI and Anthropic blocked cryptography features under NSA pressure after AI encryption attacks emerged.",
+        "The Decoder reports the blocks affect both offensive and defensive cryptography research indiscriminately."
+      ]
+    },
+    {
+      "canonicalKey": "openai-preserving-human-understanding-superintelligence",
+      "headline": "OpenAI publishes policy against full recursive self-improvement in superintelligence era",
+      "whyItMatters": "OpenAI's public commitment to keeping AI research under human direction and explicitly ruling out full recursive self-improvement is a rare concrete safety policy statement that sets a benchmark other frontier labs will be measured against.",
+      "caveat": "The post is a policy statement from OpenAI itself with no external enforcement mechanism or independent verification of what internal constraints actually exist.",
+      "importance": 60,
+      "category": "research",
+      "specifics": [
+        "OpenAI states it will not pursue full recursive self-improvement of AI systems."
+      ]
+    }
+  ],
+  "curationReport": {
+    "threshold": 45,
+    "maxStories": 6,
+    "total": 7,
+    "selectedCount": 6,
+    "droppedCount": 1,
+    "clusters": [
+      {
+        "canonicalKey": "openai-skydive-computer-use",
+        "category": "product-tools",
+        "headline": "OpenAI launches Skydive, giving ChatGPT real-time Mac computer control",
+        "importance": 82,
+        "selected": true
+      },
+      {
+        "canonicalKey": "google-gemini-agent-free-rollout",
+        "category": "product-tools",
+        "headline": "Google launches free Gemini Agent tab with proactive daily check-ins",
+        "importance": 74,
+        "selected": true
+      },
+      {
+        "canonicalKey": "meta-project-vellum-book-scanning",
+        "category": "policy-regulation",
+        "headline": "Internal documents reveal Meta's Project Vellum planned to scan 20 million books",
+        "importance": 72,
+        "selected": true
+      },
+      {
+        "canonicalKey": "apple-siri-ios-27-3-recap-delay",
+        "category": "product-tools",
+        "headline": "Apple expands Siri in iOS 27.3 while delaying always-listening Watch features",
+        "importance": 68,
+        "selected": true
+      },
+      {
+        "canonicalKey": "ai-cryptography-ban-backfire-debate",
+        "category": "policy-regulation",
+        "headline": "Cryptographer warns NSA-driven AI cryptography blocks harm legitimate security research",
+        "importance": 62,
+        "selected": true
+      },
+      {
+        "canonicalKey": "openai-preserving-human-understanding-superintelligence",
+        "category": "research",
+        "headline": "OpenAI publishes policy against full recursive self-improvement in superintelligence era",
+        "importance": 60,
+        "selected": true
+      },
+      {
+        "canonicalKey": "robots-movement-gap-physical-execution",
+        "category": "research",
+        "headline": "MIT Technology Review analysis identifies physical execution as robotics' unsolved bottleneck",
+        "importance": 58,
+        "selected": false,
+        "dropReason": "over_cap"
+      }
+    ]
+  }
+}

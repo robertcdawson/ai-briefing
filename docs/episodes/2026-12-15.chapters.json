@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 15, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 26,
+      "title": "Intro"
+    },
+    {
+      "startTime": 26,
+      "endTime": 97,
+      "title": "OpenAI launches Skydive, giving ChatGPT..."
+    },
+    {
+      "startTime": 97,
+      "endTime": 159,
+      "title": "Google launches free Gemini Agent tab..."
+    },
+    {
+      "startTime": 159,
+      "endTime": 224,
+      "title": "Internal documents reveal Meta's Project..."
+    },
+    {
+      "startTime": 224,
+      "endTime": 285,
+      "title": "Apple expands Siri in iOS 27.3 while..."
+    },
+    {
+      "startTime": 285,
+      "endTime": 344,
+      "title": "Cryptographer warns NSA-driven AI..."
+    },
+    {
+      "startTime": 344,
+      "endTime": 398,
+      "title": "OpenAI publishes policy against full..."
+    },
+    {
+      "startTime": 398,
+      "endTime": 432,
+      "title": "Outro"
+    }
+  ]
+}

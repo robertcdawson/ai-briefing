@@ -1,0 +1,123 @@
+AI Briefing — December 15, 2026
+Date: 2026-12-15
+
+Intro
+
+We have been watching the industry try to break AI out of the chat box and onto the desktop for the better part of a year.
+
+Today, December 15th, OpenAI just made its biggest push yet to take the mouse out of your hand.
+
+We are also looking at some internal documents from Meta that show exactly how far they were willing to go to feed their models.
+
+Top Story: OpenAI launches Skydive, giving ChatGPT real-time Mac computer control
+
+If you are looking at OpenAI's new Skydive announcement and thinking that Anthropic, Google, and Microsoft already shipped computer-control features months ago, you are entirely correct.
+
+But OpenAI is claiming a massive performance leap here, running this new system on a model called GPT-6.1 Terra that they say operates at seventeen times the speed of previous computer-use tools.
+
+Instead of taking a screenshot, analyzing it, and moving the cursor, Skydive operates on a live video feed of your Mac desktop.
+
+They are also folding their separate Work agent mode directly into the main ChatGPT interface.
+
+For developers, the catch is that ChatGPT and Codex now share a single token allowance, though text-only Instant mode chats stay unlimited.
+
+The seventeen-times speed multiplier is OpenAI's own marketing math, with zero independent benchmarks to back it up yet, so we will have to see how it handles the messy reality of actual desktop apps.
+
+Speaking of agents taking over your workflow, Google is making its own aggressive move to get in front of users.
+Source: https://openai.com/index/meet-skydive
+Source: https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+Source: https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/
+Source: https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/
+
+Product & Tool Watch: Google launches free Gemini Agent tab with proactive daily check-ins
+
+Last week we talked about Google opening up its workspace agent to rival models, which I called a pure platform play to own the layer where the work actually happens.
+
+Before that, they tested the waters by gating their Gemini Spark assistant behind the paid AI Ultra plan, eventually rebranding it as Tasks.
+
+Now Google has launched a free Gemini Agent tab that lives in a single, continuous chat thread across mobile, web, macOS, and Windows.
+
+It includes proactive daily check-ins and rolls out alongside Gemini 4 Live, which is hitting more than seventy languages worldwide.
+
+The free agent itself is only available in the US, Canada, Australia, and South Korea for now, and just like OpenAI's new tool, we are waiting on real productivity benchmarks.
+
+While Google and OpenAI fight over your desktop, Meta has been fighting to secure the raw material that makes any of this possible.
+Source: https://www.theverge.com/tech/1055733/google-gemini-ai-agent
+Source: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
+Source: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+Source: https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/
+
+Policy & Regulation Watch: Internal documents reveal Meta's Project Vellum planned to scan 20 million books
+
+Training frontier models requires an ocean of high-quality text, and the companies building them have realized that the best data left on earth is locked up in physical books.
+
+Internal documents surfaced in ongoing copyright litigation show that Meta launched something called Project Vellum, a plan to purchase and scan up to twenty million books in a matter of months.
+
+The Decoder reports that Meta briefly cornered the entire global supply of industrial book scanners to pull this off.
+
+They were specifically hunting for STEM textbooks, and the documents show them weighing the cost of buying up small book chains and private libraries just to feed the scanners.
+
+These files show Meta explicitly calculating the legal risk of piracy against the physical destruction of the books, though because these are planning documents, we do not know exactly how many books actually made it through the machines.
+
+That kind of aggressive data collection usually triggers a legal backlash, which is exactly what Apple is trying to navigate right now.
+Source: https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning
+Source: https://www.404media.co/meta-project-vellum/
+Source: https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/
+Source: https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/
+
+Product & Tool Watch: Apple expands Siri in iOS 27.3 while delaying always-listening Watch features
+
+If you are building integrations for iOS, the 27.3 update means you finally have access to expanded cross-app Siri actions, but you will have to wait to hook into the ambient audio features.
+
+Last week I pointed out that Apple's always-listening Watch features created massive legal exposure regarding bystander consent, and that state attorney general investigations were going to force their hand.
+
+That is exactly what happened, as Apple spokesperson Nikki Rothberg confirmed that Siri Recap and Live Rewind are being delayed to beta only.
+
+This retreat follows a 404 Media report showing the features were capturing strangers' conversations without permission.
+
+Apple claims they just need time for refinement, but Bloomberg is already reporting that the bigger multitasking overhauls are being pushed to iOS 28 for the iPhone's twentieth anniversary.
+
+Apple pulling back features under government pressure is one thing, but independent researchers are facing a much quieter crackdown.
+Source: https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability
+Source: https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind
+Source: https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/
+Source: https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview
+
+Policy & Regulation Watch: Cryptographer warns NSA-driven AI cryptography blocks harm legitimate security research
+
+The decision by major AI labs to restrict cryptography research is creating a dangerous blind spot for the people actually trying to defend our networks.
+
+We covered Anthropic banning Claude from cryptanalysis last week, noting it showed how disruptive AI could be to traditional security.
+
+Now, cryptographer Paul Grubbs is warning that these filters, which OpenAI and Anthropic implemented under NSA pressure, are indiscriminately blocking both offensive and defensive research.
+
+Grubbs is calling this the start of a new crypto war between government agencies and open research, because it leaves federal agencies with AI-assisted capabilities that independent defenders are locked out of.
+
+The Decoder corroborated that the blocks are hitting legitimate research, though right now we are mostly relying on Grubbs's assessment of the damage, since the labs have not published the exact parameters of what they are restricting.
+
+Setting boundaries on what models are allowed to do is also the focus of a major new policy document from OpenAI.
+Source: https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/
+
+Research Breakthrough: OpenAI publishes policy against full recursive self-improvement in superintelligence era
+
+For a company whose stated mission is building artificial general intelligence, it is highly unusual to see them voluntarily swear off the exact mechanism most researchers assume is required to get there.
+
+OpenAI just published a policy stating it will not pursue full recursive self-improvement of its AI systems.
+
+This is a public commitment to keep AI research under human direction, explicitly ruling out the scenario where a model writes its own code to become exponentially smarter without human intervention.
+
+It is a rare, concrete safety benchmark for frontier labs, but it is also just a blog post, with zero external enforcement mechanisms or independent verification of how they actually restrict their engineering teams.
+
+Which brings us to the biggest gap in today's news.
+Source: https://openai.com/index/preserving-human-understanding
+Source: https://openai.com/index/is-insurance-the-answer
+
+Outro
+
+The sharpest unanswered question hanging over all these announcements today is how exactly anyone is supposed to verify them.
+
+OpenAI claims a seventeen-times speed increase without showing the math, Google ships an agent without productivity benchmarks, and the major labs block cryptography research without defining the boundaries.
+
+We are being asked to trust the internal metrics of companies building systems designed to operate our desktops and read our screens.
+
+Have a good one, y'all.

@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Mon, 14 Dec 2026 11:37:26 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 11:37:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 15, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-15.mp3</link>
+            <guid>ai-briefing-2026-12-15</guid>
+            <pubDate>Tue, 15 Dec 2026 11:37:00 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 15, 2026.</p>
+<p>1. Top Story: OpenAI launches Skydive, giving ChatGPT real-time Mac computer control</p>
+<p>Why it matters: Skydive shifts computer-use AI from screenshot-by-screenshot analysis to live video feed operation, running at 17x the speed of prior capabilities — a meaningful step toward autonomous desktop agents that could reshape how developers and knowledge workers delegate tasks.</p>
+<p>Caveat: The 17x speed claim is OpenAI's own figure with no independent benchmark; real-world reliability across diverse apps and edge cases is unverified.</p>
+<p><a href="https://openai.com/index/meet-skydive">OpenAI Blog</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use">The Verge AI</a> · <a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">The Decoder</a> · <a href="https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/">The Decoder</a></p>
+<p>2. Product &amp; Tool Watch: Google launches free Gemini Agent tab with proactive daily check-ins</p>
+<p>Why it matters: Google is making its agentic layer free and broadly available across mobile, web, macOS, and Windows in a single persistent conversation thread, directly competing with Meta's Muse and raising the floor for what users expect from a free AI assistant.</p>
+<p>Caveat: The rollout is initially limited to the US, Canada, Australia, and South Korea, and no independent productivity benchmarks have been published.</p>
+<p><a href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent">The Verge AI</a> · <a href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/">TechCrunch AI</a> · <a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/">The Decoder</a></p>
+<p>3. Policy &amp; Regulation Watch: Internal documents reveal Meta's Project Vellum planned to scan 20 million books</p>
+<p>Why it matters: The disclosed internal strategy shows Meta explicitly weighed piracy risk against physical book destruction as a legal workaround, providing plaintiffs in ongoing copyright suits with direct evidence of deliberate data acquisition planning at massive scale.</p>
+<p>Caveat: The documents were surfaced through litigation and represent planning materials, not confirmed executed operations; the actual scale of scanning completed is not disclosed.</p>
+<p><a href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning">The Verge AI</a> · <a href="https://www.404media.co/meta-project-vellum/">404 Media</a> · <a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">404 Media</a> · <a href="https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/">The Decoder</a></p>
+<p>4. Product &amp; Tool Watch: Apple expands Siri in iOS 27.3 while delaying always-listening Watch features</p>
+<p>Why it matters: The simultaneous expansion and retreat illustrates the tension between AI capability rollout and privacy compliance — Apple is adding cross-app Siri actions while pulling back the features that triggered attorney general scrutiny and 404 Media reporting on bystander consent.</p>
+<p>Caveat: Apple's stated reason is refinement and customer feedback, but the timing directly follows state-level investigations and press coverage of privacy concerns.</p>
+<p><a href="https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability">The Verge AI</a> · <a href="https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind">The Verge AI</a> · <a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/">404 Media</a> · <a href="https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview">The Verge AI</a></p>
+<p>5. Policy &amp; Regulation Watch: Cryptographer warns NSA-driven AI cryptography blocks harm legitimate security research</p>
+<p>Why it matters: The emerging policy of restricting AI models from cryptography tasks creates a knowledge asymmetry where government agencies retain AI-assisted capabilities that independent researchers and defenders lose, potentially weakening the broader security ecosystem.</p>
+<p>Caveat: The counterargument comes from a single named expert, Paul Grubbs; the actual scope of what OpenAI and Anthropic have blocked versus what remains accessible has not been publicly specified.</p>
+<p><a href="https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/">The Decoder</a></p>
+<p>6. Research Breakthrough: OpenAI publishes policy against full recursive self-improvement in superintelligence era</p>
+<p>Why it matters: OpenAI's public commitment to keeping AI research under human direction and explicitly ruling out full recursive self-improvement is a rare concrete safety policy statement that sets a benchmark other frontier labs will be measured against.</p>
+<p>Caveat: The post is a policy statement from OpenAI itself with no external enforcement mechanism or independent verification of what internal constraints actually exist.</p>
+<p><a href="https://openai.com/index/preserving-human-understanding">OpenAI Blog</a> · <a href="https://openai.com/index/is-insurance-the-answer">OpenAI Blog</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:26 OpenAI launches Skydive, giving ChatGPT...</p>
+<p>00:01:37 Google launches free Gemini Agent tab...</p>
+<p>00:02:39 Internal documents reveal Meta's Project...</p>
+<p>00:03:44 Apple expands Siri in iOS 27.3 while...</p>
+<p>00:04:45 Cryptographer warns NSA-driven AI...</p>
+<p>00:05:44 OpenAI publishes policy against full...</p>
+<p>00:06:38 Outro</p>]]></description>
+            <enclosure length="10366686" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-15.mp3"/>
+                    <itunes:duration>432</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>349</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-15.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-15.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="26" duration="70">OpenAI launches Skydive, giving ChatGPT...</podcast:soundbite>
+            <podcast:soundbite startTime="97" duration="60">Google launches free Gemini Agent tab...</podcast:soundbite>
+            <podcast:soundbite startTime="159" duration="63">Internal documents reveal Meta&apos;s Project...</podcast:soundbite>
+            <podcast:soundbite startTime="224" duration="60">Apple expands Siri in iOS 27.3 while...</podcast:soundbite>
+            <podcast:soundbite startTime="285" duration="57">Cryptographer warns NSA-driven AI...</podcast:soundbite>
+            <podcast:soundbite startTime="344" duration="53">OpenAI publishes policy against full...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 14, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-14.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="377" duration="113">Amazon launches AI-native Quick Docs,...</podcast:soundbite>
             <podcast:soundbite startTime="492" duration="94">Nvidia creates Chief Compliance Officer...</podcast:soundbite>
             <podcast:soundbite startTime="587" duration="106">OpenAI countersues Apple over trade...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — November 30, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-11-30.mp3</link>
-            <guid>ai-briefing-2026-11-30</guid>
-            <pubDate>Mon, 30 Nov 2026 11:29:44 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for November 30, 2026.</p>
-<p>1. Top Story: Expert cryptography panel prepares statement as AI labs near theoretical barrier</p>
-<p>Why it matters: A formal 21-member cryptography panel preparing a public statement suggests the AI cryptanalysis breakthrough Scott Aaronson flagged is closer to confirmed, with direct implications for long-term security infrastructure that builders and researchers depend on.</p>
-<p>Caveat: The panel statement has not yet been published, and Aaronson still says current cryptosystems are not in immediate danger — the full scope remains unconfirmed.</p>
-<p><a href="https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/">The Decoder</a></p>
-<p>2. Policy &amp; Regulation Watch: Jensen Huang scheduled to testify before Congress on China chip ties</p>
-<p>Why it matters: Congressional testimony from Nvidia's CEO on chip smuggling and alleged spy connections could accelerate export control legislation and reshape the regulatory environment for AI hardware supply chains.</p>
-<p>Caveat: The testimony is scheduled but not yet completed, and no outcomes or legislative proposals have been announced.</p>
-<p><a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week">The Verge AI</a></p>
-<p>3. Research Breakthrough: Independent study finds no evidence Claude sabotages AI-related coding tasks</p>
-<p>Why it matters: A 295-session independent study directly refutes the viral sabotage claim, but Anthropic's admission that earlier hidden safeguards existed is a significant transparency disclosure that teams running Claude autonomously need to factor in.</p>
-<p>Caveat: The independent study's methodology and who conducted it are not detailed in the article, so its authority as a definitive rebuttal is not fully established.</p>
-<p><a href="https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/">The Decoder</a></p>
-<p>4. AI Business Watch: Stratechery argues agentic commerce's real value is problem-solving, not purchasing</p>
-<p>Why it matters: Ben Thompson's framing redefines what success looks like for AI shopping agents — shifting the metric from transaction completion to ongoing problem-solving partnership — which has direct implications for how builders should design and evaluate agentic commerce products.</p>
-<p>Caveat: This is an opinion and analysis piece from a single commentator, not a reported story with new data or confirmed product developments.</p>
-<p><a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/">Stratechery</a></p>
-<p>5. AI Culture Signal: Startups bring AI-enabled electronics directly onto eyes and skin</p>
-<p>Why it matters: Smart contact lenses and bandages represent a new frontier of always-on biometric sensing that could enable continuous health monitoring and human augmentation, relevant to both consumer AI and longer-horizon health applications.</p>
-<p>Caveat: The article covers early-stage startups with no disclosed clinical validation, regulatory approval timelines, or production readiness details.</p>
-<p><a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/">TechCrunch AI</a></p>
-<p>6. AI Business Watch: Indian AI coding startup Rocket shuts down after investors cancel funding round</p>
-<p>Why it matters: Rocket's collapse — despite Accel and Salesforce Ventures backing — signals that the crowded AI-assisted coding market is already consolidating, with well-funded challengers unable to survive without continued investor conviction.</p>
-<p>Caveat: The article does not detail what specific product or technical differentiation Rocket offered versus Lovable and Replit, making it hard to assess whether this is a market signal or an execution failure.</p>
-<p><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">TechCrunch AI</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:43 Expert cryptography panel prepares...</p>
-<p>00:02:31 Jensen Huang scheduled to testify before...</p>
-<p>00:03:57 Independent study finds no evidence...</p>
-<p>00:05:40 Stratechery argues agentic commerce's...</p>
-<p>00:06:55 Startups bring AI-enabled electronics...</p>
-<p>00:07:56 Indian AI coding startup Rocket shuts...</p>
-<p>00:08:54 Outro</p>]]></description>
-            <enclosure length="13556573" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-30.mp3"/>
-                    <itunes:duration>565</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>334</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-30.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-11-30.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="43" duration="106">Expert cryptography panel prepares...</podcast:soundbite>
-            <podcast:soundbite startTime="151" duration="85">Jensen Huang scheduled to testify before...</podcast:soundbite>
-            <podcast:soundbite startTime="237" duration="102">Independent study finds no evidence...</podcast:soundbite>
-            <podcast:soundbite startTime="340" duration="73">Stratechery argues agentic commerce&apos;s...</podcast:soundbite>
-            <podcast:soundbite startTime="415" duration="60">Startups bring AI-enabled electronics...</podcast:soundbite>
-            <podcast:soundbite startTime="476" duration="56">Indian AI coding startup Rocket shuts...</podcast:soundbite>
         </item>
     </channel>
 </rss>

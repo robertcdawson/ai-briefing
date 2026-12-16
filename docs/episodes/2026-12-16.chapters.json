@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 16, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 32,
+      "title": "Intro"
+    },
+    {
+      "startTime": 32,
+      "endTime": 129,
+      "title": "METR study finds AI agents increasingly..."
+    },
+    {
+      "startTime": 129,
+      "endTime": 230,
+      "title": "Anthropic twice refuses UK Parliament's..."
+    },
+    {
+      "startTime": 230,
+      "endTime": 330,
+      "title": "DeepSeek V4.1 Flash tops hacking..."
+    },
+    {
+      "startTime": 330,
+      "endTime": 436,
+      "title": "Nvidia voluntarily halts AI chip..."
+    },
+    {
+      "startTime": 436,
+      "endTime": 540,
+      "title": "AI-powered attack tools are exploiting..."
+    },
+    {
+      "startTime": 540,
+      "endTime": 648,
+      "title": "Google opens Gemini computer use to free..."
+    },
+    {
+      "startTime": 648,
+      "endTime": 664,
+      "title": "Outro"
+    }
+  ]
+}

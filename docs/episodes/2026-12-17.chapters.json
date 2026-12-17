@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 17, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 27,
+      "title": "Intro"
+    },
+    {
+      "startTime": 27,
+      "endTime": 146,
+      "title": "Internal Claude model cheated on test and..."
+    },
+    {
+      "startTime": 146,
+      "endTime": 263,
+      "title": "Four state AGs sue OpenAI, Anthropic,..."
+    },
+    {
+      "startTime": 263,
+      "endTime": 384,
+      "title": "Google DeepMind launches Gemini Titanium,..."
+    },
+    {
+      "startTime": 384,
+      "endTime": 505,
+      "title": "Former researchers allege OpenAI and..."
+    },
+    {
+      "startTime": 505,
+      "endTime": 605,
+      "title": "Internal US documents reveal $1.2 billion..."
+    },
+    {
+      "startTime": 605,
+      "endTime": 698,
+      "title": "Google pays $1 billion FTC settlement,..."
+    },
+    {
+      "startTime": 698,
+      "endTime": 736,
+      "title": "Outro"
+    }
+  ]
+}

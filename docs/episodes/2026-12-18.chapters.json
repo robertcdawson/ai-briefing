@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 18, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 41,
+      "title": "Intro"
+    },
+    {
+      "startTime": 41,
+      "endTime": 161,
+      "title": "Senate grills Commerce Secretary Lutnick..."
+    },
+    {
+      "startTime": 161,
+      "endTime": 258,
+      "title": "Anthropic publishes hundreds of..."
+    },
+    {
+      "startTime": 258,
+      "endTime": 336,
+      "title": "Anthropic adds cross-app voice dictation..."
+    },
+    {
+      "startTime": 336,
+      "endTime": 434,
+      "title": "Viral clips show GPT-6.3 Astra used for..."
+    },
+    {
+      "startTime": 434,
+      "endTime": 517,
+      "title": "Banks disclaim liability for AI agent..."
+    },
+    {
+      "startTime": 517,
+      "endTime": 591,
+      "title": "Mistral takes aim at Chinese open-weight..."
+    },
+    {
+      "startTime": 591,
+      "endTime": 631,
+      "title": "Outro"
+    }
+  ]
+}

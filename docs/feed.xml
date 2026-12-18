@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Thu, 17 Dec 2026 11:32:04 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 11:32:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 18, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-18.mp3</link>
+            <guid>ai-briefing-2026-12-18</guid>
+            <pubDate>Fri, 18 Dec 2026 11:32:19 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 18, 2026.</p>
+<p>1. Top Story: Senate grills Commerce Secretary Lutnick over Nvidia chip smuggling scandal</p>
+<p>Why it matters: Congressional testimony and proposed 'brick' mandates for export-controlled chips signal imminent regulatory changes that will reshape how AI hardware is sold, tracked, and deployed globally.</p>
+<p>Caveat: Lutnick's proposed remote-bricking requirement is a policy proposal, not law; implementation details and technical feasibility remain entirely unspecified.</p>
+<p><a href="https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/">TechCrunch AI</a></p>
+<p>2. Research Breakthrough: Anthropic publishes hundreds of AI-generated biology hypotheses with $120K research bounty</p>
+<p>Why it matters: Claude Conjectures is a direct test of whether LLMs can generate novel, testable scientific hypotheses — not just summarize existing research — which would materially change how biology research is conducted.</p>
+<p>Caveat: The hypotheses are AI-generated and unvalidated; Anthropic's $120K bounty incentivizes testing but does not confirm any scientific value in the ideas themselves.</p>
+<p><a href="https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/">The Decoder</a> · <a href="https://www.anthropic.com/conjectures">Hacker News (AI)</a></p>
+<p>3. Product &amp; Tool Watch: Anthropic adds cross-app voice dictation and live translation to Claude desktop</p>
+<p>Why it matters: Quick Write lets Claude act as a system-level voice input layer across any desktop app on Windows, Mac, and Linux, directly competing with OS-level dictation and expanding Claude's surface area into daily workflows.</p>
+<p>Caveat: The feature is in beta and Anthropic says it works in 'almost any' app, but excludes terminals and password fields — real-world reliability across diverse apps is unconfirmed.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">TechCrunch AI</a> · <a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">The Decoder</a></p>
+<p>4. AI Culture Signal: Viral clips show GPT-6.3 Astra used for lip-reading, PIN-guessing, and surveillance</p>
+<p>Why it matters: The viral demonstrations reveal that frontier multimodal models now have practical capability for passive surveillance tasks that were previously specialist work, raising urgent questions about deployment guardrails and social norms.</p>
+<p>Caveat: Most viral clips are user demonstrations, not controlled tests; some claimed capabilities (like reconstructing shredded documents) may be exaggerated or staged for social media.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine">The Verge AI</a></p>
+<p>5. Policy &amp; Regulation Watch: Banks disclaim liability for AI agent transactions, leaving users legally exposed</p>
+<p>Why it matters: As AI agents gain financial account access, the absence of clear legal frameworks means users bear full liability for agent errors or misuse — a structural gap that will shape enterprise and consumer AI agent adoption.</p>
+<p>Caveat: Bank policy updates are not yet law; 'applicable law' carve-outs in terms like PNC's may still protect consumers in jurisdictions with strong electronic funds transfer rules.</p>
+<p><a href="https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law">The Verge AI</a></p>
+<p>6. Open Source Watch: Mistral takes aim at Chinese open-weight efficiency with two new models</p>
+<p>Why it matters: Mistral's explicit framing of these models as a European answer to Chinese open-weight efficiency leaders signals that the open-model competitive landscape is now a geopolitical contest, not just a technical one.</p>
+<p>Caveat: No independent benchmark comparisons between Mistral's new models and the Chinese competitors they claim to rival have been published yet.</p>
+<p><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch AI</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:41 Senate grills Commerce Secretary Lutnick...</p>
+<p>00:02:41 Anthropic publishes hundreds of...</p>
+<p>00:04:18 Anthropic adds cross-app voice dictation...</p>
+<p>00:05:36 Viral clips show GPT-6.3 Astra used for...</p>
+<p>00:07:14 Banks disclaim liability for AI agent...</p>
+<p>00:08:37 Mistral takes aim at Chinese open-weight...</p>
+<p>00:09:51 Outro</p>]]></description>
+            <enclosure length="15139428" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-18.mp3"/>
+                    <itunes:duration>631</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>352</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-18.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-18.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="41" duration="118">Senate grills Commerce Secretary Lutnick...</podcast:soundbite>
+            <podcast:soundbite startTime="161" duration="95">Anthropic publishes hundreds of...</podcast:soundbite>
+            <podcast:soundbite startTime="258" duration="77">Anthropic adds cross-app voice dictation...</podcast:soundbite>
+            <podcast:soundbite startTime="336" duration="96">Viral clips show GPT-6.3 Astra used for...</podcast:soundbite>
+            <podcast:soundbite startTime="434" duration="81">Banks disclaim liability for AI agent...</podcast:soundbite>
+            <podcast:soundbite startTime="517" duration="72">Mistral takes aim at Chinese open-weight...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 17, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-17.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="353" duration="68">Alibaba releases Qwen4 open model at 6x...</podcast:soundbite>
             <podcast:soundbite startTime="422" duration="77">Google releases MedGemma 2 open...</podcast:soundbite>
             <podcast:soundbite startTime="501" duration="83">AI shopping agents barely registered...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — December 3, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-03.mp3</link>
-            <guid>ai-briefing-2026-12-03</guid>
-            <pubDate>Thu, 03 Dec 2026 11:34:50 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for December 3, 2026.</p>
-<p>1. Top Story: Jensen Huang admits chip diversion to China in 12-hour closed-door testimony</p>
-<p>Why it matters: Huang's admission of chip diversion to China during closed-door congressional testimony is a material escalation from his earlier denials, with direct implications for Nvidia's export compliance posture and future chip sales restrictions.</p>
-<p>Caveat: Details come from TechCrunch's summary of a closed-door session; no official transcript or congressional findings have been released.</p>
-<p><a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/">TechCrunch AI</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics">The Verge AI</a></p>
-<p>2. Policy &amp; Regulation Watch: NSA, CISA warn of AI encryption threats; major tech firms urge post-quantum migration</p>
-<p>Why it matters: A joint government warning backed by Amazon, Anthropic, Apple, Google, Microsoft, and OpenAI signals that AI-enabled cryptanalysis is now treated as an operational threat by both government and industry, accelerating the timeline for post-quantum migration.</p>
-<p>Caveat: The NSA references 'unspecified recent discoveries' without disclosing what was broken or by whom, making it impossible to independently assess the actual threat level.</p>
-<p><a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">The Verge AI</a> · <a href="https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/">The Decoder</a> · <a href="https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/">404 Media</a></p>
-<p>3. Research Breakthrough: Clay Institute unsure who gets $1M Riemann prize after Claude-assisted proof</p>
-<p>Why it matters: The Riemann hypothesis proof, with Anthropic's Claude handling execution while mathematician Levent Alpöge provided the ideas, creates a landmark precedent for how mathematical prizes and academic credit are assigned in the AI era.</p>
-<p>Caveat: The article does not detail the proof's peer-review status or whether the mathematical community has independently verified it.</p>
-<p><a href="https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/">The Decoder</a></p>
-<p>4. Product &amp; Tool Watch: Google launches Gemini 4 Live with 3x speed boost and proactive video alerts</p>
-<p>Why it matters: A 0.39-second response latency and unprompted proactive video narration represent a meaningful step toward ambient AI assistants that act without being asked, directly relevant to how developers build real-time voice and vision applications.</p>
-<p>Caveat: Google's speed and benchmark claims are self-reported; Gemini 4 Live ranks fourth on the Tau-Voice 2.0 customer service benchmark, not first.</p>
-<p><a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch">The Verge AI</a> · <a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/">Ars Technica AI</a> · <a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/">The Decoder</a></p>
-<p>5. Product &amp; Tool Watch: OpenAI drops Dots agent price by $80/month, expands to ChatGPT Plus globally</p>
-<p>Why it matters: Moving always-on AI agents from a $100/month Pro tier to the $20/month Plus tier dramatically expands the addressable user base and signals OpenAI's intent to make persistent agents a mainstream consumer feature before Meta and Anthropic reach European markets.</p>
-<p>Caveat: No independent productivity benchmarks for Dots have been published, and the European expansion excludes the ChatGPT Wallet payment feature.</p>
-<p><a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">TechCrunch AI</a> · <a href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/">The Decoder</a></p>
-<p>6. Research Breakthrough: DeepMind releases Cellgemma open model predicting how drugs alter cell behavior</p>
-<p>Why it matters: Cellgemma enables academic labs to predict drug-cell interactions computationally without physical experiments, potentially accelerating drug discovery pipelines at a fraction of the cost of wet-lab screening.</p>
-<p>Caveat: The only published result is a single early lab test on thyroid cancer cells; no peer-reviewed validation or large-scale clinical evidence has been presented.</p>
-<p><a href="https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/">The Decoder</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:25 Jensen Huang admits chip diversion to...</p>
-<p>00:02:18 NSA, CISA warn of AI encryption threats;...</p>
-<p>00:04:00 Clay Institute unsure who gets $1M...</p>
-<p>00:05:48 Google launches Gemini 4 Live with 3x...</p>
-<p>00:07:12 OpenAI drops Dots agent price by...</p>
-<p>00:08:26 DeepMind releases Cellgemma open model...</p>
-<p>00:09:41 Outro</p>]]></description>
-            <enclosure length="14813977" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-03.mp3"/>
-                    <itunes:duration>617</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>337</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-03.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-03.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="25" duration="112">Jensen Huang admits chip diversion to...</podcast:soundbite>
-            <podcast:soundbite startTime="138" duration="100">NSA, CISA warn of AI encryption threats;...</podcast:soundbite>
-            <podcast:soundbite startTime="240" duration="107">Clay Institute unsure who gets $1M...</podcast:soundbite>
-            <podcast:soundbite startTime="348" duration="82">Google launches Gemini 4 Live with 3x...</podcast:soundbite>
-            <podcast:soundbite startTime="432" duration="73">OpenAI drops Dots agent price by...</podcast:soundbite>
-            <podcast:soundbite startTime="506" duration="74">DeepMind releases Cellgemma open model...</podcast:soundbite>
         </item>
     </channel>
 </rss>

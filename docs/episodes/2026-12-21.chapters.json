@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 21, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 32,
+      "title": "Intro"
+    },
+    {
+      "startTime": 32,
+      "endTime": 180,
+      "title": "OpenAI discloses EIM1 model developed..."
+    },
+    {
+      "startTime": 180,
+      "endTime": 288,
+      "title": "OpenAI claims AI solution to Birch and..."
+    },
+    {
+      "startTime": 288,
+      "endTime": 391,
+      "title": "US Senate passes new AI chip export..."
+    },
+    {
+      "startTime": 391,
+      "endTime": 486,
+      "title": "Lenders push OpenAI toward shorter loans..."
+    },
+    {
+      "startTime": 486,
+      "endTime": 575,
+      "title": "Meta's Muse AI agent feeds conversation..."
+    },
+    {
+      "startTime": 575,
+      "endTime": 662,
+      "title": "Cambridge and Google study finds..."
+    },
+    {
+      "startTime": 662,
+      "endTime": 690,
+      "title": "Outro"
+    }
+  ]
+}

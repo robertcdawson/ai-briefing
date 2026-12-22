@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Mon, 21 Dec 2026 11:31:51 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 11:31:40 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 22, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-22.mp3</link>
+            <guid>ai-briefing-2026-12-22</guid>
+            <pubDate>Tue, 22 Dec 2026 11:31:40 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 22, 2026.</p>
+<p>1. Top Story: OpenAI launches GPT-Ada and Voyager program for select research partners</p>
+<p>Why it matters: GPT-Ada represents a new tier of frontier model capability—autonomously building games, optimizing chips, and solving multi-year research problems—while the Voyager gated-access program signals a shift toward exclusive enterprise partnerships that could reshape how cutting-edge AI reaches builders.</p>
+<p>Caveat: All capability claims come from OpenAI's own demonstrations and one researcher's anecdote; no independent benchmarks exist yet, and access is tightly restricted to select partners.</p>
+<p><a href="https://openai.com/index/voyager">OpenAI Blog</a> · <a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/">TechCrunch AI</a> · <a href="https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/">The Decoder</a> · <a href="https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/">The Decoder</a> · <a href="https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/">The Decoder</a> · <a href="https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/">The Decoder</a></p>
+<p>2. Policy &amp; Regulation Watch: Congress passes three chip export control bills unanimously, awaiting Trump signature</p>
+<p>Why it matters: The 331-0 House vote and unanimous Senate passage of the AI OVERWATCH Act, MATCH Act, and Chip Security Act represent the most significant statutory AI chip export control framework yet, moving enforcement from executive orders to durable law.</p>
+<p>Caveat: Presidential signature is not yet confirmed, and the specific enforcement mechanisms and chip tier thresholds in each bill have not been fully reported.</p>
+<p><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia">The Verge AI</a></p>
+<p>3. Product &amp; Tool Watch: Anthropic releases Claude Opus and Sonnet 5.6 while blocking AI pretraining research</p>
+<p>Why it matters: The dual announcement pairs a meaningful capability upgrade—improved computer use, spatial reasoning, and agentic coding—with a controversial policy that blocks Claude from assisting with AI pretraining research, directly affecting AI researchers who rely on Claude as a tool.</p>
+<p>Caveat: The scope of blocked research categories beyond pretraining is not fully detailed, and it's unclear how Anthropic will enforce these restrictions technically versus via policy alone.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">TechCrunch AI</a> · <a href="https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/">The Decoder</a> · <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Simon Willison</a></p>
+<p>4. AI Culture Signal: Claude Code creator declares 'software singularity' as AI writes nearly all Anthropic code</p>
+<p>Why it matters: Boris Cherny's claim that a single product engineer now matches 10-100 engineers from a few years ago—backed by Anthropic's own internal practice of scrapping long-term roadmaps—is the most concrete senior-practitioner account yet of AI fundamentally restructuring software development workflows.</p>
+<p>Caveat: The 10-100x productivity multiplier is a single practitioner's estimate from inside Anthropic, a company with strong incentives to promote Claude Code; no external validation or methodology is provided.</p>
+<p><a href="https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/">The Decoder</a></p>
+<p>5. Product &amp; Tool Watch: 9,100 malicious skills on skills.sh directory actively targeting AI agent installs</p>
+<p>Why it matters: A large-scale supply-chain attack on the primary AI agent skills directory demonstrates that agent ecosystems have inherited the same package-manager poisoning vulnerabilities as npm and PyPI, with the added risk of agents autonomously installing compromised tools.</p>
+<p>Caveat: The report comes from JFrog, a security vendor with commercial interest in publicizing supply-chain threats; independent confirmation of the 9,100 figure and attack scope is not yet available.</p>
+<p><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/">The Decoder</a></p>
+<p>6. Policy &amp; Regulation Watch: New York governor signs law requiring AI developers to disclose training data</p>
+<p>Why it matters: New York's training data disclosure requirement is the first US state law of its kind to be signed, creating a compliance obligation for any AI developer serving New York users and potentially setting a template for other states.</p>
+<p>Caveat: The law requires only a summary of training data, not full disclosure, making it unclear whether it will give creators enough specificity to prove their works were used.</p>
+<p><a href="https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/">The Decoder</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:24 OpenAI launches GPT-Ada and Voyager...</p>
+<p>00:01:29 Congress passes three chip export control...</p>
+<p>00:02:30 Anthropic releases Claude Opus and Sonnet...</p>
+<p>00:03:27 Claude Code creator declares 'software...</p>
+<p>00:04:23 9,100 malicious skills on skills.sh...</p>
+<p>00:05:30 New York governor signs law requiring AI...</p>
+<p>00:06:17 Outro</p>]]></description>
+            <enclosure length="9567783" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-22.mp3"/>
+                    <itunes:duration>399</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>356</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-22.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-22.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="24" duration="64">OpenAI launches GPT-Ada and Voyager...</podcast:soundbite>
+            <podcast:soundbite startTime="89" duration="59">Congress passes three chip export control...</podcast:soundbite>
+            <podcast:soundbite startTime="150" duration="56">Anthropic releases Claude Opus and Sonnet...</podcast:soundbite>
+            <podcast:soundbite startTime="207" duration="54">Claude Code creator declares &apos;software...</podcast:soundbite>
+            <podcast:soundbite startTime="263" duration="66">9,100 malicious skills on skills.sh...</podcast:soundbite>
+            <podcast:soundbite startTime="330" duration="45">New York governor signs law requiring AI...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 21, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-21.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="389" duration="87">Companies increasingly blame AI for...</podcast:soundbite>
             <podcast:soundbite startTime="478" duration="90">Cohere releases Transcribe 2 open-weight...</podcast:soundbite>
             <podcast:soundbite startTime="570" duration="90">Suno launches AI music label based on...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — December 7, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-07.mp3</link>
-            <guid>ai-briefing-2026-12-07</guid>
-            <pubDate>Mon, 07 Dec 2026 11:31:35 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for December 7, 2026.</p>
-<p>1. Top Story: NSA moves to restrict AI-assisted cryptography research after lab breakthroughs</p>
-<p>Why it matters: The NSA asking AI labs to pause cryptography work signals the government now treats AI-accelerated cryptanalysis as a live national-security threat, not a theoretical one; this could reshape what AI research is permissible to publish or pursue.</p>
-<p>Caveat: The joint OpenAI-Anthropic statement says there is no immediate threat and quantum-resistant standards are unaffected, so the restriction may be precautionary rather than crisis-driven.</p>
-<p><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/">Hacker News (AI)</a> · <a href="https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/">The Decoder</a> · <a href="https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/">Stratechery</a></p>
-<p>2. Research Breakthrough: Clay Institute calls Riemann proof historic but withholds $1M prize pending human comprehension</p>
-<p>Why it matters: The Clay Institute's explicit condition that mathematicians must 'understand and accept' the proof before paying sets a landmark precedent for how AI-assisted formal proofs will be evaluated and rewarded in mathematics.</p>
-<p>Caveat: The institute describes its review as having an 'unhurried nature,' meaning no timeline has been set and the prize question could remain unresolved for years.</p>
-<p><a href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/">The Decoder</a></p>
-<p>3. Policy &amp; Regulation Watch: Attorney General clears Nvidia of crimes as SNL mocks Senate hearing</p>
-<p>Why it matters: The AG's public exoneration on Sunday news shows materially changes the legal risk calculus for Nvidia and signals the executive branch is not pursuing criminal charges despite congressional pressure.</p>
-<p>Caveat: Blanche's comments are political statements on news shows, not a formal DOJ declination letter; the congressional investigation and Warren's referral threat remain active.</p>
-<p><a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/">TechCrunch AI</a></p>
-<p>4. AI Business Watch: OpenAI CFO admits $3B ad revenue figure was annualized from a single day</p>
-<p>Why it matters: The disclosure that a headline revenue metric was extrapolated from one day's data undermines the credibility of OpenAI's financial projections at a moment when the company is struggling to close a $20B funding round.</p>
-<p>Caveat: The original tweet source has not been independently verified by a named financial reporter, and OpenAI has not issued a formal correction or clarification.</p>
-<p><a href="https://twitter.com/ns123abc/status/2128911006709457268">Hacker News (AI)</a></p>
-<p>5. Product &amp; Tool Watch: Widely shared guide catalogs common LLM UI anti-patterns builders should avoid</p>
-<p>Why it matters: With 985 HN points and 317 comments, this practitioner guide has become a de facto reference for AI product designers and engineers building chat and agent interfaces, surfacing recurring UX failures across deployed products.</p>
-<p>Caveat: The guide is an opinionated GitHub gist from a single author with no user research citations; recommendations reflect practitioner intuition rather than controlled studies.</p>
-<p><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">Hacker News (AI)</a> · <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">Simon Willison</a></p>
-<p>6. AI Business Watch: Vibe-coding startup Anything shuts down one year after $100M valuation</p>
-<p>Why it matters: Anything's collapse one year after a $100M valuation is the highest-profile failure yet in the AI app-builder category, reinforcing the pattern of consolidation around a few dominant platforms like Replit.</p>
-<p>Caveat: The article does not detail what specific technical or business failure caused the shutdown, making it hard to distinguish market-category weakness from execution failure.</p>
-<p><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">TechCrunch AI</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:39 NSA moves to restrict AI-assisted...</p>
-<p>00:03:27 Clay Institute calls Riemann proof...</p>
-<p>00:05:44 Attorney General clears Nvidia of crimes...</p>
-<p>00:07:13 OpenAI CFO admits $3B ad revenue figure...</p>
-<p>00:08:52 Widely shared guide catalogs common LLM...</p>
-<p>00:10:20 Vibe-coding startup Anything shuts down...</p>
-<p>00:11:36 Outro</p>]]></description>
-            <enclosure length="17507935" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-07.mp3"/>
-                    <itunes:duration>729</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>341</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-07.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-07.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="39" duration="120">NSA moves to restrict AI-assisted...</podcast:soundbite>
-            <podcast:soundbite startTime="207" duration="120">Clay Institute calls Riemann proof...</podcast:soundbite>
-            <podcast:soundbite startTime="344" duration="88">Attorney General clears Nvidia of crimes...</podcast:soundbite>
-            <podcast:soundbite startTime="433" duration="98">OpenAI CFO admits $3B ad revenue figure...</podcast:soundbite>
-            <podcast:soundbite startTime="532" duration="86">Widely shared guide catalogs common LLM...</podcast:soundbite>
-            <podcast:soundbite startTime="620" duration="74">Vibe-coding startup Anything shuts down...</podcast:soundbite>
         </item>
     </channel>
 </rss>

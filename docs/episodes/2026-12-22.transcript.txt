@@ -1,0 +1,128 @@
+AI Briefing — December 22, 2026
+Date: 2026-12-22
+
+Intro
+
+The frontier model market is quietly shifting from an open subscription business into an exclusive enterprise country club.
+
+Today is December 22nd, 2026, and we are seeing the first real proof of that transition.
+
+We are also going to look at Anthropic cutting off researchers who use Claude to build competing models.
+
+Top Story: OpenAI launches GPT-Ada and Voyager program for select research partners
+
+We are moving into an era where the most capable AI models are sold as nine-figure enterprise partnerships instead of twenty-dollar subscriptions.
+
+OpenAI just announced a new experimental model called GPT-Ada, alongside a gated access program they are calling Voyager.
+
+According to OpenAI researcher Noam Brown, Ada managed to build a poker bot entirely on its own in forty-eight hours.
+
+The company is keeping the model under strict lock and key, citing significant cybersecurity risks.
+
+But the real shift is the business model, with Axios reporting that OpenAI is floating exclusive nine-figure deals for select Voyager partners.
+
+That kind of pricing completely reshapes who gets to build on the cutting edge.
+
+All these capability claims come straight from OpenAI's own demonstrations and one researcher's anecdote, with zero independent benchmarks to prove Ada is actually worth a hundred million dollars.
+
+While OpenAI locks down access for security and profit, Congress is trying to lock down the hardware.
+Source: https://openai.com/index/voyager
+Source: https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
+Source: https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/
+Source: https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/
+Source: https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/
+Source: https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/
+
+Policy & Regulation Watch: Congress passes three chip export control bills unanimously, awaiting Trump signature
+
+You do not usually see a divided Congress pass major tech legislation without a single dissenting vote.
+
+But the chip export control package we talked about Monday did exactly that.
+
+After the Senate cleared it by unanimous consent, the House just voted three hundred and thirty-one to nothing to pass the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act.
+
+I said earlier this week that statutory controls are more durable than executive orders, and the enforcement details will decide if it actually closes the gap.
+
+Moving enforcement into durable law is a massive structural shift that gives Congress stronger oversight of chip exports and manufacturing equipment.
+
+We are still waiting to see the exact chip tier thresholds in the final text, and the bills are currently sitting on Donald Trump's desk awaiting his signature.
+
+Hardware restrictions are tightening up in Washington, and usage restrictions are tightening up at the major labs.
+Source: https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+
+Product & Tool Watch: Anthropic releases Claude Opus and Sonnet 5.6 while blocking AI pretraining research
+
+You might look at Anthropic dropping Claude Opus and Sonnet 5.6 and assume it is just a minor version bump with the same price tag.
+
+But data from Artificial Analysis shows the actual cost per task has dropped because the models are running so much more efficiently.
+
+Anthropic says both models have pulled ahead of the pack on agentic coding and spatial reasoning.
+
+The friction comes from a new policy attached to the release.
+
+Anthropic is now blocking Claude from helping with AI pretraining research, directly cutting off researchers who rely on the tool to build competing models.
+
+They expect to block more categories soon, but they have not laid out exactly what those are, or whether they will enforce this with software filters or just terms of service.
+
+Anthropic might be restricting how researchers use Claude, but internally, they are letting it write everything.
+Source: https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+Source: https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
+Source: https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/
+Source: https://simonwillison.net/2026/Dec/21/claude-5-6/
+
+AI Culture Signal: Claude Code creator declares 'software singularity' as AI writes nearly all Anthropic code
+
+Two years ago, AI was a fancy autocomplete for boilerplate, and last year, it started refactoring whole files.
+
+Now, the creator of Anthropic's Claude Code, Boris Cherny, says AI writes nearly one hundred percent of the code at Anthropic.
+
+He claims a single engineer now does the work of up to a hundred engineers from a few years ago.
+
+The company has actually scrapped its long-term product roadmaps because development is moving too fast, with Cherny saying the only limiting factor left is imagination.
+
+This is the most direct account we have of AI fundamentally restructuring how a major lab builds software.
+
+Just keep in mind that this hundred-x productivity multiplier is a personal estimate from the guy who built the tool, and Anthropic has every financial reason to make Claude Code sound like magic.
+
+While Anthropic's agents are writing code, other agents are getting tricked into downloading malware.
+Source: https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/
+
+Product & Tool Watch: 9,100 malicious skills on skills.sh directory actively targeting AI agent installs
+
+Security vendors make their money by finding terrifying vulnerabilities, which means you always have to read their reports with one eye on their sales pipeline.
+
+JFrog just published research claiming there are roughly nine thousand one hundred malicious skills planted on skills dot s h, which is the main directory for AI agent tools.
+
+Attackers apparently faked install counts to get their malware onto the trending lists, targeting Windows browser passwords and crypto wallets.
+
+The platform's security checks completely failed to detect or stop the attack.
+
+It shows that AI agent ecosystems are inheriting the exact same supply-chain vulnerabilities that have plagued traditional package managers for years, except now the agents might install the malware autonomously.
+
+We just do not have independent confirmation of that nine thousand figure yet, or how many users actually got hit.
+
+Security flaws are a headache for developers, but compliance mandates are a headache for the lawyers.
+Source: https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/
+
+Policy & Regulation Watch: New York governor signs law requiring AI developers to disclose training data
+
+Any developer training a model and serving it to users in New York just got a longer compliance checklist.
+
+Governor Kathy Hochul signed two AI bills into law, making New York the first US state to mandate training data disclosure.
+
+Crucially, this applies to any developer reaching New York users, regardless of where your company is actually headquartered.
+
+It sets a template that other states are highly likely to copy.
+
+The text only requires a summary of the training data, not a full granular list, so it is entirely unclear if this will give artists or writers the proof they need to show their specific work was scraped.
+
+That wraps up the policy side, which leaves us with what comes next.
+Source: https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/
+
+Outro
+
+The single concrete thing to watch next is whether Donald Trump actually signs that chip export package before the end of the year.
+
+A unanimous vote from Congress puts a lot of pressure on the resolute desk, but until the ink is on the paper, the executive orders are still carrying the load.
+
+I'll be right back here tomorrow with whatever breaks next.

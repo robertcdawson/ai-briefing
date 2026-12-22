@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 22, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 24,
+      "title": "Intro"
+    },
+    {
+      "startTime": 24,
+      "endTime": 89,
+      "title": "OpenAI launches GPT-Ada and Voyager..."
+    },
+    {
+      "startTime": 89,
+      "endTime": 150,
+      "title": "Congress passes three chip export control..."
+    },
+    {
+      "startTime": 150,
+      "endTime": 207,
+      "title": "Anthropic releases Claude Opus and Sonnet..."
+    },
+    {
+      "startTime": 207,
+      "endTime": 263,
+      "title": "Claude Code creator declares 'software..."
+    },
+    {
+      "startTime": 263,
+      "endTime": 330,
+      "title": "9,100 malicious skills on skills.sh..."
+    },
+    {
+      "startTime": 330,
+      "endTime": 377,
+      "title": "New York governor signs law requiring AI..."
+    },
+    {
+      "startTime": 377,
+      "endTime": 399,
+      "title": "Outro"
+    }
+  ]
+}

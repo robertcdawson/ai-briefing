@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 23, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 27,
+      "title": "Intro"
+    },
+    {
+      "startTime": 27,
+      "endTime": 97,
+      "title": "Anthropic reports AI agents now handle..."
+    },
+    {
+      "startTime": 97,
+      "endTime": 157,
+      "title": "METR publishes independent assessment of..."
+    },
+    {
+      "startTime": 157,
+      "endTime": 226,
+      "title": "Claude Opus 5.6 data retention default..."
+    },
+    {
+      "startTime": 226,
+      "endTime": 284,
+      "title": "Mistral launches Discovery, a frontier..."
+    },
+    {
+      "startTime": 284,
+      "endTime": 347,
+      "title": "OpenAI's GPT-6.2 Cyber cracks router..."
+    },
+    {
+      "startTime": 347,
+      "endTime": 396,
+      "title": "Cloudflare quietly removes pledge not to..."
+    },
+    {
+      "startTime": 396,
+      "endTime": 425,
+      "title": "Outro"
+    }
+  ]
+}

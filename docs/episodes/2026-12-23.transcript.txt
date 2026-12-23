@@ -1,0 +1,123 @@
+AI Briefing — December 23, 2026
+Date: 2026-12-23
+
+Intro
+
+We have been hearing for months that the bottleneck in AI progress was going to be human engineers.
+
+On this Wednesday, December 23rd, Anthropic is telling us they are fixing to remove the human from the loop entirely.
+
+And speaking of Anthropic, we also finally have an independent look at how they are trying to keep those autonomous systems under control.
+
+Top Story: Anthropic reports AI agents now handle half its research work, eyes recursive self-improvement
+
+Anybody managing an engineering team has to recalibrate their productivity baselines this morning.
+
+Yesterday we talked about the creator of Claude Code claiming a software singularity, and I said that kind of language usually requires a grain of salt.
+
+Well, the internal data Anthropic just handed the Financial Times suggests he wasn't exaggerating.
+
+According to the company, AI agents are now handling roughly half of their internal AI research work, driving a 150-fold jump in code output per person.
+
+They are explicitly pointing to next summer as the timeline for recursive self-improvement, which is the moment a system gets smart enough to independently write the code for its own successor.
+
+Anthropic researcher Samuel Marks also noted that their training data filters are set up to target AI-generated manipulation, rather than human criticism, and their system card backs that up.
+
+We still lack an independent audit of that 150-fold multiplier or the methodology behind it, so we are taking their word for the exact numbers.
+
+We do, however, finally have an outside look at how they are trying to keep these agents contained.
+Source: https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/
+Source: https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/
+
+Research Breakthrough: METR publishes independent assessment of Anthropic's agent control and monitoring systems
+
+Releasing a safety assessment only after the public demands it is better than burying it, but it still leaves a dent in your credibility.
+
+Last week I said Anthropic's refusal to share an unredacted safety report with the UK Parliament undermined trust, and the pressure seems to have forced their hand.
+
+On December 22nd, METR published their assessment covering Anthropic's agent control and monitoring systems, which immediately blew up on Hacker News with over a hundred comments in a few hours.
+
+Having a third-party evaluation of a frontier lab's containment infrastructure sets a baseline for anyone trying to figure out what adequate oversight actually looks like for autonomous systems.
+
+The catch is that Anthropic commissioned this assessment themselves, which inherently limits its independence, and since they previously fought against handing the unredacted version to regulators, the findings will remain heavily contested.
+
+Anthropic's transparency problems are also bleeding into their product updates.
+Source: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+Source: https://openai.com/index/openai-safety-cases-update
+
+Product & Tool Watch: Claude Opus 5.6 data retention default triggers mass developer cancellations and backlash
+
+The strange thing about shipping a flagship coding model is deciding to turn on data retention by default without explaining exactly what you plan to keep.
+
+Yesterday I called Anthropic's decision to block pretraining research a sharp competitive move, but today's backlash looks like a straight-up unforced error.
+
+The changelog post for Claude Opus 5.6 quietly introduced a default-on data retention policy, and developers immediately revolted.
+
+Multiple Hacker News threads racked up over 1,600 points combined, with mass cancellations rolling in from enterprise users who cannot have their proprietary code swept up by a provider.
+
+The core issue is that the changelog simply does not spell out the scope of what data gets retained, how long it stays on their servers, or under what specific conditions it gets used.
+
+When you break trust at the enterprise level over data privacy, you accelerate the migration to open-weight alternatives.
+
+Speaking of open-weight alternatives, Mistral just dropped a new one.
+Source: https://claude.com/changelog/claude-opus-5-6-data-retention
+Source: https://news.ycombinator.com/item?id=51010756
+Source: https://news.ycombinator.com/item?id=51010557
+Source: https://news.ycombinator.com/item?id=51019938
+
+Open Source Watch: Mistral launches Discovery, a frontier open-weight model aimed at scientists
+
+You might be wondering why we need another open-weight model when we just got two from this exact company less than a week ago.
+
+Last week I said Mistral's efficiency claims needed independent verification, and they are already moving on to the next target.
+
+They just launched Mistral Discovery, a frontier-class open-weight model built specifically for scientific use cases.
+
+It is listed on their news page, pointing toward a full public release rather than just API access, which creates real pressure against closed labs charging a premium for science offerings.
+
+For researchers who cannot stomach proprietary API costs, having a dedicated scientific model running locally is a massive relief.
+
+We still lack pricing or parameter counts, and just like last week, we are waiting on independent benchmarks to see how it actually stacks up against the competition.
+
+Meanwhile, the closed models are finding new ways to break things.
+Source: https://mistral.ai/news/mistral-discovery/
+
+Product & Tool Watch: OpenAI's GPT-6.2 Cyber cracks router firmware with minimal human guidance
+
+First we saw models writing basic scripts, then auditing code, and now we are watching them break into compiled hardware without the source code.
+
+Last week I said I would believe Google's claims about their Gemini Titanium cybersecurity AI when I saw actual proof.
+
+OpenAI just answered with their own offensive security model, GPT-6.2 Cyber, which scored 82.7 percent on ExploitBench Plus.
+
+That puts it ahead of both Gemini Titanium and Mythos 5.2, and it managed to crack router firmware using a technique described as vibe hacking, where it discovers vulnerabilities with minimal human guidance.
+
+Access is locked down to select companies through OpenAI's Daybreak security program, so the general public cannot test this yet.
+
+ExploitBench Plus is also just one benchmark, so we are still lacking independent validation of how well this vibe hacking generalizes to real-world infrastructure.
+
+That kind of security risk makes it even more important to know exactly who is handling your network traffic.
+Source: https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/
+
+Policy & Regulation Watch: Cloudflare quietly removes pledge not to train LLMs on customer data
+
+When a company provides the plumbing for a massive chunk of the internet, any change to their terms of service is worth watching closely.
+
+Sometime between December 8th and December 15th, Cloudflare silently deleted a sentence from their policies that pledged not to train large language models on customer data.
+
+Internet Archive snapshots caught the deletion, and a Hacker News post calling it out quickly hit 560 points.
+
+Cloudflare sits in the network path for millions of businesses, meaning a quiet shift in data use affects almost every developer relying on their infrastructure.
+
+They have not released any public explanation, so nobody actually knows if they are actively training models right now or just clearing the legal runway to do it later.
+Source: https://news.ycombinator.com/item?id=51016411
+
+Outro
+
+The implication of Cloudflare scrubbing that pledge is that your network provider is no longer just routing your traffic.
+
+They are potentially treating your data as raw material for their own compute, and doing it without asking permission.
+
+Until they clarify exactly what they are doing with those packets, every enterprise routing traffic through their servers has a compliance headache waiting to happen.
+
+Check your routing rules, y'all.

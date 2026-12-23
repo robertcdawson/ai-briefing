@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Tue, 22 Dec 2026 11:31:40 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 11:32:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 23, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-23.mp3</link>
+            <guid>ai-briefing-2026-12-23</guid>
+            <pubDate>Wed, 23 Dec 2026 11:32:57 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 23, 2026.</p>
+<p>1. Top Story: Anthropic reports AI agents now handle half its research work, eyes recursive self-improvement</p>
+<p>Why it matters: A 150-fold jump in code output per person and AI handling half of internal research work is the most concrete internal productivity data any frontier lab has published; the recursive self-improvement timeline of next summer is a landmark claim that will shape how builders think about near-term capability curves.</p>
+<p>Caveat: All figures come from Anthropic's own internal reporting via the Financial Times, with no independent audit of the methodology or the recursive self-improvement prediction.</p>
+<p><a href="https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/">The Decoder</a> · <a href="https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/">The Decoder</a></p>
+<p>2. Research Breakthrough: METR publishes independent assessment of Anthropic's agent control and monitoring systems</p>
+<p>Why it matters: An independent third-party evaluation of a frontier lab's agent containment infrastructure is rare and directly relevant to anyone deploying or building on top of agentic systems; the findings will set a reference point for what 'adequate' agent oversight looks like.</p>
+<p>Caveat: The assessment was commissioned by Anthropic itself, which limits its independence, and the full unredacted findings remain contested after Anthropic's earlier refusal to share them with UK Parliament.</p>
+<p><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">Hacker News (AI)</a> · <a href="https://openai.com/index/openai-safety-cases-update">OpenAI Blog</a></p>
+<p>3. Product &amp; Tool Watch: Claude Opus 5.6 data retention default triggers mass developer cancellations and backlash</p>
+<p>Why it matters: A default-on data retention policy in a flagship coding model directly affects enterprise and developer workflows; the scale of the backlash — multiple high-scoring HN threads totaling over 1,600 points — signals a genuine trust rupture that could accelerate migration to open-weight alternatives.</p>
+<p>Caveat: The full scope of what data is retained, for how long, and under what conditions it is used is not clearly spelled out in the changelog post.</p>
+<p><a href="https://claude.com/changelog/claude-opus-5-6-data-retention">Hacker News (AI)</a> · <a href="https://news.ycombinator.com/item?id=51010756">Hacker News (AI)</a> · <a href="https://news.ycombinator.com/item?id=51010557">Hacker News (AI)</a> · <a href="https://news.ycombinator.com/item?id=51019938">Hacker News (AI)</a></p>
+<p>4. Open Source Watch: Mistral launches Discovery, a frontier open-weight model aimed at scientists</p>
+<p>Why it matters: A frontier-class open-weight model explicitly targeting scientific research expands access for researchers who cannot afford proprietary API costs and creates a new competitive pressure point against closed lab science offerings.</p>
+<p>Caveat: No independent benchmark comparisons between Mistral Discovery and competing science-focused models have been published yet.</p>
+<p><a href="https://mistral.ai/news/mistral-discovery/">Hacker News (AI)</a></p>
+<p>5. Product &amp; Tool Watch: OpenAI's GPT-6.2 Cyber cracks router firmware with minimal human guidance</p>
+<p>Why it matters: An 82.7% score on ExploitBench Plus — ahead of Gemini Titanium and Mythos 5.2 — on compiled firmware without readable source code represents a material capability jump for offensive security AI, with direct implications for both defenders and attackers.</p>
+<p>Caveat: Access is restricted to select companies via OpenAI's Daybreak program, and ExploitBench Plus is a single benchmark with no independent validation of real-world generalization.</p>
+<p><a href="https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/">The Decoder</a></p>
+<p>6. Policy &amp; Regulation Watch: Cloudflare quietly removes pledge not to train LLMs on customer data</p>
+<p>Why it matters: Cloudflare sits in the network path of a significant fraction of internet traffic; silently removing a data-use commitment without announcement is a material policy change that affects every developer and enterprise using Cloudflare's services.</p>
+<p>Caveat: It is not confirmed whether Cloudflare is actually training LLMs on customer data or simply updating legal language; the company has not publicly explained the change.</p>
+<p><a href="https://news.ycombinator.com/item?id=51016411">Hacker News (AI)</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:27 Anthropic reports AI agents now handle...</p>
+<p>00:01:37 METR publishes independent assessment of...</p>
+<p>00:02:37 Claude Opus 5.6 data retention default...</p>
+<p>00:03:46 Mistral launches Discovery, a frontier...</p>
+<p>00:04:44 OpenAI's GPT-6.2 Cyber cracks router...</p>
+<p>00:05:47 Cloudflare quietly removes pledge not to...</p>
+<p>00:06:36 Outro</p>]]></description>
+            <enclosure length="10191591" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-23.mp3"/>
+                    <itunes:duration>425</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>357</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-23.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-23.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="27" duration="68">Anthropic reports AI agents now handle...</podcast:soundbite>
+            <podcast:soundbite startTime="97" duration="59">METR publishes independent assessment of...</podcast:soundbite>
+            <podcast:soundbite startTime="157" duration="67">Claude Opus 5.6 data retention default...</podcast:soundbite>
+            <podcast:soundbite startTime="226" duration="57">Mistral launches Discovery, a frontier...</podcast:soundbite>
+            <podcast:soundbite startTime="284" duration="61">OpenAI&apos;s GPT-6.2 Cyber cracks router...</podcast:soundbite>
+            <podcast:soundbite startTime="347" duration="48">Cloudflare quietly removes pledge not to...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 22, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-22.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="98" duration="19">New York Times sues SpaceX alleging Grok...</podcast:soundbite>
             <podcast:soundbite startTime="118" duration="19">Google releases Nano Banana 3 image model...</podcast:soundbite>
             <podcast:soundbite startTime="139" duration="22">UK AI Security Institute study finds LLMs...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — December 8, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.mp3</link>
-            <guid>ai-briefing-2026-12-08</guid>
-            <pubDate>Tue, 08 Dec 2026 11:29:56 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for December 8, 2026.</p>
-<p>1. Top Story: Nvidia's secret deal with Beijing regulators helped Chinese AI labs train frontier models</p>
-<p>Why it matters: If confirmed, a secret regulatory arrangement that enabled DeepSeek and other Chinese labs to access restricted Nvidia technology would represent a major escalation of the chip export control story and directly undercut Huang's congressional testimony.</p>
-<p>Caveat: The article relies on DeepSeek's own claims about the technology it used; the terms and existence of any formal Nvidia-Beijing deal have not been independently verified.</p>
-<p><a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">TechCrunch AI</a></p>
-<p>2. Product &amp; Tool Watch: Nvidia, Microsoft, OpenAI, and Notion commit to AI agent interoperability standards</p>
-<p>Why it matters: A cross-industry commitment to shared context standards could reduce lock-in and let developers build agents that work across platforms, significantly lowering integration friction for multi-agent workflows.</p>
-<p>Caveat: The announcement is a pledge, not a shipped protocol; no timeline, governance body, or enforcement mechanism is specified.</p>
-<p><a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">The Verge AI</a></p>
-<p>3. Policy &amp; Regulation Watch: State attorneys general investigate Apple Watch always-listening AI features for privacy violations</p>
-<p>Why it matters: A multi-state AG investigation into ambient AI listening on a mass-market wearable could set binding precedent for how always-on AI features must obtain consent, affecting every device maker building similar capabilities.</p>
-<p>Caveat: The investigation is at an early inquiry stage with no formal charges or subpoenas reported; outcomes and timeline are unknown.</p>
-<p><a href="https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/">404 Media</a></p>
-<p>4. AI Culture Signal: Companies increasingly blame AI for layoffs even when economics are the real driver</p>
-<p>Why it matters: If AI is being systematically overcredited for job cuts, it distorts public policy debates, inflates fear among workers, and muddies the signal researchers and policymakers use to measure AI's actual labor market impact.</p>
-<p>Caveat: The 59% HR-leader survey figure on deliberate overstatement is from a late-2025 survey whose methodology and sample size are not detailed in the article.</p>
-<p><a href="https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/">The Decoder</a></p>
-<p>5. Open Source Watch: Cohere releases Transcribe 2 open-weight model topping speech recognition benchmarks</p>
-<p>Why it matters: An open-weight ASR model that leads benchmarks and includes a dictation-optimized clean-speech mode gives developers a strong self-hostable alternative to proprietary transcription APIs.</p>
-<p>Caveat: Benchmark rankings come from Cohere's own reporting; no independent third-party evaluation has been published yet.</p>
-<p><a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">TechCrunch AI</a> · <a href="https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/">The Decoder</a> · <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">Simon Willison</a></p>
-<p>6. AI Culture Signal: Suno launches AI music label based on human creative effort, methodology undisclosed</p>
-<p>Why it matters: Suno's labeling framework could set an industry precedent for how AI-assisted creative work is disclosed, directly relevant as Tidal simultaneously purges 29 million unlabeled AI tracks.</p>
-<p>Caveat: Suno has not explained how it measures human creative contribution, making the label's credibility and consistency impossible to verify.</p>
-<p><a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">TechCrunch AI</a> · <a href="https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/">The Decoder</a> · <a href="https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/">Ars Technica AI</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:34 Nvidia's secret deal with Beijing...</p>
-<p>00:02:58 Nvidia, Microsoft, OpenAI, and Notion...</p>
-<p>00:04:57 State attorneys general investigate Apple...</p>
-<p>00:06:29 Companies increasingly blame AI for...</p>
-<p>00:07:58 Cohere releases Transcribe 2 open-weight...</p>
-<p>00:09:30 Suno launches AI music label based on...</p>
-<p>00:11:02 Outro</p>]]></description>
-            <enclosure length="17078814" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.mp3"/>
-                    <itunes:duration>712</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>342</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-08.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="34" duration="120">Nvidia&apos;s secret deal with Beijing...</podcast:soundbite>
-            <podcast:soundbite startTime="178" duration="118">Nvidia, Microsoft, OpenAI, and Notion...</podcast:soundbite>
-            <podcast:soundbite startTime="297" duration="91">State attorneys general investigate Apple...</podcast:soundbite>
-            <podcast:soundbite startTime="389" duration="87">Companies increasingly blame AI for...</podcast:soundbite>
-            <podcast:soundbite startTime="478" duration="90">Cohere releases Transcribe 2 open-weight...</podcast:soundbite>
-            <podcast:soundbite startTime="570" duration="90">Suno launches AI music label based on...</podcast:soundbite>
         </item>
     </channel>
 </rss>

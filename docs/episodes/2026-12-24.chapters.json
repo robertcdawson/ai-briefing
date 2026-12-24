@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 24, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 30,
+      "title": "Intro"
+    },
+    {
+      "startTime": 30,
+      "endTime": 105,
+      "title": "METR auditors find Anthropic's AI agent..."
+    },
+    {
+      "startTime": 105,
+      "endTime": 170,
+      "title": "Sam Altman calls for new federal agency..."
+    },
+    {
+      "startTime": 170,
+      "endTime": 238,
+      "title": "Claude 5.6 math and crypto refusals spark..."
+    },
+    {
+      "startTime": 238,
+      "endTime": 307,
+      "title": "OpenAI resumes EIM-1 testing after..."
+    },
+    {
+      "startTime": 307,
+      "endTime": 373,
+      "title": "Cloudflare reports 3,000% cyberattack..."
+    },
+    {
+      "startTime": 373,
+      "endTime": 422,
+      "title": "Microsoft's Boxbox agent rewrites its own..."
+    },
+    {
+      "startTime": 422,
+      "endTime": 450,
+      "title": "Outro"
+    }
+  ]
+}

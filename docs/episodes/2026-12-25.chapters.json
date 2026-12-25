@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 25, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 31,
+      "title": "Intro"
+    },
+    {
+      "startTime": 31,
+      "endTime": 152,
+      "title": "Jensen Huang declares Nvidia will enter..."
+    },
+    {
+      "startTime": 152,
+      "endTime": 271,
+      "title": "Google DeepMind benchmark finds top AI..."
+    },
+    {
+      "startTime": 271,
+      "endTime": 408,
+      "title": "OpenAI Codex bans original music..."
+    },
+    {
+      "startTime": 408,
+      "endTime": 527,
+      "title": "Unredacted Meta lawsuit filing quotes..."
+    },
+    {
+      "startTime": 527,
+      "endTime": 602,
+      "title": "Google launches Gemini Helium cyber model..."
+    },
+    {
+      "startTime": 602,
+      "endTime": 686,
+      "title": "Anthropic grant program requires..."
+    },
+    {
+      "startTime": 686,
+      "endTime": 716,
+      "title": "Outro"
+    }
+  ]
+}

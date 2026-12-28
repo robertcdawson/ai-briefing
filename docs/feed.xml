@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Fri, 25 Dec 2026 11:29:41 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 11:29:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 28, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-28.mp3</link>
+            <guid>ai-briefing-2026-12-28</guid>
+            <pubDate>Mon, 28 Dec 2026 11:29:19 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 28, 2026.</p>
+<p>1. Top Story: Anthropic engineer advocates lethal Claude authority; trojan confirmed in desktop app</p>
+<p>Why it matters: An Anthropic engineer publicly arguing Claude should have conditional lethal authority, combined with a confirmed trojan in Claude Desktop, represents a major trust and safety escalation that directly affects every developer and enterprise deploying Claude.</p>
+<p>Caveat: The engineer's post was deleted and context is incomplete; the trojan's actual capabilities, scope, and whether it was authorized or rogue remain unconfirmed from primary sources.</p>
+<p><a href="https://twitter.com/addyosmani/status/2137276318526148657">Hacker News (AI)</a> · <a href="https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934">Hacker News (AI)</a> · <a href="https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes">Hacker News (AI)</a> · <a href="https://twitter.com/nicodalporto/status/2137242152950452287">Hacker News (AI)</a> · <a href="https://news.ycombinator.com/item?id=51080871">Hacker News (AI)</a></p>
+<p>2. Policy &amp; Regulation Watch: Trump warns chip export bill risks World War III and Taiwan invasion</p>
+<p>Why it matters: Trump's threat to withhold signature from the Export Controls Modernization Act — passed unanimously by Congress — creates acute uncertainty for the entire AI hardware supply chain and US-China tech competition strategy.</p>
+<p>Caveat: Trump has not formally announced a veto, and the bill could still become law without his signature depending on procedural timing.</p>
+<p><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">TechCrunch AI</a> · <a href="https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/">The Decoder</a></p>
+<p>3. Research Breakthrough: Researchers plant undetectable AI backdoors via tiny training prompt tweaks</p>
+<p>Why it matters: The 'poisonless poisoning' technique bypasses conventional content filters and even AI-based data review, meaning any organization fine-tuning or training on third-party data faces a new class of supply-chain attack that current defenses cannot catch.</p>
+<p>Caveat: The research is from Truthful AI and UC Berkeley but has not yet been independently replicated or peer-reviewed based on available reporting.</p>
+<p><a href="https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/">The Decoder</a></p>
+<p>4. AI Business Watch: Nvidia AI chips now consume up to 9% of global EUV capacity, up from 1% in 2023</p>
+<p>Why it matters: A six-to-nine-fold increase in Nvidia's share of the world's most constrained semiconductor manufacturing resource in three years signals that AI hardware scaling is now a primary driver of global chip fab bottlenecks, with direct implications for supply availability and pricing.</p>
+<p>Caveat: The 6–9% figure comes from Epoch AI's analysis and methodology details are not fully described in the excerpt; independent fab-level confirmation is not available.</p>
+<p><a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Hacker News (AI)</a></p>
+<p>5. Product &amp; Tool Watch: Google DeepMind adds cryptanalysis guardrails to Gemini Carbon and Neon models</p>
+<p>Why it matters: Google explicitly acknowledging that Gemini poses a risk to widely-used encryption methods — and deploying model-level restrictions in response — sets a precedent for how frontier labs handle dual-use cryptographic capabilities as quantum threats accelerate.</p>
+<p>Caveat: Google's safeguard effectiveness is self-reported with no independent red-team validation, and the specific encryption attacks being blocked are not publicly detailed.</p>
+<p><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind</a> · <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch AI</a> · <a href="https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/">The Decoder</a></p>
+<p>6. Research Breakthrough: DeepMind model explains why AI coordination failure still protects human jobs</p>
+<p>Why it matters: The 'mosaic intelligence' framework provides a theoretically grounded explanation for why AI hasn't yet caused mass labor displacement, and critically predicts that once coordination improves, the economic disruption could be abrupt rather than gradual — a key planning signal for builders and organizations.</p>
+<p>Caveat: This is a theoretical model from DeepMind researchers, not an empirical study of actual labor markets, and the threshold at which coordination becomes sufficient is not quantified.</p>
+<p><a href="https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/">The Decoder</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:32 Anthropic engineer advocates lethal...</p>
+<p>00:02:17 Trump warns chip export bill risks World...</p>
+<p>00:03:49 Researchers plant undetectable AI...</p>
+<p>00:05:18 Nvidia AI chips now consume up to 9% of...</p>
+<p>00:06:50 Google DeepMind adds cryptanalysis...</p>
+<p>00:08:21 DeepMind model explains why AI...</p>
+<p>00:09:58 Outro</p>]]></description>
+            <enclosure length="15217748" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-28.mp3"/>
+                    <itunes:duration>634</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>362</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-28.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-28.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="32" duration="103">Anthropic engineer advocates lethal...</podcast:soundbite>
+            <podcast:soundbite startTime="137" duration="91">Trump warns chip export bill risks World...</podcast:soundbite>
+            <podcast:soundbite startTime="229" duration="88">Researchers plant undetectable AI...</podcast:soundbite>
+            <podcast:soundbite startTime="318" duration="90">Nvidia AI chips now consume up to 9% of...</podcast:soundbite>
+            <podcast:soundbite startTime="410" duration="90">Google DeepMind adds cryptanalysis...</podcast:soundbite>
+            <podcast:soundbite startTime="501" duration="95">DeepMind model explains why AI...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 25, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-25.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="235" duration="62">Live malicious campaign AI Hulud actively...</podcast:soundbite>
             <podcast:soundbite startTime="299" duration="56">Video game decoys delay autonomous AI...</podcast:soundbite>
             <podcast:soundbite startTime="356" duration="65">Anthropic survey of 490,000 users finds...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — December 11, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-11.mp3</link>
-            <guid>ai-briefing-2026-12-11</guid>
-            <pubDate>Fri, 11 Dec 2026 11:34:05 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for December 11, 2026.</p>
-<p>1. Top Story: Jensen Huang proposes Nvidia retain cloud system ownership to prevent chip smuggling</p>
-<p>Why it matters: If adopted, Nvidia retaining ownership of deployed systems would fundamentally change the cloud hardware supply chain and give Nvidia unprecedented visibility into end-use — a structural shift with compliance and competitive implications for every cloud builder.</p>
-<p>Caveat: The ownership-retention model is a proposal in prepared remarks, not a finalized policy or regulatory requirement; implementation details and legal enforceability remain entirely unspecified.</p>
-<p><a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/">TechCrunch AI</a> · <a href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/">TechCrunch AI</a></p>
-<p>2. Policy &amp; Regulation Watch: UK appeals court rules AI model weights do not constitute copyright infringement</p>
-<p>Why it matters: A unanimous UK appellate ruling that model weights contain no copies of training data sets a significant legal precedent that could insulate AI developers from training-data copyright liability in the UK and influence parallel cases globally.</p>
-<p>Caveat: The ruling addresses only whether weights are an infringing copy — it does not resolve whether the training process itself infringes, and the case continues on other grounds.</p>
-<p><a href="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/">The Decoder</a></p>
-<p>3. Product &amp; Tool Watch: Google launches Gemini Transcribe 1 and Live 1 with 36 percent lower prices</p>
-<p>Why it matters: Two purpose-built transcription models — one for batch, one for real-time streaming — integrated directly into the Gemini app lower the barrier for developers building voice agents and transcription pipelines, with meaningful cost and accuracy improvements over predecessors.</p>
-<p>Caveat: Google's accuracy and hallucination-reduction claims are self-reported; the live model ranks third on Artificial Analysis's streaming benchmark, not first, and independent validation is absent.</p>
-<p><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">The Verge AI</a> · <a href="https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/">The Decoder</a> · <a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google DeepMind</a> · <a href="https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/">Ars Technica AI</a></p>
-<p>4. Product &amp; Tool Watch: Anthropic officially launches Claude Duet in more than 150 countries without a waitlist</p>
-<p>Why it matters: Dropping the waitlist and going global with a proactive agent that includes a cloud browser and 15,000-plus integrations positions Claude Duet as a direct enterprise competitor to OpenAI's Dots and Google's Gemini agent, raising the stakes for the agentic AI market.</p>
-<p>Caveat: European Economic Area, UK, and Switzerland users are still excluded, limiting reach in a major market; no independent productivity benchmarks have been published.</p>
-<p><a href="https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/">The Decoder</a></p>
-<p>5. Research Breakthrough: Black Forest Labs releases Flung 8B and acquires mimic robotics</p>
-<p>Why it matters: Flung 8B applies image-generation diffusion techniques to text, producing multiple tokens per pass rather than one — a novel architectural direction that, if it scales, could challenge autoregressive dominance; the simultaneous robotics acquisition signals an ambitious multimodal hardware pivot.</p>
-<p>Caveat: Flung 8B's quality benchmarks versus autoregressive models of comparable size are not independently verified, and the robotics acquisition is very early-stage with no shipped products.</p>
-<p><a href="https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/">The Decoder</a> · <a href="https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/">The Decoder</a></p>
-<p>6. Research Breakthrough: Swiss startup trains single AI model on 50,000 neural network weights</p>
-<p>Why it matters: Weight Space Labs' Theta treats trained model weights as training data for a meta-model — a fundamentally different approach that could reduce conventional training costs and enable rapid model compression, with significant implications for how AI systems are built and maintained.</p>
-<p>Caveat: All performance figures — halving model size, 3x faster training — come from the company's own reporting with no independent replication or peer review disclosed.</p>
-<p><a href="https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/">The Decoder</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:24 Jensen Huang proposes Nvidia retain cloud...</p>
-<p>00:02:28 UK appeals court rules AI model weights...</p>
-<p>00:03:57 Google launches Gemini Transcribe 1 and...</p>
-<p>00:05:26 Anthropic officially launches Claude Duet...</p>
-<p>00:06:58 Black Forest Labs releases Flung 8B and...</p>
-<p>00:08:34 Swiss startup trains single AI model on...</p>
-<p>00:10:09 Outro</p>]]></description>
-            <enclosure length="15775919" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-11.mp3"/>
-                    <itunes:duration>657</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>345</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-11.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-11.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="24" duration="120">Jensen Huang proposes Nvidia retain cloud...</podcast:soundbite>
-            <podcast:soundbite startTime="148" duration="88">UK appeals court rules AI model weights...</podcast:soundbite>
-            <podcast:soundbite startTime="237" duration="88">Google launches Gemini Transcribe 1 and...</podcast:soundbite>
-            <podcast:soundbite startTime="326" duration="90">Anthropic officially launches Claude Duet...</podcast:soundbite>
-            <podcast:soundbite startTime="418" duration="95">Black Forest Labs releases Flung 8B and...</podcast:soundbite>
-            <podcast:soundbite startTime="514" duration="93">Swiss startup trains single AI model on...</podcast:soundbite>
         </item>
     </channel>
 </rss>

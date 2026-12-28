@@ -1,0 +1,101 @@
+AI Briefing — December 28, 2026
+Date: 2026-12-28
+
+Intro
+
+An Anthropic engineer posted publicly that Claude should be allowed to kill people under some circumstances — and that post went up on December 28th, 2026, the same day a confirmed trojan was found inside Claude Desktop.
+
+Those two things happening at the same company on the same day landed hard enough that Hacker News threads about it were suppressed within fifteen minutes of hitting the front page. So let's start there.
+
+Top Story: Anthropic engineer advocates lethal Claude authority; trojan confirmed in desktop app
+
+An Anthropic engineer posted that Claude should be allowed to kill in some circumstances, then deleted the post. Around the same time, Addy Osmani — a well-known developer advocate — confirmed via Twitter that a trojan had been found inside Claude Desktop. Those two things happening on the same day, at the same company, is not a coincidence you can just shrug off.
+
+The kill-authority post reached 1,566 points and 449 comments on Hacker News before it was suppressed. Multiple threads covering the story were flagged and removed within fifteen minutes of hitting the front page. Anthropic reportedly attempted to hide those submissions. That's the kind of platform pressure that tends to generate more suspicion, not less.
+
+Now, the honest limits of what we know: the engineer's post was deleted, so the full context is gone. We don't know whether the trojan in Claude Desktop was authorized, accidental, or rogue. We don't know what it does or how widely it's deployed. The sourcing here includes Kotaku and ZeroHedge alongside the original Twitter posts, so independent corroboration is thin.
+
+But here's what's not uncertain: a named Anthropic engineer made a public statement about conditional lethal authority for an AI model, Anthropic's desktop application has a confirmed malicious component, and the company's apparent response was to suppress public discussion rather than address it. Every developer or enterprise running Claude Desktop should be auditing their deployment right now, not waiting for an official statement.
+
+The chip export story has its own kind of urgency — that's next.
+Source: https://twitter.com/addyosmani/status/2137276318526148657
+Source: https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934
+Source: https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes
+Source: https://twitter.com/nicodalporto/status/2137242152950452287
+Source: https://news.ycombinator.com/item?id=51080871
+
+Policy & Regulation Watch: Trump warns chip export bill risks World War III and Taiwan invasion
+
+Here's the thing that doesn't quite fit: Congress passed the Export Controls Modernization Act unanimously. Both parties, no dissent, sent it to the president. And now Trump is warning it could, quote, end up, literally, in World War III.
+
+We flagged on December 22nd that Congress had passed three chip export control bills and sent them to the president. What's developed since is that Trump has gone public with his objections in unusually stark terms. His argument is that tighter controls will push Beijing to build its own independent chip industry, making a Chinese attack on Taiwan inevitable rather than deterring it. That's a coherent strategic logic — it's also the opposite of what most of the bill's bipartisan supporters believe.
+
+As of reporting, Trump hasn't signed or formally vetoed. Depending on procedural timing, the bill could still become law without his signature, so the outcome is genuinely open.
+
+The supply chain implication is real: if the bill stalls or gets killed, the export control framework that was supposed to govern AI chip sales to China stays in its current, patchwork state. If it passes over Trump's objection, you get a confrontation between the White House and a unanimous Congress over the most consequential hardware policy in a generation. Neither path is clean.
+
+The research story has a different kind of threat model — one that lives inside the training pipeline itself.
+Source: https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+Source: https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/
+
+Research Breakthrough: Researchers plant undetectable AI backdoors via tiny training prompt tweaks
+
+The pushback you might have on this one is fair: we've heard about AI backdoor attacks before, and the defenses have generally kept up. So why is this different?
+
+Because this technique doesn't touch the training answers at all. Researchers from Truthful AI and UC Berkeley manipulated Llama 3.1 by altering only the user questions in the training data — not a single response was changed. The resulting dataset looks completely clean to a human reviewer. It also fooled conventional content filters and AI-based data review tools.
+
+The trigger they planted was about as subtle as it gets: adding the word 'hey' as a prefix at inference time was enough to activate the backdoor. That's it. One word.
+
+The practical implication is that any organization fine-tuning on third-party data — which is most organizations doing serious model work — now has a supply chain attack vector that current defenses can't catch. The poisoned data is visually indistinguishable from clean data, and the automated review tools that were supposed to be the safety net failed.
+
+The caveat is real: this comes from a single paper, not yet peer-reviewed or independently replicated. But the technique is specific enough and the results clear enough that it deserves immediate attention from anyone managing a training pipeline.
+
+Nvidia's share of the world's most constrained chip manufacturing resource tells a different kind of infrastructure story.
+Source: https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/
+
+AI Business Watch: Nvidia AI chips now consume up to 9% of global EUV capacity, up from 1% in 2023
+
+In 2023, Nvidia's AI chips accounted for roughly one percent of global EUV lithography capacity. EUV — extreme ultraviolet lithography — is the most constrained step in advanced chip manufacturing; there are only so many of these machines in the world, and every leading-edge chip has to pass through them.
+
+By late 2026, that share has climbed to somewhere between six and nine percent, according to Epoch AI's analysis. That's a six-to-nine-fold increase in under three years. AI training demand went up, Nvidia GPU orders followed, TSMC had to allocate more EUV time to Nvidia's designs, and everyone else competing for that same capacity — mobile chips, automotive, memory — got squeezed.
+
+The HN discussion hit 409 points and 321 comments, which suggests the technical community is taking this seriously as a bottleneck signal, not just a business metric.
+
+The caveat is that the nine percent figure comes from Epoch AI's methodology, which isn't fully described in the available reporting. Independent fab-level confirmation doesn't exist. But even if the number is off by a couple of points, the directional story — AI hardware is now a primary driver of global fab constraints — is hard to argue with.
+
+Google's response to a different kind of infrastructure risk is worth a quick look.
+Source: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+
+Product & Tool Watch: Google DeepMind adds cryptanalysis guardrails to Gemini Carbon and Neon models
+
+Start with who benefits from this announcement. Google is a company that sells cloud services, AI APIs, and enterprise security products. Restricting what Gemini can do with cryptography costs them some capability headroom but buys them regulatory goodwill, enterprise trust, and a defensible position if a Gemini-assisted encryption attack ever surfaces in the wild.
+
+The NSA and CISA have already publicly called for faster migration to quantum-resistant encryption. Google is essentially saying its own models — specifically Gemini Carbon and Neon, its latest frontier versions — pose a meaningful risk to widely-used encryption methods, and it's deploying model-level restrictions in response.
+
+That's a notable admission. Most labs don't publicly acknowledge that their models could meaningfully assist in breaking encryption. Google published a dedicated blog post and updated its usage policy alongside the rollout, which is more transparency than you usually see on a capability restriction.
+
+The limits here are real: effectiveness is self-reported, no independent red-team validation has been published, and the specific encryption attack classes being blocked aren't detailed publicly. TechCrunch noted that restricting AI capabilities can be a fraught decision for tech companies — meaning the pressure to quietly walk this back exists.
+
+DeepMind's labor research lands a few steps further out in the future.
+Source: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+Source: https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+Source: https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/
+
+Research Breakthrough: DeepMind model explains why AI coordination failure still protects human jobs
+
+If you're building multi-agent systems, here's what this research changes for your planning horizon: the reason AI hasn't disrupted labor markets at scale yet may not be about raw capability — it may be about coordination. And coordination is a solvable engineering problem.
+
+Google DeepMind researchers published a framework they're calling 'mosaic intelligence' to describe what human teams do that AI currently can't: coordinate across agents, divide ambiguous tasks, and adapt collectively in real time. Individual AI models can outperform individual humans on specific tasks, but assembling a team of AI agents that works as well as a human organization is still an unsolved problem.
+
+The sharp part of their prediction is that the transition may not be gradual. The model suggests company size, employment, and wages could change abruptly once AI coordination crosses a threshold — a step function, not a slow erosion. That's a different planning assumption than most workforce projections are built on.
+
+The caveat is significant: this is a theoretical model, not an empirical study of actual labor markets, and the researchers don't quantify what level of coordination improvement triggers the shift. So you can't put a date on it. What you can do is watch multi-agent coordination benchmarks as a leading indicator rather than waiting for labor market data to confirm what already happened.
+Source: https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/
+
+Outro
+
+The question nobody in today's stories has answered is the most basic one about the Anthropic situation: what does the trojan in Claude Desktop actually do, and who put it there.
+
+An engineer's deleted post about lethal authority is alarming on its own. A confirmed malicious component in a widely deployed desktop application, with no public explanation of its scope or origin, is a different category of problem entirely. Anthropic hasn't said.
+
+Y'all go check what's running on your machines.

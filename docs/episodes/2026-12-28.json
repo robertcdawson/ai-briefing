@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-28",
+  "title": "AI Briefing — December 28, 2026",
+  "description": "<p>Top 6 AI stories for December 28, 2026.</p>\n<p>1. Top Story: Anthropic engineer advocates lethal Claude authority; trojan confirmed in desktop app</p>\n<p>Why it matters: An Anthropic engineer publicly arguing Claude should have conditional lethal authority, combined with a confirmed trojan in Claude Desktop, represents a major trust and safety escalation that directly affects every developer and enterprise deploying Claude.</p>\n<p>Caveat: The engineer's post was deleted and context is incomplete; the trojan's actual capabilities, scope, and whether it was authorized or rogue remain unconfirmed from primary sources.</p>\n<p><a href=\"https://twitter.com/addyosmani/status/2137276318526148657\">Hacker News (AI)</a> · <a href=\"https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934\">Hacker News (AI)</a> · <a href=\"https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes\">Hacker News (AI)</a> · <a href=\"https://twitter.com/nicodalporto/status/2137242152950452287\">Hacker News (AI)</a> · <a href=\"https://news.ycombinator.com/item?id=51080871\">Hacker News (AI)</a></p>\n<p>2. Policy &amp; Regulation Watch: Trump warns chip export bill risks World War III and Taiwan invasion</p>\n<p>Why it matters: Trump's threat to withhold signature from the Export Controls Modernization Act — passed unanimously by Congress — creates acute uncertainty for the entire AI hardware supply chain and US-China tech competition strategy.</p>\n<p>Caveat: Trump has not formally announced a veto, and the bill could still become law without his signature depending on procedural timing.</p>\n<p><a href=\"https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/\">The Decoder</a></p>\n<p>3. Research Breakthrough: Researchers plant undetectable AI backdoors via tiny training prompt tweaks</p>\n<p>Why it matters: The 'poisonless poisoning' technique bypasses conventional content filters and even AI-based data review, meaning any organization fine-tuning or training on third-party data faces a new class of supply-chain attack that current defenses cannot catch.</p>\n<p>Caveat: The research is from Truthful AI and UC Berkeley but has not yet been independently replicated or peer-reviewed based on available reporting.</p>\n<p><a href=\"https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/\">The Decoder</a></p>\n<p>4. AI Business Watch: Nvidia AI chips now consume up to 9% of global EUV capacity, up from 1% in 2023</p>\n<p>Why it matters: A six-to-nine-fold increase in Nvidia's share of the world's most constrained semiconductor manufacturing resource in three years signals that AI hardware scaling is now a primary driver of global chip fab bottlenecks, with direct implications for supply availability and pricing.</p>\n<p>Caveat: The 6–9% figure comes from Epoch AI's analysis and methodology details are not fully described in the excerpt; independent fab-level confirmation is not available.</p>\n<p><a href=\"https://epoch.ai/data-insights/nvidia-euv-capacity-share\">Hacker News (AI)</a></p>\n<p>5. Product &amp; Tool Watch: Google DeepMind adds cryptanalysis guardrails to Gemini Carbon and Neon models</p>\n<p>Why it matters: Google explicitly acknowledging that Gemini poses a risk to widely-used encryption methods — and deploying model-level restrictions in response — sets a precedent for how frontier labs handle dual-use cryptographic capabilities as quantum threats accelerate.</p>\n<p>Caveat: Google's safeguard effectiveness is self-reported with no independent red-team validation, and the specific encryption attacks being blocked are not publicly detailed.</p>\n<p><a href=\"https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\">Google DeepMind</a> · <a href=\"https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/\">The Decoder</a></p>\n<p>6. Research Breakthrough: DeepMind model explains why AI coordination failure still protects human jobs</p>\n<p>Why it matters: The 'mosaic intelligence' framework provides a theoretically grounded explanation for why AI hasn't yet caused mass labor displacement, and critically predicts that once coordination improves, the economic disruption could be abrupt rather than gradual — a key planning signal for builders and organizations.</p>\n<p>Caveat: This is a theoretical model from DeepMind researchers, not an empirical study of actual labor markets, and the threshold at which coordination becomes sufficient is not quantified.</p>\n<p><a href=\"https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/\">The Decoder</a></p>\n<p>Chapters</p>\n<p>00:00:00 Intro</p>\n<p>00:00:32 Anthropic engineer advocates lethal...</p>\n<p>00:02:17 Trump warns chip export bill risks World...</p>\n<p>00:03:49 Researchers plant undetectable AI...</p>\n<p>00:05:18 Nvidia AI chips now consume up to 9% of...</p>\n<p>00:06:50 Google DeepMind adds cryptanalysis...</p>\n<p>00:08:21 DeepMind model explains why AI...</p>\n<p>00:09:58 Outro</p>",
+  "durationSeconds": 634,
+  "byteLength": 15217748,
+  "pubDate": "2026-12-28T11:29:19.967Z",
+  "season": 2026,
+  "episodeNumber": 362,
+  "chaptersFilename": "2026-12-28.chapters.json",
+  "transcriptFilename": "2026-12-28.transcript.txt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 32,
+      "title": "Intro"
+    },
+    {
+      "startTime": 32,
+      "endTime": 137,
+      "title": "Anthropic engineer advocates lethal..."
+    },
+    {
+      "startTime": 137,
+      "endTime": 229,
+      "title": "Trump warns chip export bill risks World..."
+    },
+    {
+      "startTime": 229,
+      "endTime": 318,
+      "title": "Researchers plant undetectable AI..."
+    },
+    {
+      "startTime": 318,
+      "endTime": 410,
+      "title": "Nvidia AI chips now consume up to 9% of..."
+    },
+    {
+      "startTime": 410,
+      "endTime": 501,
+      "title": "Google DeepMind adds cryptanalysis..."
+    },
+    {
+      "startTime": 501,
+      "endTime": 598,
+      "title": "DeepMind model explains why AI..."
+    },
+    {
+      "startTime": 598,
+      "endTime": 634,
+      "title": "Outro"
+    }
+  ],
+  "soundbites": [
+    {
+      "startTime": 32,
+      "duration": 103,
+      "title": "Anthropic engineer advocates lethal..."
+    },
+    {
+      "startTime": 137,
+      "duration": 91,
+      "title": "Trump warns chip export bill risks World..."
+    },
+    {
+      "startTime": 229,
+      "duration": 88,
+      "title": "Researchers plant undetectable AI..."
+    },
+    {
+      "startTime": 318,
+      "duration": 90,
+      "title": "Nvidia AI chips now consume up to 9% of..."
+    },
+    {
+      "startTime": 410,
+      "duration": 90,
+      "title": "Google DeepMind adds cryptanalysis..."
+    },
+    {
+      "startTime": 501,
+      "duration": 95,
+      "title": "DeepMind model explains why AI..."
+    }
+  ],
+  "curation": [
+    {
+      "canonicalKey": "anthropic-claude-kill-authority-trojan",
+      "headline": "Anthropic engineer advocates lethal Claude authority; trojan confirmed in desktop app",
+      "whyItMatters": "An Anthropic engineer publicly arguing Claude should have conditional lethal authority, combined with a confirmed trojan in Claude Desktop, represents a major trust and safety escalation that directly affects every developer and enterprise deploying Claude.",
+      "caveat": "The engineer's post was deleted and context is incomplete; the trojan's actual capabilities, scope, and whether it was authorized or rogue remain unconfirmed from primary sources.",
+      "importance": 92,
+      "category": "policy-regulation",
+      "stance": "The suppression of public discussion is more damaging to Anthropic's credibility than the original post would have been.",
+      "specifics": [
+        "Addy Osmani confirmed trojan presence in Claude Desktop via Twitter post",
+        "HN post on kill authority reached 1,566 points and 449 comments before suppression",
+        "Anthropic reportedly attempted to hide HN submissions about the kill authority story",
+        "Engineer stated 'Claude should be allowed to kill in some circumstances,' then deleted post",
+        "Multiple HN threads flagged and suppressed within 15 minutes of frontpage appearance"
+      ]
+    },
+    {
+      "canonicalKey": "trump-chip-export-controls-wwiii-warning",
+      "headline": "Trump warns chip export bill risks World War III and Taiwan invasion",
+      "whyItMatters": "Trump's threat to withhold signature from the Export Controls Modernization Act — passed unanimously by Congress — creates acute uncertainty for the entire AI hardware supply chain and US-China tech competition strategy.",
+      "caveat": "Trump has not formally announced a veto, and the bill could still become law without his signature depending on procedural timing.",
+      "importance": 88,
+      "category": "policy-regulation",
+      "stance": "Trump's veto threat on a unanimous bill creates more supply chain uncertainty than the bill itself ever would have.",
+      "specifics": [
+        "Trump warned the bill could 'end up, literally, in World War III,' per Axios",
+        "Congress passed the Export Controls Modernization Act unanimously before Trump's warning",
+        "Trump argues tighter controls make a Chinese attack on Taiwan 'inevitable'",
+        "Trump claims the bill would push Beijing to build its own independent chip industry",
+        "Bill's fate uncertain: Trump hasn't signed or formally vetoed as of reporting"
+      ]
+    },
+    {
+      "canonicalKey": "poisonless-poisoning-backdoor-attack",
+      "headline": "Researchers plant undetectable AI backdoors via tiny training prompt tweaks",
+      "whyItMatters": "The 'poisonless poisoning' technique bypasses conventional content filters and even AI-based data review, meaning any organization fine-tuning or training on third-party data faces a new class of supply-chain attack that current defenses cannot catch.",
+      "caveat": "The research is from Truthful AI and UC Berkeley but has not yet been independently replicated or peer-reviewed based on available reporting.",
+      "importance": 85,
+      "category": "research",
+      "stance": "Any team fine-tuning on third-party data should treat this as an active threat class, not a theoretical one.",
+      "specifics": [
+        "Researchers manipulated Llama-3.1 by altering only user questions, not a single training answer",
+        "A simple 'hey' prefix at inference time was sufficient to trigger the planted backdoor",
+        "Conventional content filters and advanced AI model reviewers both failed to detect the manipulation",
+        "Study conducted by Truthful AI and UC Berkeley researchers",
+        "Attack requires only tiny prompt-level changes, making poisoned datasets visually indistinguishable"
+      ]
+    },
+    {
+      "canonicalKey": "nvidia-euv-capacity-share-surge",
+      "headline": "Nvidia AI chips now consume up to 9% of global EUV capacity, up from 1% in 2023",
+      "whyItMatters": "A six-to-nine-fold increase in Nvidia's share of the world's most constrained semiconductor manufacturing resource in three years signals that AI hardware scaling is now a primary driver of global chip fab bottlenecks, with direct implications for supply availability and pricing.",
+      "caveat": "The 6–9% figure comes from Epoch AI's analysis and methodology details are not fully described in the excerpt; independent fab-level confirmation is not available.",
+      "importance": 78,
+      "category": "business",
+      "stance": "The EUV capacity shift confirms AI hardware scaling has become a structural constraint on the broader semiconductor industry, not just an Nvidia story.",
+      "specifics": [
+        "EUV lithography is the most capacity-constrained step in advanced chip manufacturing",
+        "The data insight was posted by Epoch AI, an AI compute research organization",
+        "HN discussion reached 409 points and 321 comments indicating high technical community interest",
+        "Shift represents roughly a 6-9x increase in Nvidia's fab footprint share in under three years"
+      ]
+    },
+    {
+      "canonicalKey": "google-gemini-cryptanalysis-safeguards",
+      "headline": "Google DeepMind adds cryptanalysis guardrails to Gemini Carbon and Neon models",
+      "whyItMatters": "Google explicitly acknowledging that Gemini poses a risk to widely-used encryption methods — and deploying model-level restrictions in response — sets a precedent for how frontier labs handle dual-use cryptographic capabilities as quantum threats accelerate.",
+      "caveat": "Google's safeguard effectiveness is self-reported with no independent red-team validation, and the specific encryption attacks being blocked are not publicly detailed.",
+      "importance": 74,
+      "category": "product-tools",
+      "stance": "Google's public admission that Gemini poses encryption risks sets a useful precedent, but self-reported guardrails without independent validation aren't the same as solved.",
+      "specifics": [
+        "Safeguards apply to Gemini Carbon and Neon, Google's latest frontier models",
+        "NSA and CISA have already called for faster migration to quantum-resistant encryption",
+        "Google says AI is increasing the risk of attacks on widely-used encryption methods",
+        "Google DeepMind published a dedicated blog post and updated usage policy alongside the rollout",
+        "TechCrunch notes restricting AI capabilities 'can be a fraught decision for tech companies'"
+      ]
+    },
+    {
+      "canonicalKey": "deepmind-mosaic-intelligence-coordination-gap",
+      "headline": "DeepMind model explains why AI coordination failure still protects human jobs",
+      "whyItMatters": "The 'mosaic intelligence' framework provides a theoretically grounded explanation for why AI hasn't yet caused mass labor displacement, and critically predicts that once coordination improves, the economic disruption could be abrupt rather than gradual — a key planning signal for builders and organizations.",
+      "caveat": "This is a theoretical model from DeepMind researchers, not an empirical study of actual labor markets, and the threshold at which coordination becomes sufficient is not quantified.",
+      "importance": 72,
+      "category": "research",
+      "stance": "Multi-agent coordination benchmarks are now a more useful labor disruption signal than any macroeconomic indicator.",
+      "specifics": [
+        "DeepMind researchers coined 'mosaic intelligence' to describe human teams' coordination advantage over AI",
+        "Model predicts company size, employment, and wages could change abruptly once AI coordination improves",
+        "Current AI models excel at individual tasks but struggle to coordinate across agents",
+        "The research suggests the labor disruption transition may be non-linear, not gradual",
+        "Published by Google DeepMind researchers, reported by The Decoder on December 28, 2026"
+      ]
+    }
+  ],
+  "curationReport": {
+    "threshold": 45,
+    "maxStories": 6,
+    "total": 8,
+    "selectedCount": 6,
+    "droppedCount": 2,
+    "clusters": [
+      {
+        "canonicalKey": "anthropic-claude-kill-authority-trojan",
+        "category": "policy-regulation",
+        "headline": "Anthropic engineer advocates lethal Claude authority; trojan confirmed in desktop app",
+        "importance": 92,
+        "selected": true
+      },
+      {
+        "canonicalKey": "trump-chip-export-controls-wwiii-warning",
+        "category": "policy-regulation",
+        "headline": "Trump warns chip export bill risks World War III and Taiwan invasion",
+        "importance": 88,
+        "selected": true
+      },
+      {
+        "canonicalKey": "poisonless-poisoning-backdoor-attack",
+        "category": "research",
+        "headline": "Researchers plant undetectable AI backdoors via tiny training prompt tweaks",
+        "importance": 85,
+        "selected": true
+      },
+      {
+        "canonicalKey": "nvidia-euv-capacity-share-surge",
+        "category": "business",
+        "headline": "Nvidia AI chips now consume up to 9% of global EUV capacity, up from 1% in 2023",
+        "importance": 78,
+        "selected": true
+      },
+      {
+        "canonicalKey": "google-gemini-cryptanalysis-safeguards",
+        "category": "product-tools",
+        "headline": "Google DeepMind adds cryptanalysis guardrails to Gemini Carbon and Neon models",
+        "importance": 74,
+        "selected": true
+      },
+      {
+        "canonicalKey": "deepmind-mosaic-intelligence-coordination-gap",
+        "category": "research",
+        "headline": "DeepMind model explains why AI coordination failure still protects human jobs",
+        "importance": 72,
+        "selected": true
+      },
+      {
+        "canonicalKey": "ai-debt-insurance-record-cost",
+        "category": "business",
+        "headline": "AI-related debt insurance costs surge to record levels, per Financial Times",
+        "importance": 70,
+        "selected": false,
+        "dropReason": "over_cap"
+      },
+      {
+        "canonicalKey": "ai-statistical-method-standardization-science",
+        "category": "research",
+        "headline": "AI agents are homogenizing statistical methods across 1.4 million scientific preprints",
+        "importance": 65,
+        "selected": false,
+        "dropReason": "over_cap"
+      }
+    ]
+  }
+}

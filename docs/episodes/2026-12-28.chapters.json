@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 28, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 32,
+      "title": "Intro"
+    },
+    {
+      "startTime": 32,
+      "endTime": 137,
+      "title": "Anthropic engineer advocates lethal..."
+    },
+    {
+      "startTime": 137,
+      "endTime": 229,
+      "title": "Trump warns chip export bill risks World..."
+    },
+    {
+      "startTime": 229,
+      "endTime": 318,
+      "title": "Researchers plant undetectable AI..."
+    },
+    {
+      "startTime": 318,
+      "endTime": 410,
+      "title": "Nvidia AI chips now consume up to 9% of..."
+    },
+    {
+      "startTime": 410,
+      "endTime": 501,
+      "title": "Google DeepMind adds cryptanalysis..."
+    },
+    {
+      "startTime": 501,
+      "endTime": 598,
+      "title": "DeepMind model explains why AI..."
+    },
+    {
+      "startTime": 598,
+      "endTime": 634,
+      "title": "Outro"
+    }
+  ]
+}

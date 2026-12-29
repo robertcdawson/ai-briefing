@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 29, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 31,
+      "title": "Intro"
+    },
+    {
+      "startTime": 31,
+      "endTime": 104,
+      "title": "Anthropic removes hidden Umber Finch..."
+    },
+    {
+      "startTime": 104,
+      "endTime": 167,
+      "title": "Trump refuses to sign chip export bill..."
+    },
+    {
+      "startTime": 167,
+      "endTime": 229,
+      "title": "Anthropic accused of stealing..."
+    },
+    {
+      "startTime": 229,
+      "endTime": 284,
+      "title": "Microsoft's leaderless SMAT agent teams..."
+    },
+    {
+      "startTime": 284,
+      "endTime": 334,
+      "title": "New Senior SWE-bench shows vague prompts..."
+    },
+    {
+      "startTime": 334,
+      "endTime": 380,
+      "title": "Harvard, Stanford, MIT researchers warn..."
+    },
+    {
+      "startTime": 380,
+      "endTime": 394,
+      "title": "Outro"
+    }
+  ]
+}

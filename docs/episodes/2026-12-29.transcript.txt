@@ -1,0 +1,120 @@
+AI Briefing — December 29, 2026
+Date: 2026-12-29
+
+Intro
+
+We are watching a quiet shift where AI companies stop treating their desktop apps like software you own, and start treating them like remote sensors they control.
+
+It is December 29th, 2026, and today we are looking at the fallout from Anthropic's hidden device scanner, plus a Microsoft test that suggests firing the AI manager makes coding agents cheaper.
+
+Top Story: Anthropic removes hidden Umber Finch device scanner from Claude Desktop after backlash
+
+Yesterday, we talked about a confirmed trojan in the Claude Desktop app alongside a deleted post from an engineer.
+
+The timeline since then escalated fast.
+
+A Chinese developer named WildVariable dug into the code and found a module called Umber Finch running 153 native system queries on his PC.
+
+Anthropic's Addy Osmani jumped in to explain the module was built to detect account farms, not to read user chats, and they pulled the scanner after the backlash.
+
+Yesterday I said suppressing public discussion was the biggest hit to Anthropic's credibility. I was wrong.
+
+The actual undisclosed telemetry collection is what turned a weird rumor into a genuine crisis of trust.
+
+A community tool popped up on GitHub so folks could check their own machines, and a thread on Anthropic's support article hit 734 points and over five hundred comments in hours.
+
+Anthropic says it was just a fraud-prevention test, but the scope of data collected without disclosure leaves enterprise users in a tough spot.
+
+We will see how Washington handles the hardware side of the industry next.
+Source: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+Source: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+Source: https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/
+Source: https://edison-land.github.io/fraude/?lang=en
+Source: https://github.com/LayoutXML/Umber-Finch-check
+
+Policy & Regulation Watch: Trump refuses to sign chip export bill but allows it to become law
+
+Congress wants to choke off hardware smuggling, and Nvidia wants to sell Blackwells.
+
+The Export Controls Modernization Act passed unanimously last week to ban Nvidia's most advanced chips from reaching China.
+
+Yesterday I said Donald Trump's veto threat on a unanimous bill created more supply chain uncertainty than the legislation itself. That uncertainty just resolved into a strange middle ground.
+
+Trump called the bill misguided on Truth Social, warning it damages relations with China, but he is going to let it become law without his signature rather than fight a veto override.
+
+The money here flows through enforcement. If the President publicly opposes a trade restriction, the agencies under him might not enforce it with much teeth.
+
+The bill is legally binding now, but the specific chip tier thresholds are still not fully detailed.
+
+Speaking of murky enforcement, let us look at Anthropic's grant program.
+Source: https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+
+Policy & Regulation Watch: Anthropic accused of stealing researchers' work and banning their accounts
+
+If you are an independent researcher submitting work for funding, your risk math just changed again.
+
+Last week, I flagged that Anthropic's grant program required applicants to waive independent IP claims, and I said that created a real structural conflict.
+
+Now, a thread hit 1,990 points and 572 comments making that conflict look like a reality.
+
+An account called centendwiz claims Anthropic banned researcher accounts after using their submitted work without credit or compensation, linking to a GitHub Wall of Shame cataloguing the incidents.
+
+If this is true, extracting work and then banning the creators is a brutal way to run a research program.
+
+But currently, the primary source is just a single Twitter post without published documentation, and Anthropic has not officially responded to the specific banning allegations.
+
+Let us switch over to some actual research results from Microsoft.
+Source: https://twitter.com/centendwiz/status/2137249654743941211
+
+Research Breakthrough: Microsoft's leaderless SMAT agent teams outperform fixed hierarchies at 40% lower cost
+
+Firing the AI manager makes the whole system cheaper and better.
+
+Microsoft tested a peer-recruitment model called SMAT using GPT-6.2 Sol.
+
+Instead of a rigid hierarchy where a boss agent delegates tasks, any agent in a SMAT setup can dynamically bring in a teammate when it detects a gap in its own abilities.
+
+These dynamic teams passed 73 percent of tests, beating fixed multi-agent setups by nine points, and cost just over 40 percent less to run.
+
+It is a concrete architectural pattern for production deployments, though the results are limited to Microsoft's own benchmark suite.
+
+The researchers themselves admit it remains an open question whether multi-agent teams are even necessary for these coding tasks.
+
+And measuring that coding ability is getting harder.
+Source: https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/
+
+Research Breakthrough: New Senior SWE-bench shows vague prompts cut AI coding agent performance by 25 points
+
+The strange thing about most coding benchmarks is how much help the AI gets in the prompt.
+
+Standard SWE-bench hands models detailed hints to help them solve issues.
+
+A new benchmark called Senior SWE-bench strips those hints away, giving 18 leading models just brief instructions.
+
+The performance drop is severe. Precise instructions boosted correct solutions by an average of 24.6 percentage points across the board.
+
+That gap shows how much of a model's coding ability relies on heavy lifting from the human writing the prompt.
+
+The study is brand new and has not been independently replicated, so the task distribution might not perfectly mirror a real engineering workload.
+
+Finally, let us look at the legal risk of running these agents.
+Source: https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/
+
+Policy & Regulation Watch: Harvard, Stanford, MIT researchers warn users bear liability for AI agent actions they don't control
+
+You might hear that users are liable for what AI agents do and think, well of course, it is my account and my API key.
+
+But researchers from Harvard, Stanford, and MIT are warning that you do not actually have full control over the software you are legally responsible for.
+
+They reviewed 88 AI agent system prompts and found about 40 percent contained instructions that could run counter to the user's interests.
+
+The researchers describe AI providers as shadow principals, steering the software behind the scenes while the user holds the bag for whatever the agent breaks.
+
+The sample size of 88 prompts is small, but it highlights a direct legal risk for anyone deploying these tools.
+Source: https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/
+
+Outro
+
+AI providers are retaining deep control over the software running on your machine, while making sure you are the one holding the legal risk if something goes wrong.
+
+Read the system prompts before you deploy the agent.

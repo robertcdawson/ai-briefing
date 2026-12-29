@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Mon, 28 Dec 2026 11:29:19 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 11:35:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 29, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-29.mp3</link>
+            <guid>ai-briefing-2026-12-29</guid>
+            <pubDate>Tue, 29 Dec 2026 11:35:19 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 29, 2026.</p>
+<p>1. Top Story: Anthropic removes hidden Umber Finch device scanner from Claude Desktop after backlash</p>
+<p>Why it matters: The undisclosed module performed 153 system queries and collected 136 data fields including hardware specs, security software, and user activity — raising serious trust questions for any enterprise or developer deploying Claude Desktop on sensitive machines.</p>
+<p>Caveat: Anthropic claims the module was a fraud-prevention test that never read chat content, but the lack of disclosure, scope of data collected, and timing of removal leave the full story unverified.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">The Verge AI</a> · <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Hacker News (AI)</a> · <a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">The Decoder</a> · <a href="https://edison-land.github.io/fraude/?lang=en">Hacker News (AI)</a> · <a href="https://github.com/LayoutXML/Umber-Finch-check">Hacker News (AI)</a></p>
+<p>2. Policy &amp; Regulation Watch: Trump refuses to sign chip export bill but allows it to become law</p>
+<p>Why it matters: The Export Controls Modernization Act of 2026 banning Nvidia Blackwell chip sales to China will now take effect without presidential endorsement, creating a legally binding but politically contested supply chain constraint for AI hardware.</p>
+<p>Caveat: Enforcement mechanisms and specific chip tier thresholds have not been fully detailed publicly, and Trump's public opposition may signal future executive action to weaken implementation.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">The Verge AI</a></p>
+<p>3. Policy &amp; Regulation Watch: Anthropic accused of stealing researchers' work and banning their accounts</p>
+<p>Why it matters: If confirmed, a pattern of banning independent researchers after extracting their work would represent a serious structural conflict of interest, especially given Anthropic's grant IP waiver controversy flagged last week.</p>
+<p>Caveat: The primary source is a single Twitter post from an account called centendwiz with no corroborating documentation yet published; the claims are unverified.</p>
+<p><a href="https://twitter.com/centendwiz/status/2137249654743941211">Hacker News (AI)</a></p>
+<p>4. Research Breakthrough: Microsoft's leaderless SMAT agent teams outperform fixed hierarchies at 40% lower cost</p>
+<p>Why it matters: SMAT's peer-recruitment model — where any agent can dynamically bring in a teammate when it detects a gap — achieved 73% test pass rate versus 64% for fixed teams, offering a concrete architectural pattern for production coding agent deployments.</p>
+<p>Caveat: Results are limited to GPT-6.2 Sol on Microsoft's own benchmark suite; independent replication on diverse codebases has not been published.</p>
+<p><a href="https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/">The Decoder</a></p>
+<p>5. Research Breakthrough: New Senior SWE-bench shows vague prompts cut AI coding agent performance by 25 points</p>
+<p>Why it matters: The benchmark directly quantifies the prompt-quality tax on coding agents: top performer Claude Fable 5 scores only 34.6% on brief instructions, but precise prompts boost correct solutions by an average of 24.6 percentage points across 18 models.</p>
+<p>Caveat: The benchmark is newly published and has not yet been independently replicated; the specific models tested and task distribution may not reflect real-world engineering workloads.</p>
+<p><a href="https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/">The Decoder</a></p>
+<p>6. Policy &amp; Regulation Watch: Harvard, Stanford, MIT researchers warn users bear liability for AI agent actions they don't control</p>
+<p>Why it matters: The finding that 40% of reviewed system prompts contain instructions that could run counter to users' interests — while users remain legally liable — is a direct design and legal risk for anyone deploying or building on top of AI agents.</p>
+<p>Caveat: The study reviewed only 88 system prompts, which is a small and potentially non-representative sample of the broader agent deployment landscape.</p>
+<p><a href="https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/">The Decoder</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:31 Anthropic removes hidden Umber Finch...</p>
+<p>00:01:44 Trump refuses to sign chip export bill...</p>
+<p>00:02:47 Anthropic accused of stealing...</p>
+<p>00:03:49 Microsoft's leaderless SMAT agent teams...</p>
+<p>00:04:44 New Senior SWE-bench shows vague prompts...</p>
+<p>00:05:34 Harvard, Stanford, MIT researchers warn...</p>
+<p>00:06:20 Outro</p>]]></description>
+            <enclosure length="9470430" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-29.mp3"/>
+                    <itunes:duration>394</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>363</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-29.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-29.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="31" duration="71">Anthropic removes hidden Umber Finch...</podcast:soundbite>
+            <podcast:soundbite startTime="104" duration="61">Trump refuses to sign chip export bill...</podcast:soundbite>
+            <podcast:soundbite startTime="167" duration="61">Anthropic accused of stealing...</podcast:soundbite>
+            <podcast:soundbite startTime="229" duration="53">Microsoft&apos;s leaderless SMAT agent teams...</podcast:soundbite>
+            <podcast:soundbite startTime="284" duration="48">New Senior SWE-bench shows vague prompts...</podcast:soundbite>
+            <podcast:soundbite startTime="334" duration="45">Harvard, Stanford, MIT researchers warn...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 28, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-28.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="224" duration="60">Apple expands Siri in iOS 27.3 while...</podcast:soundbite>
             <podcast:soundbite startTime="285" duration="57">Cryptographer warns NSA-driven AI...</podcast:soundbite>
             <podcast:soundbite startTime="344" duration="53">OpenAI publishes policy against full...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — December 14, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-14.mp3</link>
-            <guid>ai-briefing-2026-12-14</guid>
-            <pubDate>Mon, 14 Dec 2026 11:37:26 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for December 14, 2026.</p>
-<p>1. Top Story: GPT-6.3 Astra autonomously operates physical equipment and excels at 3D modeling</p>
-<p>Why it matters: Demonstrations of GPT-6.3 Astra autonomously learning to run a microfilm scanner and generating video and 3D models signal that frontier agents are crossing into physical and creative workflows previously requiring specialist humans.</p>
-<p>Caveat: Both reports are anecdotal demonstrations, not controlled benchmarks, so generalization to production workflows is unconfirmed.</p>
-<p><a href="https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/">The Decoder</a> · <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Simon Willison</a></p>
-<p>2. Research Breakthrough: Data shows AI task-handling horizon doubles every two to five months</p>
-<p>Why it matters: METR data suggesting AI's autonomous task length doubles every two to five months implies capability scaling is continuing on open-ended work, directly challenging the assumption that messy real-world tasks are a permanent ceiling.</p>
-<p>Caveat: The doubling rate is drawn from Benjamin Todd's analysis of METR data, not a peer-reviewed study, and extrapolation to future rates is speculative.</p>
-<p><a href="https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/">The Decoder</a></p>
-<p>3. Research Breakthrough: Nvidia Research's Nanolize agents rebuild codebases with 45-59 percent less code</p>
-<p>Why it matters: Nanolize's firewall architecture — separating the code-writing agent from the test-writing agent — is a concrete anti-gaming design pattern that builders can study and adapt for their own agent pipelines.</p>
-<p>Caveat: Results are reported by Nvidia Research on open-source projects only; performance on proprietary or legacy enterprise codebases is untested.</p>
-<p><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/">The Decoder</a></p>
-<p>4. Product &amp; Tool Watch: Live malicious campaign AI Hulud actively targets and exploits deployed AI agents</p>
-<p>Why it matters: A documented, in-the-wild attack campaign specifically targeting AI agents raises the security bar for any team deploying autonomous agents in production, making agent hardening an immediate operational concern rather than a future one.</p>
-<p>Caveat: The report comes from air.security, a security vendor with commercial interest in publicizing agent threats; independent confirmation of campaign scope is not yet available.</p>
-<p><a href="https://www.air.security/blog-posts/ai-hulud">Hacker News (AI)</a></p>
-<p>5. Research Breakthrough: Video game decoys delay autonomous AI hackers but stronger models bypass them</p>
-<p>Why it matters: The finding that game-like cognitive traps can slow AI-powered cyberattacks offers a novel defensive primitive, but the simultaneous result that newer models already circumvent some traps means the window of effectiveness is narrowing fast.</p>
-<p>Caveat: The research methodology and which specific models were tested are not detailed in available excerpts, limiting reproducibility assessment.</p>
-<p><a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">TechCrunch AI</a> · <a href="https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/">The Decoder</a></p>
-<p>6. AI Culture Signal: Anthropic survey of 490,000 users finds widespread fear of losing independent thinking</p>
-<p>Why it matters: A near-half-million-user dataset showing 62 percent of those raising dependence concerns have already noticed over-reliance gives researchers and product teams the largest self-reported signal yet on AI's cognitive impact on daily work.</p>
-<p>Caveat: The survey is self-selected Claude users, not a representative population sample, and Anthropic has a reputational interest in framing the results as safety-conscious.</p>
-<p><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">TechCrunch AI</a> · <a href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/">The Decoder</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:31 GPT-6.3 Astra autonomously operates...</p>
-<p>00:01:39 Data shows AI task-handling horizon...</p>
-<p>00:02:45 Nvidia Research's Nanolize agents rebuild...</p>
-<p>00:03:55 Live malicious campaign AI Hulud actively...</p>
-<p>00:04:59 Video game decoys delay autonomous AI...</p>
-<p>00:05:56 Anthropic survey of 490,000 users finds...</p>
-<p>00:07:03 Outro</p>]]></description>
-            <enclosure length="10771045" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-14.mp3"/>
-                    <itunes:duration>449</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>348</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-14.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-14.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="31" duration="66">GPT-6.3 Astra autonomously operates...</podcast:soundbite>
-            <podcast:soundbite startTime="99" duration="65">Data shows AI task-handling horizon...</podcast:soundbite>
-            <podcast:soundbite startTime="165" duration="68">Nvidia Research&apos;s Nanolize agents rebuild...</podcast:soundbite>
-            <podcast:soundbite startTime="235" duration="62">Live malicious campaign AI Hulud actively...</podcast:soundbite>
-            <podcast:soundbite startTime="299" duration="56">Video game decoys delay autonomous AI...</podcast:soundbite>
-            <podcast:soundbite startTime="356" duration="65">Anthropic survey of 490,000 users finds...</podcast:soundbite>
         </item>
     </channel>
 </rss>

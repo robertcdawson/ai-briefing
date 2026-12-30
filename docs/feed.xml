@@ -4,7 +4,7 @@
         <title>AI Briefing</title>
         <link>https://robertcdawson.github.io/ai-briefing/</link>
         <description>Daily AI news briefing — the stories that matter from the last 24 hours.</description>
-        <lastBuildDate>Tue, 29 Dec 2026 11:35:19 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 11:29:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -23,6 +23,60 @@
         <podcast:guid>ea8709f4-3ba2-5b7e-bcdc-e409d84a6443</podcast:guid>
         <podcast:locked owner="manatees@gmail.com">yes</podcast:locked>
         <podcast:person role="host" group="cast">Robert Dawson</podcast:person>
+        <item>
+            <title><![CDATA[AI Briefing — December 30, 2026]]></title>
+            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-30.mp3</link>
+            <guid>ai-briefing-2026-12-30</guid>
+            <pubDate>Wed, 30 Dec 2026 11:29:45 GMT</pubDate>
+            <description><![CDATA[<p>Top 6 AI stories for December 30, 2026.</p>
+<p>1. Top Story: Anonymous author posts AI-assisted proof of part of the Langlands program</p>
+<p>Why it matters: The Langlands program is considered a grand unified theory of mathematics; an AI-assisted proof of any significant portion would mark a landmark moment for AI in formal reasoning and mathematics research.</p>
+<p>Caveat: The proof is anonymous, unreviewed, and unverified — 18 million lines of code and 100 GB of data make independent validation extremely time-consuming.</p>
+<p><a href="https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/">The Decoder</a></p>
+<p>2. Product &amp; Tool Watch: Anthropic ends Zero Data Retention guarantee for Claude Opus 5.6 enterprise users</p>
+<p>Why it matters: Businesses that signed ZDR agreements specifically to keep prompts off Anthropic's servers now face a 30-day mandatory retention window, directly affecting compliance posture and enterprise trust.</p>
+<p>Caveat: Anthropic's stated security rationale — blocking jailbreaks and state-sponsored espionage — has not been independently verified as requiring prompt retention.</p>
+<p><a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/">The Decoder</a></p>
+<p>3. AI Culture Signal: Meta AI chief's private 'humans are stupid' remarks leak via recording</p>
+<p>Why it matters: The gap between Meta's public 'AI augments humans' messaging and its chief AI officer's private prediction of AI replacing workers and labs controlling the global economy is a significant signal about how AI leadership actually models the future of work.</p>
+<p>Caveat: Wang says the remarks were a deliberate worst-case thought experiment, not a sincere prediction, and the full context of the private event is not available.</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">The Verge AI</a> · <a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/">TechCrunch AI</a> · <a href="https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/">The Decoder</a></p>
+<p>4. AI Business Watch: AI founders and investors predict cheaper inference but pricier infrastructure in 2027</p>
+<p>Why it matters: The predicted divergence — falling per-token costs for users alongside rising capital requirements for builders — will reshape competitive dynamics, pricing power, and which companies can afford to stay at the frontier.</p>
+<p>Caveat: These are investor and founder predictions, not data-backed forecasts; the piece does not name specific sources or quantify projected cost changes.</p>
+<p><a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">TechCrunch AI</a></p>
+<p>5. Policy &amp; Regulation Watch: Incoming Democratic Congress majority outlines sweeping Big Tech and AI regulation plans</p>
+<p>Why it matters: Democrats winning both chambers with wide margins creates a realistic legislative path for AI regulation, data center energy rules, and tech accountability measures that could directly affect AI infrastructure and deployment.</p>
+<p>Caveat: Whether any legislation actually reaches Trump's desk and gets signed remains highly uncertain given divided government dynamics.</p>
+<p><a href="https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers">The Verge AI</a></p>
+<p>6. Policy &amp; Regulation Watch: Sony quietly updated PlayStation privacy policy to allow AI training on personal data</p>
+<p>Why it matters: Sony retroactively applying a September 2026 effective date while only notifying users in late December is a pattern of stealth data policy changes that affects hundreds of millions of PlayStation accounts.</p>
+<p>Caveat: It is not confirmed what specific personal data categories are being used or whether Sony has actually begun training models on this data yet.</p>
+<p><a href="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training">The Verge AI</a></p>
+<p>Chapters</p>
+<p>00:00:00 Intro</p>
+<p>00:00:24 Anonymous author posts AI-assisted proof...</p>
+<p>00:02:11 Anthropic ends Zero Data Retention...</p>
+<p>00:04:18 Meta AI chief's private 'humans are...</p>
+<p>00:06:06 AI founders and investors predict cheaper...</p>
+<p>00:07:42 Incoming Democratic Congress majority...</p>
+<p>00:09:06 Sony quietly updated PlayStation privacy...</p>
+<p>00:10:49 Outro</p>]]></description>
+            <enclosure length="16358820" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-30.mp3"/>
+                    <itunes:duration>682</itunes:duration>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:season>2026</itunes:season>
+            <itunes:episode>364</itunes:episode>
+            <itunes:episodeType>full</itunes:episodeType>
+            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-30.chapters.json" type="application/json+chapters"/>
+            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-30.transcript.txt" type="text/plain" language="en"/>
+            <podcast:soundbite startTime="24" duration="106">Anonymous author posts AI-assisted proof...</podcast:soundbite>
+            <podcast:soundbite startTime="131" duration="120">Anthropic ends Zero Data Retention...</podcast:soundbite>
+            <podcast:soundbite startTime="258" duration="107">Meta AI chief&apos;s private &apos;humans are...</podcast:soundbite>
+            <podcast:soundbite startTime="366" duration="94">AI founders and investors predict cheaper...</podcast:soundbite>
+            <podcast:soundbite startTime="462" duration="82">Incoming Democratic Congress majority...</podcast:soundbite>
+            <podcast:soundbite startTime="546" duration="102">Sony quietly updated PlayStation privacy...</podcast:soundbite>
+        </item>
         <item>
             <title><![CDATA[AI Briefing — December 29, 2026]]></title>
             <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-29.mp3</link>
@@ -562,60 +616,6 @@
             <podcast:soundbite startTime="330" duration="104">Nvidia voluntarily halts AI chip...</podcast:soundbite>
             <podcast:soundbite startTime="436" duration="102">AI-powered attack tools are exploiting...</podcast:soundbite>
             <podcast:soundbite startTime="540" duration="107">Google opens Gemini computer use to free...</podcast:soundbite>
-        </item>
-        <item>
-            <title><![CDATA[AI Briefing — December 15, 2026]]></title>
-            <link>https://robertcdawson.github.io/ai-briefing/episodes/2026-12-15.mp3</link>
-            <guid>ai-briefing-2026-12-15</guid>
-            <pubDate>Tue, 15 Dec 2026 11:37:00 GMT</pubDate>
-            <description><![CDATA[<p>Top 6 AI stories for December 15, 2026.</p>
-<p>1. Top Story: OpenAI launches Skydive, giving ChatGPT real-time Mac computer control</p>
-<p>Why it matters: Skydive shifts computer-use AI from screenshot-by-screenshot analysis to live video feed operation, running at 17x the speed of prior capabilities — a meaningful step toward autonomous desktop agents that could reshape how developers and knowledge workers delegate tasks.</p>
-<p>Caveat: The 17x speed claim is OpenAI's own figure with no independent benchmark; real-world reliability across diverse apps and edge cases is unverified.</p>
-<p><a href="https://openai.com/index/meet-skydive">OpenAI Blog</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use">The Verge AI</a> · <a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">The Decoder</a> · <a href="https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/">The Decoder</a></p>
-<p>2. Product &amp; Tool Watch: Google launches free Gemini Agent tab with proactive daily check-ins</p>
-<p>Why it matters: Google is making its agentic layer free and broadly available across mobile, web, macOS, and Windows in a single persistent conversation thread, directly competing with Meta's Muse and raising the floor for what users expect from a free AI assistant.</p>
-<p>Caveat: The rollout is initially limited to the US, Canada, Australia, and South Korea, and no independent productivity benchmarks have been published.</p>
-<p><a href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent">The Verge AI</a> · <a href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/">Ars Technica AI</a> · <a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/">TechCrunch AI</a> · <a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/">The Decoder</a></p>
-<p>3. Policy &amp; Regulation Watch: Internal documents reveal Meta's Project Vellum planned to scan 20 million books</p>
-<p>Why it matters: The disclosed internal strategy shows Meta explicitly weighed piracy risk against physical book destruction as a legal workaround, providing plaintiffs in ongoing copyright suits with direct evidence of deliberate data acquisition planning at massive scale.</p>
-<p>Caveat: The documents were surfaced through litigation and represent planning materials, not confirmed executed operations; the actual scale of scanning completed is not disclosed.</p>
-<p><a href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning">The Verge AI</a> · <a href="https://www.404media.co/meta-project-vellum/">404 Media</a> · <a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">404 Media</a> · <a href="https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/">The Decoder</a></p>
-<p>4. Product &amp; Tool Watch: Apple expands Siri in iOS 27.3 while delaying always-listening Watch features</p>
-<p>Why it matters: The simultaneous expansion and retreat illustrates the tension between AI capability rollout and privacy compliance — Apple is adding cross-app Siri actions while pulling back the features that triggered attorney general scrutiny and 404 Media reporting on bystander consent.</p>
-<p>Caveat: Apple's stated reason is refinement and customer feedback, but the timing directly follows state-level investigations and press coverage of privacy concerns.</p>
-<p><a href="https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability">The Verge AI</a> · <a href="https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind">The Verge AI</a> · <a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/">404 Media</a> · <a href="https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview">The Verge AI</a></p>
-<p>5. Policy &amp; Regulation Watch: Cryptographer warns NSA-driven AI cryptography blocks harm legitimate security research</p>
-<p>Why it matters: The emerging policy of restricting AI models from cryptography tasks creates a knowledge asymmetry where government agencies retain AI-assisted capabilities that independent researchers and defenders lose, potentially weakening the broader security ecosystem.</p>
-<p>Caveat: The counterargument comes from a single named expert, Paul Grubbs; the actual scope of what OpenAI and Anthropic have blocked versus what remains accessible has not been publicly specified.</p>
-<p><a href="https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/">The Decoder</a></p>
-<p>6. Research Breakthrough: OpenAI publishes policy against full recursive self-improvement in superintelligence era</p>
-<p>Why it matters: OpenAI's public commitment to keeping AI research under human direction and explicitly ruling out full recursive self-improvement is a rare concrete safety policy statement that sets a benchmark other frontier labs will be measured against.</p>
-<p>Caveat: The post is a policy statement from OpenAI itself with no external enforcement mechanism or independent verification of what internal constraints actually exist.</p>
-<p><a href="https://openai.com/index/preserving-human-understanding">OpenAI Blog</a> · <a href="https://openai.com/index/is-insurance-the-answer">OpenAI Blog</a></p>
-<p>Chapters</p>
-<p>00:00:00 Intro</p>
-<p>00:00:26 OpenAI launches Skydive, giving ChatGPT...</p>
-<p>00:01:37 Google launches free Gemini Agent tab...</p>
-<p>00:02:39 Internal documents reveal Meta's Project...</p>
-<p>00:03:44 Apple expands Siri in iOS 27.3 while...</p>
-<p>00:04:45 Cryptographer warns NSA-driven AI...</p>
-<p>00:05:44 OpenAI publishes policy against full...</p>
-<p>00:06:38 Outro</p>]]></description>
-            <enclosure length="10366686" type="audio/mpeg" url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-15.mp3"/>
-                    <itunes:duration>432</itunes:duration>
-            <itunes:explicit>false</itunes:explicit>
-            <itunes:season>2026</itunes:season>
-            <itunes:episode>349</itunes:episode>
-            <itunes:episodeType>full</itunes:episodeType>
-            <podcast:chapters url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-15.chapters.json" type="application/json+chapters"/>
-            <podcast:transcript url="https://robertcdawson.github.io/ai-briefing/episodes/2026-12-15.transcript.txt" type="text/plain" language="en"/>
-            <podcast:soundbite startTime="26" duration="70">OpenAI launches Skydive, giving ChatGPT...</podcast:soundbite>
-            <podcast:soundbite startTime="97" duration="60">Google launches free Gemini Agent tab...</podcast:soundbite>
-            <podcast:soundbite startTime="159" duration="63">Internal documents reveal Meta&apos;s Project...</podcast:soundbite>
-            <podcast:soundbite startTime="224" duration="60">Apple expands Siri in iOS 27.3 while...</podcast:soundbite>
-            <podcast:soundbite startTime="285" duration="57">Cryptographer warns NSA-driven AI...</podcast:soundbite>
-            <podcast:soundbite startTime="344" duration="53">OpenAI publishes policy against full...</podcast:soundbite>
         </item>
     </channel>
 </rss>

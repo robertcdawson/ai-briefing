@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-30",
+  "title": "AI Briefing — December 30, 2026",
+  "description": "<p>Top 6 AI stories for December 30, 2026.</p>\n<p>1. Top Story: Anonymous author posts AI-assisted proof of part of the Langlands program</p>\n<p>Why it matters: The Langlands program is considered a grand unified theory of mathematics; an AI-assisted proof of any significant portion would mark a landmark moment for AI in formal reasoning and mathematics research.</p>\n<p>Caveat: The proof is anonymous, unreviewed, and unverified — 18 million lines of code and 100 GB of data make independent validation extremely time-consuming.</p>\n<p><a href=\"https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/\">The Decoder</a></p>\n<p>2. Product &amp; Tool Watch: Anthropic ends Zero Data Retention guarantee for Claude Opus 5.6 enterprise users</p>\n<p>Why it matters: Businesses that signed ZDR agreements specifically to keep prompts off Anthropic's servers now face a 30-day mandatory retention window, directly affecting compliance posture and enterprise trust.</p>\n<p>Caveat: Anthropic's stated security rationale — blocking jailbreaks and state-sponsored espionage — has not been independently verified as requiring prompt retention.</p>\n<p><a href=\"https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/\">The Decoder</a></p>\n<p>3. AI Culture Signal: Meta AI chief's private 'humans are stupid' remarks leak via recording</p>\n<p>Why it matters: The gap between Meta's public 'AI augments humans' messaging and its chief AI officer's private prediction of AI replacing workers and labs controlling the global economy is a significant signal about how AI leadership actually models the future of work.</p>\n<p>Caveat: Wang says the remarks were a deliberate worst-case thought experiment, not a sincere prediction, and the full context of the private event is not available.</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording\">The Verge AI</a> · <a href=\"https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/\">TechCrunch AI</a> · <a href=\"https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/\">The Decoder</a></p>\n<p>4. AI Business Watch: AI founders and investors predict cheaper inference but pricier infrastructure in 2027</p>\n<p>Why it matters: The predicted divergence — falling per-token costs for users alongside rising capital requirements for builders — will reshape competitive dynamics, pricing power, and which companies can afford to stay at the frontier.</p>\n<p>Caveat: These are investor and founder predictions, not data-backed forecasts; the piece does not name specific sources or quantify projected cost changes.</p>\n<p><a href=\"https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/\">TechCrunch AI</a></p>\n<p>5. Policy &amp; Regulation Watch: Incoming Democratic Congress majority outlines sweeping Big Tech and AI regulation plans</p>\n<p>Why it matters: Democrats winning both chambers with wide margins creates a realistic legislative path for AI regulation, data center energy rules, and tech accountability measures that could directly affect AI infrastructure and deployment.</p>\n<p>Caveat: Whether any legislation actually reaches Trump's desk and gets signed remains highly uncertain given divided government dynamics.</p>\n<p><a href=\"https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers\">The Verge AI</a></p>\n<p>6. Policy &amp; Regulation Watch: Sony quietly updated PlayStation privacy policy to allow AI training on personal data</p>\n<p>Why it matters: Sony retroactively applying a September 2026 effective date while only notifying users in late December is a pattern of stealth data policy changes that affects hundreds of millions of PlayStation accounts.</p>\n<p>Caveat: It is not confirmed what specific personal data categories are being used or whether Sony has actually begun training models on this data yet.</p>\n<p><a href=\"https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\">The Verge AI</a></p>\n<p>Chapters</p>\n<p>00:00:00 Intro</p>\n<p>00:00:24 Anonymous author posts AI-assisted proof...</p>\n<p>00:02:11 Anthropic ends Zero Data Retention...</p>\n<p>00:04:18 Meta AI chief's private 'humans are...</p>\n<p>00:06:06 AI founders and investors predict cheaper...</p>\n<p>00:07:42 Incoming Democratic Congress majority...</p>\n<p>00:09:06 Sony quietly updated PlayStation privacy...</p>\n<p>00:10:49 Outro</p>",
+  "durationSeconds": 682,
+  "byteLength": 16358820,
+  "pubDate": "2026-12-30T11:29:45.404Z",
+  "season": 2026,
+  "episodeNumber": 364,
+  "chaptersFilename": "2026-12-30.chapters.json",
+  "transcriptFilename": "2026-12-30.transcript.txt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 24,
+      "title": "Intro"
+    },
+    {
+      "startTime": 24,
+      "endTime": 131,
+      "title": "Anonymous author posts AI-assisted proof..."
+    },
+    {
+      "startTime": 131,
+      "endTime": 258,
+      "title": "Anthropic ends Zero Data Retention..."
+    },
+    {
+      "startTime": 258,
+      "endTime": 366,
+      "title": "Meta AI chief's private 'humans are..."
+    },
+    {
+      "startTime": 366,
+      "endTime": 462,
+      "title": "AI founders and investors predict cheaper..."
+    },
+    {
+      "startTime": 462,
+      "endTime": 546,
+      "title": "Incoming Democratic Congress majority..."
+    },
+    {
+      "startTime": 546,
+      "endTime": 649,
+      "title": "Sony quietly updated PlayStation privacy..."
+    },
+    {
+      "startTime": 649,
+      "endTime": 682,
+      "title": "Outro"
+    }
+  ],
+  "soundbites": [
+    {
+      "startTime": 24,
+      "duration": 106,
+      "title": "Anonymous author posts AI-assisted proof..."
+    },
+    {
+      "startTime": 131,
+      "duration": 120,
+      "title": "Anthropic ends Zero Data Retention..."
+    },
+    {
+      "startTime": 258,
+      "duration": 107,
+      "title": "Meta AI chief's private 'humans are..."
+    },
+    {
+      "startTime": 366,
+      "duration": 94,
+      "title": "AI founders and investors predict cheaper..."
+    },
+    {
+      "startTime": 462,
+      "duration": 82,
+      "title": "Incoming Democratic Congress majority..."
+    },
+    {
+      "startTime": 546,
+      "duration": 102,
+      "title": "Sony quietly updated PlayStation privacy..."
+    }
+  ],
+  "curation": [
+    {
+      "canonicalKey": "ai-assisted-langlands-program-proof",
+      "headline": "Anonymous author posts AI-assisted proof of part of the Langlands program",
+      "whyItMatters": "The Langlands program is considered a grand unified theory of mathematics; an AI-assisted proof of any significant portion would mark a landmark moment for AI in formal reasoning and mathematics research.",
+      "caveat": "The proof is anonymous, unreviewed, and unverified — 18 million lines of code and 100 GB of data make independent validation extremely time-consuming.",
+      "importance": 82,
+      "category": "research",
+      "stance": "If the proof survives peer review, this will be the most consequential AI-in-research result of the decade.",
+      "specifics": [
+        "Anonymous authorship; some researchers suspect Anthropic mathematician Levent Alpöge is the author.",
+        "The Langlands program is described as the 'grand unified theory of mathematics' by researchers."
+      ]
+    },
+    {
+      "canonicalKey": "anthropic-claude-opus-56-zero-data-retention-change",
+      "headline": "Anthropic ends Zero Data Retention guarantee for Claude Opus 5.6 enterprise users",
+      "whyItMatters": "Businesses that signed ZDR agreements specifically to keep prompts off Anthropic's servers now face a 30-day mandatory retention window, directly affecting compliance posture and enterprise trust.",
+      "caveat": "Anthropic's stated security rationale — blocking jailbreaks and state-sponsored espionage — has not been independently verified as requiring prompt retention.",
+      "importance": 74,
+      "category": "product-tools",
+      "stance": "Breaking a contractual ZDR guarantee without independent verification of the stated rationale will cost Anthropic enterprise deals for years.",
+      "specifics": [
+        "Anthropic cites targeted jailbreaks, state-sponsored espionage, and data extortion as justifications.",
+        "Change affects businesses that explicitly contracted for zero retention, not just default-tier users."
+      ]
+    },
+    {
+      "canonicalKey": "meta-ai-chief-wang-humans-stupid-remarks",
+      "headline": "Meta AI chief's private 'humans are stupid' remarks leak via recording",
+      "whyItMatters": "The gap between Meta's public 'AI augments humans' messaging and its chief AI officer's private prediction of AI replacing workers and labs controlling the global economy is a significant signal about how AI leadership actually models the future of work.",
+      "caveat": "Wang says the remarks were a deliberate worst-case thought experiment, not a sincere prediction, and the full context of the private event is not available.",
+      "importance": 65,
+      "category": "culture",
+      "stance": "The 'thought experiment' defense is plausible but incomplete; the specificity of Wang's framing suggests these aren't scenarios he finds remote.",
+      "specifics": [
+        "Alexandr Wang, Meta's 29-year-old chief AI officer, made remarks at a private startup founder event.",
+        "Wang predicted AI would outrun human capabilities at building businesses 'obviously' at some point.",
+        "Wang's office says the remarks were a thought experiment focused on worst-case scenarios."
+      ]
+    },
+    {
+      "canonicalKey": "ai-inference-cost-2027-outlook",
+      "headline": "AI founders and investors predict cheaper inference but pricier infrastructure in 2027",
+      "whyItMatters": "The predicted divergence — falling per-token costs for users alongside rising capital requirements for builders — will reshape competitive dynamics, pricing power, and which companies can afford to stay at the frontier.",
+      "caveat": "These are investor and founder predictions, not data-backed forecasts; the piece does not name specific sources or quantify projected cost changes.",
+      "importance": 62,
+      "category": "business",
+      "stance": "The divergence between falling inference costs and rising frontier build costs will accelerate consolidation among top labs faster than most mid-tier builders are modeling.",
+      "specifics": [
+        "AI investors and founders predict infrastructure consolidation and pressure on frontier labs' pricing power.",
+        "Cheaper intelligence is expected to reduce moats for API-layer businesses in 2027.",
+        "Rising build costs are expected to further concentrate frontier development among well-capitalized labs."
+      ]
+    },
+    {
+      "canonicalKey": "congress-democrats-big-tech-ai-regulation-plans",
+      "headline": "Incoming Democratic Congress majority outlines sweeping Big Tech and AI regulation plans",
+      "whyItMatters": "Democrats winning both chambers with wide margins creates a realistic legislative path for AI regulation, data center energy rules, and tech accountability measures that could directly affect AI infrastructure and deployment.",
+      "caveat": "Whether any legislation actually reaches Trump's desk and gets signed remains highly uncertain given divided government dynamics.",
+      "importance": 60,
+      "category": "policy-regulation",
+      "stance": "Narrow data center energy rules have a realistic path; broad AI accountability legislation faces long odds with divided government.",
+      "specifics": [
+        "New Congress convenes January 3rd, 2027, when legislative agenda formally begins."
+      ]
+    },
+    {
+      "canonicalKey": "sony-playstation-ai-training-personal-data",
+      "headline": "Sony quietly updated PlayStation privacy policy to allow AI training on personal data",
+      "whyItMatters": "Sony retroactively applying a September 2026 effective date while only notifying users in late December is a pattern of stealth data policy changes that affects hundreds of millions of PlayStation accounts.",
+      "caveat": "It is not confirmed what specific personal data categories are being used or whether Sony has actually begun training models on this data yet.",
+      "importance": 58,
+      "category": "policy-regulation",
+      "stance": "Sony's three-month notification lag is a deliberate friction strategy; expect regulatory scrutiny in jurisdictions with active consent requirements.",
+      "specifics": [
+        "Sony's updated privacy policy allows personal data use for AI and machine learning model training.",
+        "Policy change effective September 29th, 2026; users notified only via email around December 26th, 2026."
+      ]
+    }
+  ],
+  "curationReport": {
+    "threshold": 45,
+    "maxStories": 6,
+    "total": 6,
+    "selectedCount": 6,
+    "droppedCount": 0,
+    "clusters": [
+      {
+        "canonicalKey": "ai-assisted-langlands-program-proof",
+        "category": "research",
+        "headline": "Anonymous author posts AI-assisted proof of part of the Langlands program",
+        "importance": 82,
+        "selected": true
+      },
+      {
+        "canonicalKey": "anthropic-claude-opus-56-zero-data-retention-change",
+        "category": "product-tools",
+        "headline": "Anthropic ends Zero Data Retention guarantee for Claude Opus 5.6 enterprise users",
+        "importance": 74,
+        "selected": true
+      },
+      {
+        "canonicalKey": "meta-ai-chief-wang-humans-stupid-remarks",
+        "category": "culture",
+        "headline": "Meta AI chief's private 'humans are stupid' remarks leak via recording",
+        "importance": 65,
+        "selected": true
+      },
+      {
+        "canonicalKey": "ai-inference-cost-2027-outlook",
+        "category": "business",
+        "headline": "AI founders and investors predict cheaper inference but pricier infrastructure in 2027",
+        "importance": 62,
+        "selected": true
+      },
+      {
+        "canonicalKey": "congress-democrats-big-tech-ai-regulation-plans",
+        "category": "policy-regulation",
+        "headline": "Incoming Democratic Congress majority outlines sweeping Big Tech and AI regulation plans",
+        "importance": 60,
+        "selected": true
+      },
+      {
+        "canonicalKey": "sony-playstation-ai-training-personal-data",
+        "category": "policy-regulation",
+        "headline": "Sony quietly updated PlayStation privacy policy to allow AI training on personal data",
+        "importance": 58,
+        "selected": true
+      }
+    ]
+  }
+}

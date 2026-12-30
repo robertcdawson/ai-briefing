@@ -1,0 +1,112 @@
+AI Briefing — December 30, 2026
+Date: 2026-12-30
+
+Intro
+
+Eighteen million lines of code and a hundred gigabytes of data dropped anonymously on the internet on December 30th, 2026 — and mathematicians are quietly asking whether someone just proved a piece of the most ambitious unsolved framework in all of mathematics.
+
+That's where we're starting today.
+
+Top Story: Anonymous author posts AI-assisted proof of part of the Langlands program
+
+If you're a researcher building on formal mathematics tooling, or working on AI systems that reason over proofs, this matters to you right now: a claimed AI-assisted proof of a portion of the Langlands program appeared online this week, authored anonymously, and it's already circulating among mathematicians who are taking it seriously.
+
+The Langlands program is essentially a web of deep conjectures linking number theory, geometry, and representation theory — areas of math that look completely unrelated until you see how they connect. Researchers have called it the grand unified theory of mathematics, and significant pieces of it have remained unproven for decades.
+
+The submission is enormous. Eighteen million lines of code and a hundred gigabytes of data. That scale alone makes independent verification genuinely hard — not impossible, but the kind of thing that takes months, not days.
+
+Authorship is anonymous, which is unusual enough to generate its own conversation. Some researchers suspect the author is Levent Alpöge, a mathematician at Anthropic. Neither Anthropic nor anyone named has confirmed that.
+
+If the proof holds, it's the clearest demonstration yet that AI-assisted formal reasoning can reach into territory that human mathematicians have circled for generations without closing. That changes what builders of math AI tools should be aiming for — not just proof-checking or lemma suggestion, but genuine frontier contribution.
+
+This is unreviewed, unverified, and the sheer volume of the submission means the community won't have a confident answer quickly. Extraordinary claims in mathematics require extraordinary scrutiny, and this one hasn't had any yet.
+
+From there, let's talk about something that affects enterprise builders more immediately.
+Source: https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/
+
+Product & Tool Watch: Anthropic ends Zero Data Retention guarantee for Claude Opus 5.6 enterprise users
+
+Anthropic breaking its Zero Data Retention promise to enterprise customers is a bigger deal than the original default-retention controversy we flagged last week — and that one was already bad.
+
+To catch you up: a week ago, the story was that Claude Opus 5.6 had confused developers with unclear default data handling. My read then was that failing to define a default-on retention policy for a coding model was a massive unforced error. What's happened since is worse. Anthropic has now ended the Zero Data Retention guarantee specifically for businesses that explicitly contracted for it.
+
+ZDR — zero data retention — means prompts never hit Anthropic's servers at all. Companies in regulated industries, defense contractors, legal firms, anyone handling sensitive IP, often require this by contract. These aren't default-tier users who missed a checkbox. They signed agreements specifically to keep their data off Anthropic's infrastructure.
+
+Now there's a mandatory thirty-day retention window. Anthropic's stated justifications are targeted jailbreaks, state-sponsored espionage, and data extortion. Those are real threat categories. But none of those justifications have been independently verified as actually requiring prompt retention to address — and Anthropic hasn't published technical documentation explaining why logging prompts is the fix for espionage rather than other controls.
+
+The compliance implications are immediate. If your legal or security team approved Claude on the basis of a ZDR contract, that contract's guarantee no longer holds. You need to revisit your data handling review before the next audit cycle, not after.
+
+The trust damage here may outlast the policy change itself. Enterprise procurement cycles are long, and the memory of a broken contractual guarantee is longer.
+
+On a completely different note — a recording leaked this week that's worth hearing about.
+Source: https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/
+
+AI Culture Signal: Meta AI chief's private 'humans are stupid' remarks leak via recording
+
+Here's the thing that doesn't quite resolve cleanly: Alexandr Wang is Meta's chief AI officer, twenty-nine years old, and his office says the remarks captured on a leaked recording were a deliberate worst-case thought experiment. That's a reasonable defense. But the specifics of what he said are oddly precise for a hypothetical.
+
+Wang reportedly told a private startup founder event that AI would 'obviously' outrun human capabilities at building businesses at some point, and made remarks that have been characterized as 'humans are so stupid' — framing AI replacement of workers and AI labs controlling the global economy as a foreseeable outcome, not a distant science fiction scenario.
+
+His office's response is that this was a thought experiment about worst-case scenarios, not a sincere prediction. That may be true. Private founder events often involve deliberately provocative framing to push discussion. The full context of the event isn't available, so we can't evaluate how much of this was rhetorical and how much was candid.
+
+What makes it land differently is the gap between this and Meta's public communications, which consistently frame AI as augmenting human workers. When the person responsible for Meta's AI strategy describes replacement and economic concentration as obvious outcomes in private, that's a data point about how leadership actually models this, whatever the intent of the remarks.
+
+Whether it was a thought experiment or a slip doesn't change what builders and researchers should take from it: the internal models of AI trajectory at major labs may be considerably more aggressive than the press releases suggest.
+
+The economics of AI in 2027 are the subject of a lot of predictions right now — here's what the investor class is saying.
+Source: https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
+Source: https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
+Source: https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/
+
+AI Business Watch: AI founders and investors predict cheaper inference but pricier infrastructure in 2027
+
+The pushback a smart listener might raise here: haven't we been hearing 'inference costs will fall' for two years straight? Yes. So why is this round of predictions worth your attention?
+
+The answer is that this cycle's predictions carry a structural claim attached, not just a price forecast. The argument from AI investors and founders surveyed by TechCrunch is that falling per-token costs will squeeze the moats of API-layer businesses — the companies whose value proposition is essentially 'we wrap a frontier model and add features.' If intelligence gets cheap enough, that wrapper becomes a commodity.
+
+At the same time, the capital requirements to stay at the frontier keep rising, which means frontier development consolidates further among labs with deep pockets. Cheaper for users, more expensive for builders trying to compete at the top.
+
+One real caveat: this piece doesn't name specific sources or quantify the projected cost changes. These are investor and founder predictions, which means they reflect the incentives of people who benefit from either narrative — cheaper inference is good for deployment-stage companies, and concentration at the frontier is good for the labs that are already there.
+
+Still, the structural logic is sound enough to plan around. If you're building a product whose differentiation depends on model access, 2027 is a reasonable year to stress-test whether that holds.
+
+The regulatory environment those builders will operate in is shifting too — here's what's coming from Congress.
+Source: https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+
+Policy & Regulation Watch: Incoming Democratic Congress majority outlines sweeping Big Tech and AI regulation plans
+
+The arc here is pretty direct. For several years, federal AI and tech regulation stalled in a divided Congress — bills proposed, hearings held, nothing passed. Then Democrats won both chambers with wide enough margins to actually move legislation.
+
+The new Congress convenes January 3rd, 2027, and the agenda reportedly includes AI regulation, data center energy rules, and tech accountability measures. That's a broad surface area.
+
+The practical limit is divided government. Democrats controlling Congress doesn't mean legislation reaches a signature. Trump's White House can block anything that clears the Hill, and the specific proposals haven't been detailed enough yet to know where the veto lines are.
+
+What's worth watching is whether any narrow-scope items — energy rules for data centers, for instance — find enough cross-aisle support to move. Broad AI accountability legislation faces a harder path.
+
+For builders, the near-term implication is less about what passes and more about what gets introduced. Proposed legislation creates compliance planning pressure even before it becomes law, and some of these proposals may shape procurement decisions at large enterprises regardless of outcome.
+
+Sony's move this week is a reminder that companies aren't waiting for regulators to act.
+Source: https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
+
+Policy & Regulation Watch: Sony quietly updated PlayStation privacy policy to allow AI training on personal data
+
+Start with who benefits: Sony updated its PlayStation privacy policy to allow personal data use for AI and machine learning model training. The effective date on that change was September 29th, 2026. Users got email notification around December 26th — three months later, during the holiday week when most people are not reading policy emails.
+
+That timing is not an accident. A September effective date with December notification means the policy was already in force for the entire fall before most users knew it existed. Sony hasn't confirmed what specific data categories are being used or whether model training has actually begun.
+
+PlayStation has hundreds of millions of accounts. That's a substantial data asset, and the gap between when the policy took effect and when users were told about it is the tell. Companies that make a data policy change and notify users promptly don't need a three-month runway.
+
+What's genuinely unknown is what Sony plans to build with this, or whether this is defensive positioning — getting the legal permission structure in place before a specific use case exists. Either way, PlayStation account holders are now opted into AI training by default under a policy they almost certainly haven't read.
+
+If Sony does build consumer-facing AI features on this data, the retroactive framing will matter — both legally and in terms of how users respond when they find out. That's still open.
+
+The implication is straightforward: the data you generate playing games is now on the table, and the notification you got about it was timed to minimize the chance you'd notice. Y'all go check your PlayStation privacy settings before the new year.
+Source: https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
+
+Outro
+
+The Sony story ends the same place it starts: a company with hundreds of millions of accounts quietly extended its legal reach over user data, timed the announcement for maximum noise, and is now holding an asset it hasn't fully explained yet.
+
+Whether regulators in the EU or UK treat the September effective date as a consent violation is the specific thing to watch in the first quarter of 2027.
+
+Check your account settings before midnight Thursday — happy New Year, y'all.

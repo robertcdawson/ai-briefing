@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 30, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 24,
+      "title": "Intro"
+    },
+    {
+      "startTime": 24,
+      "endTime": 131,
+      "title": "Anonymous author posts AI-assisted proof..."
+    },
+    {
+      "startTime": 131,
+      "endTime": 258,
+      "title": "Anthropic ends Zero Data Retention..."
+    },
+    {
+      "startTime": 258,
+      "endTime": 366,
+      "title": "Meta AI chief's private 'humans are..."
+    },
+    {
+      "startTime": 366,
+      "endTime": 462,
+      "title": "AI founders and investors predict cheaper..."
+    },
+    {
+      "startTime": 462,
+      "endTime": 546,
+      "title": "Incoming Democratic Congress majority..."
+    },
+    {
+      "startTime": 546,
+      "endTime": 649,
+      "title": "Sony quietly updated PlayStation privacy..."
+    },
+    {
+      "startTime": 649,
+      "endTime": 682,
+      "title": "Outro"
+    }
+  ]
+}

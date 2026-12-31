@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — December 31, 2026",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 46,
+      "title": "Intro"
+    },
+    {
+      "startTime": 46,
+      "endTime": 166,
+      "title": "Anthropic replaces removed Umber Finch..."
+    },
+    {
+      "startTime": 166,
+      "endTime": 266,
+      "title": "SpaceX secretly used Anthropic's Claude..."
+    },
+    {
+      "startTime": 266,
+      "endTime": 361,
+      "title": "FBI investigates cyberattack that stole..."
+    },
+    {
+      "startTime": 361,
+      "endTime": 463,
+      "title": "NSA, CISA, and NIST name specific..."
+    },
+    {
+      "startTime": 463,
+      "endTime": 561,
+      "title": "Claude 5.6 refusals expand to..."
+    },
+    {
+      "startTime": 561,
+      "endTime": 659,
+      "title": "ByteDance launches SeedWorld, a..."
+    },
+    {
+      "startTime": 659,
+      "endTime": 691,
+      "title": "Outro"
+    }
+  ]
+}

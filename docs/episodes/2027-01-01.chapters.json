@@ -1,0 +1,46 @@
+{
+  "version": "1.2.0",
+  "title": "AI Briefing — January 1, 2027",
+  "chapters": [
+    {
+      "startTime": 0,
+      "endTime": 42,
+      "title": "Intro"
+    },
+    {
+      "startTime": 42,
+      "endTime": 162,
+      "title": "Anthropic discloses second Claude data..."
+    },
+    {
+      "startTime": 162,
+      "endTime": 250,
+      "title": "OpenAI desktop app sent local code to..."
+    },
+    {
+      "startTime": 250,
+      "endTime": 350,
+      "title": "Claude Opus 5.6 refuses jokes about..."
+    },
+    {
+      "startTime": 350,
+      "endTime": 429,
+      "title": "AI audits of scientific papers raise..."
+    },
+    {
+      "startTime": 429,
+      "endTime": 527,
+      "title": "AI systems generating novel mathematics..."
+    },
+    {
+      "startTime": 527,
+      "endTime": 648,
+      "title": "Replacing one word flips AI detector..."
+    },
+    {
+      "startTime": 648,
+      "endTime": 682,
+      "title": "Outro"
+    }
+  ]
+}
